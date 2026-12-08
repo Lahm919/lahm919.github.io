@@ -1,0 +1,203 @@
+'use strict';
+
+for (const figure of document.querySelectorAll('[data-capability-axes]')) {
+  const stage = figure.querySelector('.chart-stage');
+  const canvas = stage.querySelector('canvas');
+  const context = canvas.getContext('2d');
+  if (!context) continue;
+
+  const axes = JSON.parse(figure.dataset.capabilityAxes);
+  const speedMax = Math.max(0, ...axes.map(axis => axis.infinity ?? 0));
+  const controls = figure.querySelector('.chart-modes');
+  const tooltip = figure.querySelector('.chart-tooltip');
+  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+  const format = new Intl.NumberFormat('zh-CN', {maximumFractionDigits: 3});
+  const turn = 2 * Math.PI;
+  let frame = 0;
+  let progress = 1;
+  let selected = -1;
+  let size, origin, orbit, deviceScale;
+
+  function point(index, distance) {
+    const bearing = index * turn / axes.length - Math.PI / 2;
+    return [origin + distance * Math.cos(bearing), origin + distance * Math.sin(bearing)];
+  }
+
+  function trace(points, closed) {
+    context.beginPath();
+    let connected = false;
+    for (const vertex of points) {
+      if (!vertex) {
+        connected = false;
+        continue;
+      }
+      if (connected) context.lineTo(...vertex);
+      else context.moveTo(...vertex);
+      connected = true;
+    }
+    if (closed) context.closePath();
+  }
+
+  function renderSeries(key, line, fill, maximum) {
+    const points = axes.map((axis, index) => axis[key] === null ? null :
+      point(index, orbit * progress * Math.min(1, maximum(axis) > 0 ? axis[key] / maximum(axis) : 0)));
+    const complete = points.every(Boolean);
+    const firstMissing = points.indexOf(null);
+    const outline = complete ? points : [...points.slice(firstMissing + 1), ...points.slice(0, firstMissing)];
+    trace(outline, complete);
+    if (complete) {
+      context.fillStyle = fill;
+      context.fill();
+    }
+    context.strokeStyle = line;
+    context.lineWidth = 2;
+    context.stroke();
+    context.fillStyle = line;
+    for (const vertex of points) {
+      if (!vertex) continue;
+      const [x, y] = vertex;
+      const marker = 3;
+      trace([[x, y - marker], [x + marker, y], [x, y + marker], [x - marker, y]], true);
+      context.fill();
+    }
+  }
+
+  function render() {
+    if (!size) return;
+    const dark = document.documentElement.dataset.theme === 'dark';
+    const mode = figure.dataset.chartMode;
+    const grid = dark ? '#485b82' : '#bbc6e1';
+    const outline = dark ? '#6479a2' : '#8799bf';
+    const ink = dark ? '#dce7ff' : '#293659';
+    const accent = dark ? '#a9bbff' : '#4258a9';
+    context.setTransform(deviceScale, 0, 0, deviceScale, 0, 0);
+    context.clearRect(0, 0, size, size);
+
+    const halo = context.createRadialGradient(origin, origin, 0, origin, origin, origin);
+    halo.addColorStop(0, dark ? '#36498266' : '#8399f021');
+    halo.addColorStop(.68, dark ? '#283d7e30' : '#8aa3f712');
+    halo.addColorStop(1, dark ? '#171e2e00' : '#ffffff00');
+    context.fillStyle = halo;
+    context.fillRect(0, 0, size, size);
+    context.lineJoin = 'round';
+    for (const ring of [.25, .5, .75, 1, 1.14]) {
+      trace(axes.map((_, index) => point(index, orbit * ring)), true);
+      context.lineWidth = ring === 1 ? 1.5 : 1;
+      context.strokeStyle = ring >= 1 ? outline : grid;
+      context.stroke();
+    }
+    for (const [index] of axes.entries()) {
+      trace([point(index, 0), point(index, orbit * 1.14)], false);
+      context.strokeStyle = index === selected ? accent : grid;
+      context.lineWidth = index === selected ? 2 : 1;
+      context.stroke();
+      for (const step of [-1 / 3, -1 / 6, 1 / 6, 1 / 3]) {
+        trace([point(index + step, orbit * 1.17), point(index + step, orbit * 1.21)], false);
+        context.strokeStyle = outline;
+        context.lineWidth = 1;
+        context.stroke();
+      }
+    }
+
+    if (mode !== 'infinity') {
+      renderSeries('base', dark ? '#a6a4ff' : '#5649be', dark ? '#8a80ff36' : '#6456cf2b', axis => axis.maximum);
+    }
+    if (mode !== 'base') {
+      renderSeries('infinity', dark ? '#ffca80' : '#a5620a', dark ? '#ffb85c25' : '#e3932826', () => speedMax);
+    }
+
+    const font = Math.max(9.5, Math.min(15, size * .024));
+    context.textAlign = 'center';
+    context.textBaseline = 'middle';
+    for (const [index, axis] of axes.entries()) {
+      const [x, y] = point(index, orbit * 1.36);
+      const label = axis.label.split('-');
+      context.font = `700 ${font}px system-ui, sans-serif`;
+      context.fillStyle = selected === index ? accent : ink;
+      context.fillText(label[0], x, y - (label.length > 1 ? font * .47 : 0));
+      if (label.length > 1) {
+        context.font = `600 ${font * .8}px system-ui, sans-serif`;
+        context.fillText(label[1], x, y + font * .5);
+      }
+    }
+  }
+
+  function fit() {
+    size = Math.round(stage.clientWidth);
+    if (!size) return;
+    deviceScale = Math.min(window.devicePixelRatio || 1, 2);
+    canvas.width = Math.round(size * deviceScale);
+    canvas.height = canvas.width;
+    origin = size / 2;
+    orbit = size * .316;
+    render();
+  }
+
+  function animate() {
+    cancelAnimationFrame(frame);
+    if (reducedMotion.matches) {
+      progress = 1;
+      render();
+      return;
+    }
+    const start = performance.now();
+    function grow(now) {
+      const elapsed = Math.max(0, Math.min(1, (now - start) / 610));
+      progress = 1 - (1 - elapsed) ** 3;
+      render();
+      if (elapsed < 1) frame = requestAnimationFrame(grow);
+    }
+    frame = requestAnimationFrame(grow);
+  }
+
+  function select(index) {
+    if (selected === index) return;
+    selected = index;
+    tooltip.hidden = index === -1;
+    if (!tooltip.hidden) {
+      const axis = axes[index];
+      const mode = figure.dataset.chartMode;
+      const values = [axis.label];
+      if (mode !== 'infinity' && axis.base !== null) values.push(`基础 ${format.format(axis.base)} / ${axis.maximum}`);
+      if (mode !== 'base' && axis.infinity !== null) values.push(`Infinity ${format.format(axis.infinity)}`);
+      tooltip.textContent = values.join(' · ');
+    }
+    render();
+  }
+
+  canvas.addEventListener('pointermove', event => {
+    const box = canvas.getBoundingClientRect();
+    const x = event.clientX - box.left - origin;
+    const y = event.clientY - box.top - origin;
+    const distance = Math.hypot(x, y);
+    const index = Math.round((Math.atan2(y, x) + Math.PI / 2) * axes.length / turn + axes.length) % axes.length;
+    select(distance < orbit * .15 || distance > orbit * 1.56 ? -1 : index);
+  });
+  canvas.addEventListener('pointerleave', () => select(-1));
+
+  if (controls) {
+    const buttons = controls.querySelectorAll('button');
+    for (const button of buttons) {
+      button.addEventListener('click', () => {
+        const mode = button.dataset.chartMode;
+        if (figure.dataset.chartMode === mode) return;
+        figure.dataset.chartMode = mode;
+        for (const item of buttons) item.setAttribute('aria-pressed', String(item === button));
+        select(-1);
+        animate();
+      });
+    }
+    controls.hidden = false;
+  }
+  stage.hidden = false;
+  if (!reducedMotion.matches) progress = 0;
+  fit();
+  new ResizeObserver(fit).observe(stage);
+  new MutationObserver(render).observe(document.documentElement, {attributes: true, attributeFilter: ['data-theme']});
+  const entrance = new IntersectionObserver(([entry]) => {
+    if (!entry.isIntersecting) return;
+    entrance.disconnect();
+    animate();
+  }, {threshold: .18});
+  entrance.observe(stage);
+}

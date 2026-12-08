@@ -5,8 +5,9 @@
 <meta name="color-scheme" content="light dark">
 <title>GPT-6.2-Sol Max (OWL AI, Codex) · LLM-OR-Capability Lahm919</title>
 <script src="../../../assets/theme.js"></script>
-<link rel="stylesheet" href="../../../assets/site.css?v=2">
+<link rel="stylesheet" href="../../../assets/site.css?v=3">
 <script src="../../../assets/filter.js" defer></script>
+<script src="../../../assets/capability.js" defer></script>
 <link rel="canonical" href="https://lahm919.github.io/LLM-OR-Capability/v1.3/runs/gpt-6-2-sol-max-2026-12-08-infinity-local-qa/">
 </head>
 <body>
@@ -22,6 +23,34 @@
 <nav class="crumb"><a href="../../../index.html">版本首页</a><span>/</span><a href="../../index.html">v1.3 榜单</a><span>/</span><strong>评测详情</strong></nav>
 <section class="hero detail-hero"><p class="eyebrow">OR-120 v1.3 / RUN REPORT</p><h1>GPT-6.2-Sol Max (OWL AI, Codex)</h1><p class="lead">OpenAI · Infinity · 2026-12-08</p></section>
 <div class="stats"><div class="stat"><span>基础分 / 1200</span><strong>983.469986</strong></div><div class="stat"><span>Infinity 速度加分</span><strong>32,891.62684</strong></div><div class="stat"><span>本轨道总分</span><strong>33,875.096826</strong></div></div><aside class="callout"><strong>正式排行 · 指定排行机实测</strong><p>站点管理者确认本机为正式排行测试机。本条采用 v1.3 入口适配后的 120 题 × 3 次实测及发布版评分器的核分结果；原版源码门禁记录另存，未作数值求解。没有事前主持封存。</p></aside>
+<section class="panel detail-panel authoring"><div class="panel-header"><h2>模型作答记录</h2></div>
+<dl class="key-values"><div><dt>Token 消耗</dt><dd>11,072,119</dd></div><div><dt>输出 Token/s</dt><dd>19.76*</dd></div><div><dt>API 成本（USD）</dt><dd>$4.1693*</dd></div></dl><p class="note">* 表示估算值。输出速度按输出 Token 除以作答墙钟时间，含工具和等待时间。成本按对应模型的官方 API 单价折算，实际账单取决于服务商和计费档位。</p><div class="language-mix"><h3>编程语言</h3><p>按参赛实现的非空源码行统计。</p><ul><li><span>Python</span><strong>100%</strong>
+<progress value="2140" max="2140" aria-hidden="true"></progress></li></ul></div></section>
+<section class="panel capability" aria-label="12 维求解能力">
+<div class="panel-header capability-head"><div><h2>12 维求解能力</h2></div></div>
+<figure class="capability-figure" data-capability-axes="[{&quot;label&quot;:&quot;LP&quot;,&quot;maximum&quot;:380,&quot;base&quot;:364.0,&quot;infinity&quot;:24564.092272061713},{&quot;label&quot;:&quot;QP&quot;,&quot;maximum&quot;:120,&quot;base&quot;:96.0,&quot;infinity&quot;:1714.5003977646677},{&quot;label&quot;:&quot;SOCP&quot;,&quot;maximum&quot;:40,&quot;base&quot;:28.0,&quot;infinity&quot;:425.5802141908516},{&quot;label&quot;:&quot;SDP&quot;,&quot;maximum&quot;:40,&quot;base&quot;:24.0,&quot;infinity&quot;:0.0},{&quot;label&quot;:&quot;MILP&quot;,&quot;maximum&quot;:360,&quot;base&quot;:310.98873784151215,&quot;infinity&quot;:6187.453956216148},{&quot;label&quot;:&quot;MIQP&quot;,&quot;maximum&quot;:40,&quot;base&quot;:24.0,&quot;infinity&quot;:0.0},{&quot;label&quot;:&quot;MISOCP&quot;,&quot;maximum&quot;:40,&quot;base&quot;:24.0,&quot;infinity&quot;:0.0},{&quot;label&quot;:&quot;MISDP&quot;,&quot;maximum&quot;:30,&quot;base&quot;:18.0,&quot;infinity&quot;:0.0},{&quot;label&quot;:&quot;MINLP-convex&quot;,&quot;maximum&quot;:40,&quot;base&quot;:24.0,&quot;infinity&quot;:0.0},{&quot;label&quot;:&quot;MINLP-nonconvex&quot;,&quot;maximum&quot;:30,&quot;base&quot;:20.24062406240624,&quot;infinity&quot;:0.0},{&quot;label&quot;:&quot;NLP-convex&quot;,&quot;maximum&quot;:40,&quot;base&quot;:24.0,&quot;infinity&quot;:0.0},{&quot;label&quot;:&quot;NLP-nonconvex&quot;,&quot;maximum&quot;:40,&quot;base&quot;:26.24062406240624,&quot;infinity&quot;:0.0}]" data-chart-mode="both">
+<div class="chart-stage" hidden><canvas role="img" aria-label="12 种模型的基础分与可用的 Infinity 速度分。具体分数见下方逐维评分。"></canvas>
+<output class="chart-tooltip" hidden></output></div>
+<figcaption class="chart-caption"><div class="chart-legend"><span class="chart-key base-key">基础分 <small>以各类题满分为满径</small></span><span class="chart-key speed-key">Infinity 速度分 <small>本次最高维度 24,564.09 分为满径</small></span></div><div class="chart-modes" role="group" aria-label="能力图筛选" hidden>
+<button type="button" data-chart-mode="both" aria-pressed="true">全部</button>
+<button type="button" data-chart-mode="base" aria-pressed="false">基础分</button>
+<button type="button" data-chart-mode="infinity" aria-pressed="false">Infinity</button></div></figcaption>
+</figure>
+<details class="chart-data"><summary>查看 12 类模型原始分数</summary><div class="table-wrap">
+<table aria-label="12 类模型原始分数"><thead><tr><th scope="col">题型</th><th scope="col" class="num">基础分 / 满分</th><th scope="col" class="num">Infinity 速度分</th></tr></thead><tbody><tr><th scope="row">LP</th><td class="num">364 / 380</td>
+<td class="num">24,564.0923</td></tr><tr><th scope="row">QP</th><td class="num">96 / 120</td>
+<td class="num">1,714.5004</td></tr><tr><th scope="row">SOCP</th><td class="num">28 / 40</td>
+<td class="num">425.5802</td></tr><tr><th scope="row">SDP</th><td class="num">24 / 40</td>
+<td class="num">0</td></tr><tr><th scope="row">MILP</th><td class="num">310.9887 / 360</td>
+<td class="num">6,187.454</td></tr><tr><th scope="row">MIQP</th><td class="num">24 / 40</td>
+<td class="num">0</td></tr><tr><th scope="row">MISOCP</th><td class="num">24 / 40</td>
+<td class="num">0</td></tr><tr><th scope="row">MISDP</th><td class="num">18 / 30</td>
+<td class="num">0</td></tr><tr><th scope="row">MINLP-convex</th><td class="num">24 / 40</td>
+<td class="num">0</td></tr><tr><th scope="row">MINLP-nonconvex</th><td class="num">20.2406 / 30</td>
+<td class="num">0</td></tr><tr><th scope="row">NLP-convex</th><td class="num">24 / 40</td>
+<td class="num">0</td></tr><tr><th scope="row">NLP-nonconvex</th><td class="num">26.2406 / 40</td>
+<td class="num">0</td></tr></tbody></table>
+</div></details></section>
 <section class="panel detail-panel"><div class="panel-header"><div><h2>施测记录</h2><p>记录的来源、运行环境和复核结论</p></div></div><dl class="key-values"><div><dt>开发商</dt><dd>OpenAI</dd></div><div><dt>评测日期</dt><dd>2026-12-08</dd></div><div><dt>试卷轨道</dt><dd>Infinity</dd></div><div><dt>评分覆盖</dt><dd>120 / 120</dd></div><div><dt>执行模式</dt><dd>本机实测（指定排行机）</dd></div><div><dt>执行计时器</dt><dd>host perf_counter</dd></div><div><dt>运行环境</dt><dd>Windows-10-10.0.26300-SP0</dd></div><div><dt>处理器</dt><dd>Intel64 Family 6 Model 198 Stepping 2, GenuineIntel</dd></div></dl><p class="note">发布版门禁另有一份 0 分记录。候选程序未启动，门禁分数未核验数学解。</p></section>
 <section class="panel detail-panel" aria-labelledby="questions"><div class="panel-header question-bar"><div><h2 id="questions">逐题答题结果与评分</h2><p id="question-count" aria-live="polite">120 道题。展开任一题查看分项得分、证据核验结论和独立运行。</p></div>
 <div class="row-filters"><label class="search">筛选题目 <input data-question-search type="search" placeholder="题号、题名或求解方法"></label><label class="search">模型类型 <select data-question-group><option value="">全部</option><option>LP</option><option>MILP</option><option>MINLP-convex</option><option>MINLP-nonconvex</option><option>MIQP</option><option>MISDP</option><option>MISOCP</option><option>NLP-convex</option><option>NLP-nonconvex</option><option>QP</option><option>SDP</option><option>SOCP</option></select></label></div></div><p class="note method-help">求解方法按参赛程序证据标注，空白表示未核实。Enhanced 表示在求解器外还有实质性算法。主持端的可行性复核不计入。</p>
