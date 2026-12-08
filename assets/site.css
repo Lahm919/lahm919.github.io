@@ -35,7 +35,7 @@ h1 span { color: var(--brand); }
 .hero-meta span { color: #e9eeff; border: 1px solid #ffffff38; border-radius: 100px; padding: .22rem .65rem; font-size: .78rem; }
 .section-heading { margin: 2.1rem 0 .8rem; }
 h2 { font-size: clamp(1.17rem,2vw,1.55rem); line-height: 1.35; letter-spacing: -.015em; }
-.version-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; }
+.version-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1rem; }
 .version-card { display: flex; flex-direction: column; background: var(--paper); border: 1px solid var(--line); border-radius: .85rem; text-decoration: none; min-height: 192px; padding: 1.2rem 1.45rem; color: var(--ink); }
 .version-card:hover { color: var(--ink); border-color: #6880c4; box-shadow: 0 8px 28px #1b274810; }
 .version-card h2 { font-size: 2rem; font-family: var(--mono); color: #263b83; }
@@ -100,7 +100,7 @@ td small { display: block; margin-top: .08rem; color: var(--muted); }
 .q-evidence pre { max-height: 20rem; overflow: auto; padding: .7rem; background: #f0f3fa; border-radius: .38rem; }
 .repeats th, .repeats td { padding: .35rem .5rem; }
 .footer { margin-top: 1.7rem; color: var(--muted); font-size: .8rem; border-top: 1px solid var(--line); }
-@media (max-width: 650px) {
+@media (max-width: 740px) {
   .shell { width: calc(100% - 28px); }
   .version-grid { grid-template-columns: 1fr; }
   .brand { gap: .4rem; font-size: .88rem; }
@@ -113,3 +113,11 @@ td small { display: block; margin-top: .08rem; color: var(--muted); }
   .board th, .board td { padding: .55rem .48rem; }
   .board td:nth-child(2) { white-space: normal; overflow-wrap: anywhere; }
 }
+
+.method-cell { min-width: 10.5rem; white-space: normal; }
+.method-name { color: var(--ink); overflow-wrap: anywhere; }
+.enhanced { background: var(--mint); color: var(--green); font-weight: 700; white-space: nowrap; }
+.method-help { margin: 0 1.15rem .65rem; }
+.version-rules { padding: .9rem 1.15rem; }
+.version-rules p { margin-top: .4rem; color: var(--muted); }
+.board-note { margin-inline: 1.15rem; }
