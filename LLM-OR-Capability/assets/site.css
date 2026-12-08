@@ -189,6 +189,9 @@ td small { display: block; margin-top: .08rem; color: var(--muted); }
   .home-rankings { grid-template-columns: 1fr; }
 }
 @media (max-width: 440px) {
+  .quick-table th, .quick-table td { padding-inline: .32rem; font-size: .72rem; }
+  .quick-table th[scope="row"] { min-width: 6rem; overflow-wrap: anywhere; }
+  .quick-table :is(th, td):last-child { padding-right: .4rem; }
   .chart-legend { gap: .3rem .6rem; }
   .chart-caption { gap: .55rem; }
 }
