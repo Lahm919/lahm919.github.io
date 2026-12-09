@@ -1,5 +1,7 @@
 'use strict';
 const normalize = (value) => value.trim().toLowerCase();
+const historySelect = document.querySelector('[data-history-select]');
+if (historySelect) historySelect.addEventListener('change', () => { window.location.assign(historySelect.value); });
 const modelSearch = document.querySelector('[data-model-search]');
 if (modelSearch) {
   const rows = Array.from(document.querySelectorAll('[data-model]'));
