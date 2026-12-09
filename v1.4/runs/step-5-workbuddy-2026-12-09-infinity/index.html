@@ -4,11 +4,11 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
 <title>Step-5 (WorkBuddy) · LLM-OR-Capability Lahm919</title>
-<link rel="icon" type="image/svg+xml" href="../../../assets/favicon.svg?v=2">
+<link rel="icon" type="image/svg+xml" href="../../../assets/favicon.svg">
 <script src="../../../assets/theme.js"></script>
-<link rel="stylesheet" href="../../../assets/site.css?v=3">
-<script src="../../../assets/filter.js" defer></script>
-<script src="../../../assets/capability.js" defer></script>
+<link rel="stylesheet" href="../../../assets/site.css?v=4">
+<script src="../../../assets/filter.js?v=2" defer></script>
+<script src="../../../assets/capability.js?v=2" defer></script>
 <link rel="canonical" href="https://lahm919.github.io/LLM-OR-Capability/v1.4/runs/step-5-workbuddy-2026-12-09-infinity/">
 </head>
 <body>
@@ -24,13 +24,15 @@
 <nav class="crumb"><a href="../../../index.html">版本首页</a><span>/</span><a href="../../index.html">v1.4 榜单</a><span>/</span><strong>评测详情</strong></nav>
 <section class="hero detail-hero"><p class="eyebrow">OR-120 v1.4 / RUN REPORT</p><h1>Step-5 (WorkBuddy)</h1><p class="lead">StepFun · Infinity · 2026-12-09</p></section>
 <div class="stats"><div class="stat"><span>基础分 / 1200</span><strong>856.092196</strong></div><div class="stat"><span>Infinity 速度加分</span><strong>130.363439</strong></div><div class="stat"><span>本轨道总分</span><strong>986.455635</strong></div></div><aside class="callout"><strong>正式排行 · 指定排行机实测</strong><p>本站授权的指定排行机实测。发布版 v1.4 执行器逐题三轮计时，候选程序通过受限 Windows AppContainer 启动。入口开销计入墙钟。附件缺少主持封存和开考材料，原始回执保留本机执行标记。M092 经主持按原规则补裁，保留原始分数文件和补裁依据。</p></aside>
-
+<section class="panel detail-panel authoring"><div class="panel-header"><h2>模型作答记录</h2></div>
+<dl class="key-values"><div><dt>Token 消耗</dt><dd>91,956,011</dd></div><div><dt>输出 Token/s</dt><dd>43.66*</dd></div></dl><p class="note">* 表示估算值。输出速度按输出 Token 除以作答墙钟时间，含工具和等待时间。</p><div class="language-mix"><h3>编程语言</h3><p>按参赛实现的非空源码行统计。</p><ul><li><span>JavaScript</span><strong>100%</strong>
+<progress value="2378" max="2378" aria-hidden="true"></progress></li></ul></div></section>
 <section class="panel capability" aria-label="12 维求解能力">
 <div class="panel-header capability-head"><div><h2>12 维求解能力</h2></div></div>
 <figure class="capability-figure" data-capability-axes="[{&quot;label&quot;:&quot;LP&quot;,&quot;maximum&quot;:380,&quot;base&quot;:318.89454860472745,&quot;infinity&quot;:76.90210946346734},{&quot;label&quot;:&quot;QP&quot;,&quot;maximum&quot;:120,&quot;base&quot;:116.0,&quot;infinity&quot;:35.98509450222928},{&quot;label&quot;:&quot;SOCP&quot;,&quot;maximum&quot;:40,&quot;base&quot;:23.999646175174167,&quot;infinity&quot;:0.0},{&quot;label&quot;:&quot;SDP&quot;,&quot;maximum&quot;:40,&quot;base&quot;:17.562559159005644,&quot;infinity&quot;:0.0},{&quot;label&quot;:&quot;MILP&quot;,&quot;maximum&quot;:360,&quot;base&quot;:248.18594791854179,&quot;infinity&quot;:10.104046006422985},{&quot;label&quot;:&quot;MIQP&quot;,&quot;maximum&quot;:40,&quot;base&quot;:10.523638956026975,&quot;infinity&quot;:0.0},{&quot;label&quot;:&quot;MISOCP&quot;,&quot;maximum&quot;:40,&quot;base&quot;:16.707189731401193,&quot;infinity&quot;:0.0},{&quot;label&quot;:&quot;MISDP&quot;,&quot;maximum&quot;:30,&quot;base&quot;:16.989309902956624,&quot;infinity&quot;:0.0},{&quot;label&quot;:&quot;MINLP-convex&quot;,&quot;maximum&quot;:40,&quot;base&quot;:13.834231710095787,&quot;infinity&quot;:0.0},{&quot;label&quot;:&quot;MINLP-nonconvex&quot;,&quot;maximum&quot;:30,&quot;base&quot;:17.395123632711893,&quot;infinity&quot;:0.0},{&quot;label&quot;:&quot;NLP-convex&quot;,&quot;maximum&quot;:40,&quot;base&quot;:32.0,&quot;infinity&quot;:7.3721893582229185},{&quot;label&quot;:&quot;NLP-nonconvex&quot;,&quot;maximum&quot;:40,&quot;base&quot;:24.0,&quot;infinity&quot;:0.0}]" data-chart-mode="both">
-<div class="chart-stage" hidden><canvas role="img" aria-label="12 种模型的基础分与可用的 Infinity 速度分。具体分数见下方逐维评分。"></canvas>
+<div class="chart-stage" hidden><canvas role="img" aria-label="12 类优化模型的求解能力图"></canvas>
 <output class="chart-tooltip" hidden></output></div>
-<figcaption class="chart-caption"><div class="chart-legend"><span class="chart-key base-key">基础分 <small>以各类题满分为满径</small></span><span class="chart-key speed-key">Infinity 速度分 <small>本次最高维度 76.9 分为满径</small></span></div><div class="chart-modes" role="group" aria-label="能力图筛选" hidden>
+<figcaption class="chart-caption"><div class="chart-legend"><span class="chart-key base-key">基础分 <small>以各类题满分为满径</small></span><span class="chart-key speed-key">Infinity 速度分 <small>log10(1 + 分数) · 本次最高维度为参照</small></span></div><div class="chart-modes" role="group" aria-label="能力图筛选" hidden>
 <button type="button" data-chart-mode="both" aria-pressed="true">全部</button>
 <button type="button" data-chart-mode="base" aria-pressed="false">基础分</button>
 <button type="button" data-chart-mode="infinity" aria-pressed="false">Infinity</button></div></figcaption>

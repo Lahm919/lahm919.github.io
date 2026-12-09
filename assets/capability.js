@@ -7,7 +7,6 @@ for (const figure of document.querySelectorAll('[data-capability-axes]')) {
   if (!context) continue;
 
   const axes = JSON.parse(figure.dataset.capabilityAxes);
-  const speedMax = Math.max(0, ...axes.map(axis => axis.infinity ?? 0));
   const controls = figure.querySelector('.chart-modes');
   const tooltip = figure.querySelector('.chart-tooltip');
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
@@ -16,6 +15,7 @@ for (const figure of document.querySelectorAll('[data-capability-axes]')) {
   let frame = 0;
   let progress = 1;
   let selected = -1;
+  let plottedModels = [];
   let size, origin, orbit, deviceScale;
 
   function point(index, distance) {
@@ -38,9 +38,17 @@ for (const figure of document.querySelectorAll('[data-capability-axes]')) {
     if (closed) context.closePath();
   }
 
-  function renderSeries(key, line, fill, maximum) {
-    const points = axes.map((axis, index) => axis[key] === null ? null :
-      point(index, orbit * progress * Math.min(1, maximum(axis) > 0 ? axis[key] / maximum(axis) : 0)));
+  function radialRatio(key, axis, speedScale) {
+    if (axis[key] === null) return null;
+    if (key === 'base') return axis.maximum > 0 ? Math.min(1, axis.base / axis.maximum) : 0;
+    return speedScale > 0 ? Math.min(1, Math.log10(1 + axis.infinity) / Math.log10(1 + speedScale)) : 0;
+  }
+
+  function renderSeries(record, key, line, fill, speedScale) {
+    const points = record.axes.map((axis, index) => {
+      const ratio = radialRatio(key, axis, speedScale);
+      return ratio === null ? null : point(index, orbit * progress * ratio);
+    });
     const complete = points.every(Boolean);
     const firstMissing = points.indexOf(null);
     const outline = complete ? points : [...points.slice(firstMissing + 1), ...points.slice(0, firstMissing)];
@@ -50,8 +58,10 @@ for (const figure of document.querySelectorAll('[data-capability-axes]')) {
       context.fill();
     }
     context.strokeStyle = line;
-    context.lineWidth = 2;
+    context.lineWidth = figure.dataset.compareView ? 2.45 : 2;
+    context.setLineDash(figure.dataset.compareView && key === 'infinity' ? [7, 5] : []);
     context.stroke();
+    context.setLineDash([]);
     context.fillStyle = line;
     for (const vertex of points) {
       if (!vertex) continue;
@@ -65,7 +75,11 @@ for (const figure of document.querySelectorAll('[data-capability-axes]')) {
   function render() {
     if (!size) return;
     const dark = document.documentElement.dataset.theme === 'dark';
-    const mode = figure.dataset.chartMode;
+    const mode = figure.dataset.chartMode || figure.dataset.compareView;
+    const comparison = figure.dataset.compareView;
+    const models = comparison ? JSON.parse(figure.dataset.compareAxes || '[]') : [{name: '', axes}];
+    plottedModels = models;
+    const modelSpeedMax = Math.max(0, ...models.flatMap(model => model.axes.map(axis => axis.infinity ?? 0)));
     const grid = dark ? '#485b82' : '#bbc6e1';
     const outline = dark ? '#6479a2' : '#8799bf';
     const ink = dark ? '#dce7ff' : '#293659';
@@ -99,11 +113,16 @@ for (const figure of document.querySelectorAll('[data-capability-axes]')) {
       }
     }
 
-    if (mode !== 'infinity') {
-      renderSeries('base', dark ? '#a6a4ff' : '#5649be', dark ? '#8a80ff36' : '#6456cf2b', axis => axis.maximum);
-    }
-    if (mode !== 'base') {
-      renderSeries('infinity', dark ? '#ffca80' : '#a5620a', dark ? '#ffb85c25' : '#e3932826', () => speedMax);
+    for (const model of models) {
+      const baseLine = model.color || (dark ? '#a6a4ff' : '#5649be');
+      const speedLine = model.color || (dark ? '#ffca80' : '#a5620a');
+      const opacity = comparison ? '16' : '2b';
+      if (mode !== 'infinity') {
+        renderSeries(model, 'base', baseLine, baseLine + (comparison ? opacity : (dark ? '36' : '2b')), modelSpeedMax);
+      }
+      if (mode !== 'base') {
+        renderSeries(model, 'infinity', speedLine, speedLine + (comparison ? opacity : (dark ? '25' : '26')), modelSpeedMax);
+      }
     }
 
     const font = Math.max(9.5, Math.min(15, size * .024));
@@ -153,13 +172,16 @@ for (const figure of document.querySelectorAll('[data-capability-axes]')) {
   function select(index) {
     if (selected === index) return;
     selected = index;
+    const mode = figure.dataset.chartMode || figure.dataset.compareView;
     tooltip.hidden = index === -1;
     if (!tooltip.hidden) {
-      const axis = axes[index];
-      const mode = figure.dataset.chartMode;
-      const values = [axis.label];
-      if (mode !== 'infinity' && axis.base !== null) values.push(`基础 ${format.format(axis.base)} / ${axis.maximum}`);
-      if (mode !== 'base' && axis.infinity !== null) values.push(`Infinity ${format.format(axis.infinity)}`);
+      const values = [axes[index].label];
+      for (const model of plottedModels) {
+        const axis = model.axes[index];
+        const prefix = model.name ? `${model.name}: ` : '';
+        if (mode !== 'infinity' && axis.base !== null) values.push(`${prefix}基础 ${format.format(axis.base)} / ${axis.maximum}`);
+        if (mode !== 'base' && axis.infinity !== null) values.push(`${prefix}Infinity ${format.format(axis.infinity)}`);
+      }
       tooltip.textContent = values.join(' · ');
     }
     render();
@@ -194,6 +216,7 @@ for (const figure of document.querySelectorAll('[data-capability-axes]')) {
   fit();
   new ResizeObserver(fit).observe(stage);
   new MutationObserver(render).observe(document.documentElement, {attributes: true, attributeFilter: ['data-theme']});
+  figure.addEventListener('chartdatachange', () => { fit(); select(-1); animate(); });
   const entrance = new IntersectionObserver(([entry]) => {
     if (!entry.isIntersecting) return;
     entrance.disconnect();
