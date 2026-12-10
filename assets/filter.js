@@ -2,6 +2,36 @@
 const normalize = (value) => value.trim().toLowerCase();
 const historySelect = document.querySelector('[data-history-select]');
 if (historySelect) historySelect.addEventListener('change', () => { window.location.assign(historySelect.value); });
+const hardwareSelect = document.querySelector('[data-hardware-select]');
+if (hardwareSelect) {
+  const query = new URLSearchParams(location.search);
+  const requested = query.get('hardware');
+  hardwareSelect.value = ['275hx', '9375f'].includes(requested) ? requested : hardwareSelect.dataset.defaultHardware;
+  const applyHardware = () => {
+    const selected = hardwareSelect.value;
+    for (const view of document.querySelectorAll('[data-hardware-view]')) {
+      view.hidden = view.dataset.hardwareView !== selected;
+    }
+    for (const note of document.querySelectorAll('[data-hardware-note]')) {
+      note.hidden = note.dataset.hardwareNote !== selected;
+    }
+    for (const link of document.querySelectorAll('[aria-label="榜单导航"] a')) {
+      const metric = link.hash.replace('#', '').replace('-9375f', '');
+      const destination = new URL(link.href);
+      destination.searchParams.set('hardware', selected);
+      destination.hash = metric + (selected === '9375f' ? '-9375f' : '');
+      link.href = destination;
+    }
+  };
+  hardwareSelect.addEventListener('change', () => {
+    const url = new URL(location.href);
+    url.searchParams.set('hardware', hardwareSelect.value);
+    url.hash = '';
+    history.replaceState(null, '', url);
+    applyHardware();
+  });
+  applyHardware();
+}
 const modelSearch = document.querySelector('[data-model-search]');
 if (modelSearch) {
   const rows = Array.from(document.querySelectorAll('[data-model]'));

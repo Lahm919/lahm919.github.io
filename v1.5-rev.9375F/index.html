@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>v1.5 rev.9375F Infinity 榜单 · LLM-OR-Capability Lahm919</title>
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<script src="../assets/theme.js"></script>
+<link rel="stylesheet" href="../assets/site.css?v=4">
+<script src="../assets/filter.js?v=2" defer></script>
+
+<link rel="canonical" href="https://lahm919.github.io/LLM-OR-Capability/v1.5-rev.9375F/">
+</head>
+<body>
+<a class="skip" href="#content">跳至内容</a>
+<header class="masthead"><div class="shell mast-inner">
+<a class="brand" href="../index.html"><span class="mark" aria-hidden="true">∑</span><span>LLM-OR-Capability <small>Lahm919</small></span></a>
+<div class="mast-actions"><span class="stamp"><i></i> 公开榜单</span>
+<div class="theme-control" role="group" aria-label="显示主题" hidden>
+<button type="button" data-set-theme="light" aria-pressed="false">日间</button>
+<button type="button" data-set-theme="dark" aria-pressed="false">夜间</button>
+</div></div></div></header>
+<main class="shell" id="content">
+<nav class="crumb"><a href="../index.html">版本首页</a><span>/</span><strong>v1.5 rev.9375F</strong></nav>
+<section class="hero version-hero"><p class="eyebrow">OR-120 / LEADERBOARDS</p><h1>OR-120 <span>v1.5 rev.9375F Infinity</span></h1><p class="lead">Infinity 开放工具赛道，统一 Windows Server 原生评分环境。</p></section>
+<div class="toolbar"><nav aria-label="榜单导航"><a href="#total">总分榜</a><a href="#base">基础分榜</a><a href="#infinity">Infinity 分榜</a></nav></div><p id="model-filter-note" class="note" role="status" hidden>没有匹配的模型。</p><p class="note">该版本暂无评测记录。三张榜单保留，待导入结果后显示。</p>
+<section class="board panel" id="total" aria-labelledby="heading-total" data-board-metric="total"><div class="panel-header"><div><h2 id="heading-total">总分榜</h2><p>标准版按基础分；Infinity 按基础分加速度分。两条轨道各自排名。</p></div><span class="count">0 条正式成绩</span></div><p class="empty">暂无符合条件的正式成绩。</p></section><section class="board panel" id="base" aria-labelledby="heading-base" data-board-metric="base"><div class="panel-header"><div><h2 id="heading-base">基础分榜</h2><p>按首轮基础得分排序，满分 1200；表内保留试卷轨道。</p></div><span class="count">0 条正式成绩</span></div><p class="empty">暂无符合条件的正式成绩。</p></section><section class="board panel" id="infinity" aria-labelledby="heading-infinity" data-board-metric="infinity"><div class="panel-header"><div><h2 id="heading-infinity">Infinity 分榜</h2><p>按速度加分排序；只收录 Infinity 轨道的速度分。</p></div><span class="count">0 条正式成绩</span></div><p class="empty">暂无符合条件的正式成绩。</p></section><section class="panel version-rules"><h2>rev.9375F 原生服务器评分环境</h2>
+<p>本版为 Infinity 赛道，答题时可联网查阅资料、使用工具和有权使用的开源求解器，也可调用本机 COPT 9.0.1。正式评分时候选进程离线运行。本版使用独立题卷与独立榜单，不与 v1.3、v1.4 或 v1.5 笔记本成绩混排。</p>
+<p>评分环境为双路 AMD EPYC 9375F、12 × 96 GiB DDR5-6400、双 RTX 5060 Ti 16 GiB、Windows Server x64，平台配置记录 COPT 9.0.1。v1.4 rev.9375F 禁止候选调用优化求解器；该主机工具供主持评分复核使用。旧版 v1.5 仍使用 Ultra 9 275HX 笔记本和 COPT 8.0.7。</p>
+<p>执行器等待候选完成初始化并发出 READY 后，在投递题目数据前开始计时，到完整接收最终结果时停止。设总耗时为 T 秒，T≤60 倍率为 1，60&lt;T&lt;180 倍率为 (180−T)/120，T≥180 强制终止且该题为 0 分。90、120、150 秒倍率依次为 0.75、0.50、0.25。Gap 使用无量纲小数，网页以百分数显示。有全局证书时，Gap ≤ 0.0001 得质量分 8 分，否则为 min(8, 0.0008/Gap)；虚拟 Gap 的质量分减半，最多 4 分。Infinity 每题独立运行三次，只有三轮均在 60 秒内正常完成且各得 10 分才取得 1/t 速度加分。</p></section></main>
+<footer class="shell footer"><a href="../index.html">版本首页</a><span>OR-120 · Lahm919</span><p class="site-note">本页仅列 rev.9375F 原生服务器成绩。评分平台为双路 EPYC 9375F、12 × 96 GiB DDR5-6400、双 RTX 5060 Ti 和 Windows Server x64，环境配置为 COPT 9.0.1。</p></footer>
+<!-- Cloudflare Web Analytics -->
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "af364e8c4a4743b18451eda01262701c"}'></script>
+<!-- End Cloudflare Web Analytics -->
+</body></html>

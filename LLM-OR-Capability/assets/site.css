@@ -56,10 +56,10 @@ h1 span { color: var(--brand); }
 .hero-meta span { color: #e9eeff; border: 1px solid #ffffff38; border-radius: 100px; padding: .22rem .65rem; font-size: .78rem; }
 .section-heading { margin: 2.1rem 0 .8rem; }
 h2 { font-size: clamp(1.17rem,2vw,1.55rem); line-height: 1.35; letter-spacing: -.015em; }
-.version-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1rem; }
+.version-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 1rem; }
 .version-card { display: flex; flex-direction: column; background: var(--paper); border: 1px solid var(--line); border-radius: .85rem; text-decoration: none; min-height: 192px; padding: 1.2rem 1.45rem; color: var(--ink); }
 .version-card:hover { color: var(--ink); border-color: var(--accent-line); box-shadow: 0 8px 28px #1b274810; }
-.version-card h2 { font-size: 2rem; font-family: var(--mono); color: var(--brand-strong); }
+.version-card h2 { overflow-wrap: anywhere; font-size: clamp(1.25rem,2.4vw,1.7rem); font-family: var(--mono); color: var(--brand-strong); }
 .version-card p { color: var(--muted); margin: .25rem 0 1rem; }
 .card-stripe, .card-tail { display: flex; justify-content: space-between; align-items: center; gap: .5rem; }
 .card-stripe { color: var(--brand); font: 700 .72rem var(--mono); letter-spacing: .1em; }
@@ -238,4 +238,19 @@ td small { display: block; margin-top: .08rem; color: var(--muted); }
   .quick-table :is(th, td):last-child { padding-right: .4rem; }
   .chart-legend { gap: .3rem .6rem; }
   .chart-caption { gap: .55rem; }
+}
+
+.version-heading { display: flex; justify-content: space-between; align-items: end; gap: 1rem; position: relative; }
+.legacy-control > summary { color: var(--brand-strong); border: 1px solid var(--control-line); border-radius: .45rem; padding: .42rem .82rem; cursor: pointer; font-weight: 700; list-style: none; background: var(--paper); }
+.legacy-control > summary::-webkit-details-marker { display: none; }
+.legacy-control > summary::after { content: ' +'; }
+.legacy-control[open] > summary::after { content: ' −'; }
+.legacy-panel { position: absolute; right: 0; top: calc(100% + .4rem); z-index: 5; width: min(100%, 44rem); padding: .85rem; border: 1px solid var(--line); border-radius: .65rem; background: var(--paper); box-shadow: 0 12px 32px #101b3c24; }
+.legacy-panel > h3 { margin: 0 0 .4rem; font-size: 1rem; }
+.legacy-panel > a { font-size: .88rem; font-weight: 700; }
+.legacy-panel .home-rankings { display: block; margin-top: .7rem; }
+.legacy-panel .panel { margin-bottom: 0; }
+
+@media (min-width: 741px) and (max-width: 1040px) {
+  .version-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
 }
