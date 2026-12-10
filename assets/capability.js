@@ -6,7 +6,7 @@ for (const figure of document.querySelectorAll('[data-capability-axes]')) {
   const context = canvas.getContext('2d');
   if (!context) continue;
 
-  const axes = JSON.parse(figure.dataset.capabilityAxes);
+  let axes = JSON.parse(figure.dataset.capabilityAxes);
   const controls = figure.querySelector('.chart-modes');
   const tooltip = figure.querySelector('.chart-tooltip');
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
@@ -187,15 +187,22 @@ for (const figure of document.querySelectorAll('[data-capability-axes]')) {
     render();
   }
 
-  canvas.addEventListener('pointermove', event => {
+  function pick(event) {
     const box = canvas.getBoundingClientRect();
     const x = event.clientX - box.left - origin;
     const y = event.clientY - box.top - origin;
     const distance = Math.hypot(x, y);
     const index = Math.round((Math.atan2(y, x) + Math.PI / 2) * axes.length / turn + axes.length) % axes.length;
     select(distance < orbit * .15 || distance > orbit * 1.56 ? -1 : index);
+  }
+  canvas.addEventListener('pointermove', pick);
+  // Touch: a tap fires pointerdown without pointermove, and pointerleave fires on finger lift,
+  // so select on pointerdown and keep the tooltip after a touch lifts.
+  canvas.addEventListener('pointerdown', pick);
+  canvas.addEventListener('pointerleave', event => {
+    if (event.pointerType === 'touch' || event.pointerType === 'pen') return;
+    select(-1);
   });
-  canvas.addEventListener('pointerleave', () => select(-1));
 
   if (controls) {
     const buttons = controls.querySelectorAll('button');
@@ -216,7 +223,12 @@ for (const figure of document.querySelectorAll('[data-capability-axes]')) {
   fit();
   new ResizeObserver(fit).observe(stage);
   new MutationObserver(render).observe(document.documentElement, {attributes: true, attributeFilter: ['data-theme']});
-  figure.addEventListener('chartdatachange', () => { fit(); select(-1); animate(); });
+  figure.addEventListener('chartdatachange', () => {
+    try { axes = JSON.parse(figure.dataset.capabilityAxes); } catch (error) { return; }
+    select(-1);
+    fit();
+    if (progress < 1) animate();
+  });
   const entrance = new IntersectionObserver(([entry]) => {
     if (!entry.isIntersecting) return;
     entrance.disconnect();

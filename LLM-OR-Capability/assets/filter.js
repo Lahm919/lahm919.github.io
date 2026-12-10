@@ -39,65 +39,152 @@ if (modelSearch) {
     const needle = normalize(modelSearch.value);
     for (const row of rows) {
       row.hidden = !normalize(row.dataset.modelText || row.textContent).includes(needle);
-      if (row.hidden) {
-        const checkbox = row.querySelector('[data-compare-model]');
-        if (checkbox && checkbox.checked) {
-          checkbox.checked = false;
-          checkbox.dispatchEvent(new Event('change'));
-        }
-      }
     }
-    document.querySelector('#model-filter-note').hidden = rows.some((row) => !row.hidden);
+    const filterNote = document.querySelector('#model-filter-note');
+    if (filterNote) filterNote.hidden = rows.some((row) => !row.hidden);
   });
 }
 
+// Hover / focus / touch on a model row updates the board's 12-dimension profile.
+// Leaving a row intentionally keeps the last model displayed.
+for (const board of document.querySelectorAll('.board')) {
+  const profile = board.querySelector('.board-profile');
+  const figure = profile && profile.querySelector('[data-capability-axes]');
+  if (!figure) continue;
+  const rows = Array.from(board.querySelectorAll('[data-model][data-chart-axes]'));
+  let active = rows.find((row) => row.hasAttribute('data-ranked')) || null;
+  if (active) active.classList.add('is-active-profile');
+  const show = (row) => {
+    if (row === active) return;
+    if (active) active.classList.remove('is-active-profile');
+    active = row;
+    row.classList.add('is-active-profile');
+    const link = profile.querySelector('.capability-head p a');
+    if (link) {
+      link.textContent = row.dataset.modelName;
+      link.setAttribute('href', row.dataset.modelHref);
+    }
+    const canvas = figure.querySelector('canvas');
+    if (canvas) canvas.setAttribute('aria-label', '12 类优化模型的求解能力图 · ' + row.dataset.modelName);
+    figure.dataset.capabilityAxes = row.dataset.chartAxes;
+    figure.dispatchEvent(new Event('chartdatachange'));
+  };
+  for (const row of rows) {
+    for (const type of ['pointerenter', 'mouseenter', 'focusin', 'touchstart', 'pointerdown']) {
+      row.addEventListener(type, () => show(row), {passive: true});
+    }
+  }
+}
+
 for (const comparison of document.querySelectorAll('[data-model-comparison]')) {
-  const checks = Array.from(comparison.closest('.board').querySelectorAll('[data-compare-model]'));
+  const board = comparison.closest('.board');
   const apply = comparison.querySelector('[data-compare-apply]');
   const panel = comparison.querySelector('[data-compare-panel]');
   const close = comparison.querySelector('[data-compare-close]');
   const status = comparison.querySelector('[data-compare-status]');
+  const legend = comparison.querySelector('[data-compare-legend]');
+  const search = comparison.querySelector('[data-compare-search]');
+  const list = comparison.querySelector('[data-compare-candidates]');
+  const empty = comparison.querySelector('[data-compare-empty]');
+  const chart = comparison.querySelector('[data-compare-view]');
   const limit = 5;
+  const palette = ['#467bd9', '#d77838', '#259b83', '#a077d5', '#d95a91'];
+  const candidates = Array.from(board.querySelectorAll('[data-model][data-ranked]')).map((row) => {
+    const small = row.querySelector('small');
+    return {
+      name: row.dataset.modelName,
+      provider: small && small.firstChild ? small.firstChild.textContent : '',
+      text: normalize(row.dataset.modelText || row.dataset.modelName || ''),
+      axes: row.dataset.chartAxes,
+    };
+  });
+  let picked = [];
+  const toggles = [];
+  const items = [];
 
-  function sync() {
-    const selected = checks.filter(check => check.checked);
-    apply.textContent = `比较所选模型（${selected.length}）`;
-    apply.disabled = selected.length < 2;
-    for (const check of checks) {
-      check.disabled = !check.checked && selected.length >= limit;
+  candidates.forEach((item, index) => {
+    const li = document.createElement('li');
+    li.className = 'compare-candidate';
+    const label = document.createElement('span');
+    label.className = 'compare-candidate-name';
+    label.textContent = item.name;
+    if (item.provider) {
+      const small = document.createElement('small');
+      small.textContent = item.provider;
+      label.append(small);
     }
-    panel.hidden = true;
-    apply.setAttribute('aria-expanded', 'false');
-    status.textContent = selected.length === 1 ? '再选一个模型即可对比。' : '';
+    const toggle = document.createElement('button');
+    toggle.type = 'button';
+    toggle.className = 'compare-toggle';
+    toggle.addEventListener('click', () => {
+      if (picked.includes(index)) picked = picked.filter((value) => value !== index);
+      else if (picked.length < limit) picked.push(index);
+      sync();
+    });
+    li.append(label, toggle);
+    list.append(li);
+    toggles.push(toggle);
+    items.push(li);
+  });
+
+  function filterCandidates() {
+    const needle = normalize(search.value);
+    candidates.forEach((item, index) => { items[index].hidden = !item.text.includes(needle); });
   }
 
-  for (const check of checks) check.addEventListener('change', sync);
-  apply.addEventListener('click', () => {
-    const selected = checks.filter(check => check.checked);
-    if (selected.length < 2) return;
-    const runs = selected.map(check => ({
-      name: check.dataset.modelName,
-      axes: JSON.parse(check.dataset.chartAxes),
+  function sync() {
+    const runs = picked.map((index, order) => ({
+      name: candidates[index].name,
+      axes: JSON.parse(candidates[index].axes),
+      color: palette[order],
     }));
-    const palette = ['#467bd9', '#d77838', '#259b83', '#a077d5', '#d95a91'];
-    runs.forEach((run, i) => { run.color = palette[i]; });
-    panel.hidden = false;
-    for (const chart of panel.querySelectorAll('[data-compare-view]')) {
-      chart.dataset.compareAxes = JSON.stringify(runs);
-      chart.querySelector('canvas').setAttribute('aria-label', '12 维雷达对比图 · ' + runs.map(run => run.name).join('、'));
-      chart.dispatchEvent(new Event('chartdatachange'));
-    }
-    const legend = comparison.querySelector('[data-compare-legend]');
+    candidates.forEach((item, index) => {
+      const on = picked.includes(index);
+      toggles[index].textContent = on ? '✓ 已选' : '+ 添加';
+      toggles[index].setAttribute('aria-pressed', String(on));
+      toggles[index].disabled = !on && picked.length >= limit;
+      items[index].classList.toggle('is-picked', on);
+    });
     legend.replaceChildren();
-    runs.forEach(run => {
+    runs.forEach((run, order) => {
       const chip = document.createElement('span');
       chip.className = 'compare-chip';
       chip.setAttribute('role', 'listitem');
       chip.style.setProperty('--compare-color', run.color);
-      chip.textContent = run.name;
+      const name = document.createElement('span');
+      name.textContent = run.name;
+      const remove = document.createElement('button');
+      remove.type = 'button';
+      remove.className = 'compare-chip-remove';
+      remove.setAttribute('aria-label', '移除 ' + run.name);
+      remove.textContent = '×';
+      remove.addEventListener('click', () => {
+        picked.splice(order, 1);
+        sync();
+      });
+      chip.append(name, remove);
       legend.append(chip);
     });
-    apply.setAttribute('aria-expanded', 'true');
+    status.textContent = picked.length < 2
+      ? `已选 ${picked.length} / ${limit} 个模型；至少选择 2 个模型以生成对比图`
+      : `已选 ${picked.length} / ${limit} 个模型`;
+    empty.hidden = runs.length >= 2;
+    if (runs.length >= 2) {
+      chart.dataset.compareAxes = JSON.stringify(runs);
+      chart.querySelector('canvas').setAttribute('aria-label', '12 维雷达对比图 · ' + runs.map((run) => run.name).join('、'));
+      chart.hidden = false;
+      chart.dispatchEvent(new Event('chartdatachange'));
+    } else {
+      chart.hidden = true;
+    }
+  }
+
+  search.addEventListener('input', filterCandidates);
+  apply.addEventListener('click', () => {
+    const open = panel.hidden;
+    panel.hidden = !open;
+    apply.setAttribute('aria-expanded', String(open));
+    if (open) search.focus();
   });
   close.addEventListener('click', () => {
     panel.hidden = true;
