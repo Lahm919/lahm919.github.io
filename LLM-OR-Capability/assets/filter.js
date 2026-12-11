@@ -89,9 +89,12 @@ for (const comparison of document.querySelectorAll('[data-model-comparison]')) {
   const chart = comparison.querySelector('[data-compare-view]');
   const limit = 5;
   const palette = ['#467bd9', '#d77838', '#259b83', '#a077d5', '#d95a91'];
-  const candidates = Array.from(board.querySelectorAll('[data-model][data-ranked]')).map((row) => {
+  const rankedRows = Array.from(board.querySelectorAll('[data-model][data-ranked]'));
+  const candidates = rankedRows.map((row) => {
     const small = row.querySelector('small');
     return {
+      row,
+      rowCheck: row.querySelector('[data-compare-row-check]'),
       name: row.dataset.modelName,
       provider: small && small.firstChild ? small.firstChild.textContent : '',
       text: normalize(row.dataset.modelText || row.dataset.modelName || ''),
@@ -101,6 +104,12 @@ for (const comparison of document.querySelectorAll('[data-model-comparison]')) {
   let picked = [];
   const toggles = [];
   const items = [];
+
+  function toggleIndex(index) {
+    if (picked.includes(index)) picked = picked.filter((value) => value !== index);
+    else if (picked.length < limit) picked.push(index);
+    sync();
+  }
 
   candidates.forEach((item, index) => {
     const li = document.createElement('li');
@@ -116,11 +125,17 @@ for (const comparison of document.querySelectorAll('[data-model-comparison]')) {
     const toggle = document.createElement('button');
     toggle.type = 'button';
     toggle.className = 'compare-toggle';
-    toggle.addEventListener('click', () => {
-      if (picked.includes(index)) picked = picked.filter((value) => value !== index);
-      else if (picked.length < limit) picked.push(index);
-      sync();
-    });
+    toggle.addEventListener('click', () => toggleIndex(index));
+    if (item.rowCheck) {
+      item.rowCheck.addEventListener('change', () => {
+        if (item.rowCheck.checked) {
+          if (!picked.includes(index) && picked.length < limit) picked.push(index);
+        } else {
+          picked = picked.filter((value) => value !== index);
+        }
+        sync();
+      });
+    }
     li.append(label, toggle);
     list.append(li);
     toggles.push(toggle);
@@ -144,6 +159,11 @@ for (const comparison of document.querySelectorAll('[data-model-comparison]')) {
       toggles[index].setAttribute('aria-pressed', String(on));
       toggles[index].disabled = !on && picked.length >= limit;
       items[index].classList.toggle('is-picked', on);
+      item.row.classList.toggle('is-compare-picked', on);
+      if (item.rowCheck) {
+        item.rowCheck.checked = on;
+        item.rowCheck.disabled = !on && picked.length >= limit;
+      }
     });
     legend.replaceChildren();
     runs.forEach((run, order) => {
@@ -183,11 +203,13 @@ for (const comparison of document.querySelectorAll('[data-model-comparison]')) {
   apply.addEventListener('click', () => {
     const open = panel.hidden;
     panel.hidden = !open;
+    board.classList.toggle('is-comparing', open);
     apply.setAttribute('aria-expanded', String(open));
     if (open) search.focus();
   });
   close.addEventListener('click', () => {
     panel.hidden = true;
+    board.classList.remove('is-comparing');
     apply.setAttribute('aria-expanded', 'false');
     apply.focus();
   });
