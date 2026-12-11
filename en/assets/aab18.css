@@ -1,6 +1,10 @@
-.aab-overview { display: grid; grid-template-columns: minmax(0, 2.3fr) minmax(280px, 1fr); gap: 1rem; align-items: start; }
-.aab-overview > .board { grid-column: 1; }
-.aab-overview > .aab-chart { grid-column: 2; grid-row: 1 / span 2; }
+.aab-overview { display: grid; gap: 1rem; }
+[data-site="aab18"] .board-layout { grid-template-columns: minmax(0, 1fr) clamp(260px, 26%, 350px); }
+[data-site="aab18"] .board-profile .aab-chart { margin-bottom: 0; }
+[data-aab-profile-row].is-active-profile > :is(td, th) { background: var(--soft); }
+[data-aab-profile-row].is-active-profile > td:first-child { box-shadow: inset 3px 0 0 var(--brand); }
+[data-aab-profile-row].is-compare-picked > :is(td, th) { background: var(--row-target); }
+[data-aab-profile-row]:focus-visible { outline: 2px solid var(--brand); outline-offset: -2px; }
 .aab-detail-grid { display: grid; grid-template-columns: minmax(280px, 1fr) minmax(0, 1.5fr); gap: 1rem; align-items: start; }
 .aab-domains { padding-bottom: 1rem; }
 .aab-domains > h3 { padding: .2rem 1.15rem; margin: .4rem 0; font-size: 1rem; }
@@ -18,9 +22,8 @@
 .aab-copy p + p { margin-top: .85rem; }
 .aab-toolbar { margin-top: 1rem; }
 @media (max-width: 1050px) {
-  .aab-overview, .aab-detail-grid { grid-template-columns: 1fr; }
-  .aab-overview > .board, .aab-overview > .aab-chart { grid-column: auto; grid-row: auto; }
-  .aab-overview > .aab-chart { max-width: 650px; width: 100%; justify-self: center; }
+  .aab-detail-grid, [data-site="aab18"] .board-layout { grid-template-columns: 1fr; }
+  [data-site="aab18"] .board-profile { position: static; max-width: 650px; width: 100%; justify-self: center; }
 }
 @media (max-width: 640px) {
   .aab-domain-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; margin-inline: .7rem; }

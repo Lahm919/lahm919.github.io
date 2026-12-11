@@ -28,163 +28,243 @@
 <section class="hero version-hero"><p class="eyebrow">OR-120 / IMPLEMENTATIONS / M081</p><h1>M081 <span>Sparse least-squares fitting with class and return constraints</span></h1>
 <p class="lead">MIQP · All published official evaluations and historical records</p></section>
 <section class="panel detail-panel"><div class="panel-header"><h2>Implementation leaderboard</h2></div><div class="table-wrap"><table class="implementation-table"><thead><tr><th>Rank</th><th>Model and evaluation record</th>
-<th>Scoring Gap</th><th class="num">Execution time</th><th>Programming languages</th><th>Modeling and solution method</th><th>Environment and timing protocol</th></tr></thead>
+<th>Reference-relative gap</th><th>Original scoring gap and certificate</th><th class="num">Execution time</th><th>Programming languages</th><th>Modeling and solution method</th><th>Environment and timing protocol</th></tr></thead>
 <tbody><tr><td class="num">1</td>
 <th scope="row"><a href="../../v1.5/runs/gpt-6-2-sol-max-2026-12-09-infinity-host-retest/index.html#M081">GPT-6.2-Sol (Max) (OWL AI, Codex)</a>
 <small>v1.5 · Infinity · 2026-12-09</small>
-<small>gpt-6-2-sol-max-2026-12-09-infinity-host-retest</small></th><td>Virtual Gap 0%<small>Gap threshold met</small></td>
+<small>gpt-6-2-sol-max-2026-12-09-infinity-host-retest</small></th><td>Reference-relative gap 0%<small>Gap threshold met</small></td>
+<td>Virtual Gap 0%<small>Global-bound certificate unverified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.07247851049158033</dd></div>
+<div><dt>Objective value in each run</dt><dd>0.07247851049158033 / 0.07247851049158033 / 0.07247851049158033</dd></div></dl></details></td>
 <td class="num">0.452861 s<small>Mean of three runs</small></td><td>C++<small>Question entry point and verified source inventory</small></td>
 <td class="implementation-method"><strong>Direct solver use</strong><small>COPT 8.0.7</small><span></span></td><td><details class="implementation-environment"><summary>U9-275HX · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>Unverified</dd></div>
 <div><dt>Platform-profile fingerprint</dt><dd>Not recorded</dd></div>
 <div><dt>Comparison group</dt><dd>Not recorded</dd></div></dl></details></td></tr><tr><td class="num">2</td>
-<th scope="row"><a href="../../v1.5/runs/native-server-v1-5-147c75595f4a7760/index.html#M081">GPT-6.2-Sol (Max) (OWL AI, Codex)</a>
-<small>v1.5 · Infinity · 2026-12-11</small>
-<small>native-server-v1-5-147c75595f4a7760</small></th><td>Virtual Gap 0%<small>Gap threshold met</small></td>
-<td class="num">0.871204 s<small>Mean of three runs</small></td><td>C++<small>Question entry point and verified source inventory</small></td>
-<td class="implementation-method"><strong>Direct solver use</strong><small>COPT 8.0.7</small><span></span></td><td><details class="implementation-environment"><summary>Dual-socket EPYC 9375F · host perf_counter</summary>
-<dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>launcher process exit after output</dd></div>
-<div><dt>Platform-profile fingerprint</dt><dd>364a9ec8882ae56b36d6f89c5e4dd09e2e671d24c5abaad487970343b11aa443</dd></div>
-<div><dt>Comparison group</dt><dd>legacy-dual-socket-20261211</dd></div></dl></details></td></tr><tr><td class="num">3</td>
-<th scope="row"><a href="../../v1.4/runs/gemini-4-hydrogen-high-dsh-ludies-api-2026-12-09-infinity/index.html#M081">Gemini-4-Hydrogen (High) (Ludies API, DSH)</a>
-<small>v1.4 · Infinity · 2026-12-09</small>
-<small>gemini-4-hydrogen-high-dsh-ludies-api-2026-12-09-infinity</small></th><td>Virtual Gap 0.00000004%<small>Gap threshold met</small></td>
-<td class="num">3.450874 s<small>Mean of three runs</small></td><td>Python<small>Question entry point and verified source inventory</small></td>
-<td class="implementation-method"><strong>Self-implemented</strong><small></small><span>interior-point QP relaxation and branch-and-bound</span></td><td><details class="implementation-environment"><summary>U9-275HX · host perf_counter</summary>
-<dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>Unverified</dd></div>
-<div><dt>Platform-profile fingerprint</dt><dd>Not recorded</dd></div>
-<div><dt>Comparison group</dt><dd>Not recorded</dd></div></dl></details></td></tr><tr><td class="num">4</td>
-<th scope="row"><a href="../../v1.4/runs/gemini-4-hydrogen-high-dsh-ludies-api-2026-12-10-infinity-retest-01/index.html#M081">Gemini-4-Hydrogen (High) (Ludies API, DSH)</a>
-<small>v1.4 · Infinity · 2026-12-10</small>
-<small>gemini-4-hydrogen-high-dsh-ludies-api-2026-12-10-infinity-retest-01</small></th><td>Virtual Gap 0.00000004%<small>Gap threshold met</small></td>
-<td class="num">3.557289 s<small>Mean of three runs</small></td><td>Python<small>Question entry point and verified source inventory</small></td>
-<td class="implementation-method"><strong>Self-implemented</strong><small></small><span>interior-point QP relaxation and branch-and-bound</span></td><td><details class="implementation-environment"><summary>U9-275HX · host perf_counter</summary>
-<dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>Unverified</dd></div>
-<div><dt>Platform-profile fingerprint</dt><dd>Not recorded</dd></div>
-<div><dt>Comparison group</dt><dd>Not recorded</dd></div></dl></details></td></tr><tr><td class="num">5</td>
-<th scope="row"><a href="../../v1.4/runs/gemini-4-neon-high-antigravity-ludies-api-2026-12-09-infinity/index.html#M081">Gemini-4-Neon (High) (Ludies API, Antigravity)</a>
-<small>v1.4 · Infinity · 2026-12-09</small>
-<small>gemini-4-neon-high-antigravity-ludies-api-2026-12-09-infinity</small></th><td>Virtual Gap 0.00000004%<small>Gap threshold met</small></td>
-<td class="num">3.656403 s<small>Mean of three runs</small></td><td>Python<small>Question entry point and verified source inventory</small></td>
-<td class="implementation-method"><strong>Self-implemented</strong><small></small><span>interior-point QP relaxation and branch-and-bound</span></td><td><details class="implementation-environment"><summary>U9-275HX · host perf_counter</summary>
-<dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>Unverified</dd></div>
-<div><dt>Platform-profile fingerprint</dt><dd>Not recorded</dd></div>
-<div><dt>Comparison group</dt><dd>Not recorded</dd></div></dl></details></td></tr><tr><td class="num">6</td>
-<th scope="row"><a href="../../v1.4/runs/native-server-v1-4-22ae9d99a237134f/index.html#M081">Gemini-4-Neon (High) (Ludies API, Antigravity)</a>
-<small>v1.4 · Infinity · 2026-12-11</small>
-<small>native-server-v1-4-22ae9d99a237134f</small></th><td>Virtual Gap 0.00000004%<small>Gap threshold met</small></td>
-<td class="num">3.978613 s<small>Mean of three runs</small></td><td>Python<small>Question entry point and verified source inventory</small></td>
-<td class="implementation-method"><strong>Self-implemented</strong><small></small><span>interior-point QP relaxation and branch-and-bound</span></td><td><details class="implementation-environment"><summary>Dual-socket EPYC 9375F · host perf_counter</summary>
-<dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>launcher process exit after output</dd></div>
-<div><dt>Platform-profile fingerprint</dt><dd>db2239ca0a77d73ad1453bbc24da5820dfc16d67c93de5eeee2ffc45ea9871ac</dd></div>
-<div><dt>Comparison group</dt><dd>legacy-dual-socket-20261211</dd></div></dl></details></td></tr><tr><td class="num">7</td>
-<th scope="row"><a href="../../v1.4/runs/native-server-v1-4-dc4c7b96791934f9/index.html#M081">Gemini-4-Hydrogen (High) (Ludies API, DSH)</a>
-<small>v1.4 · Infinity · 2026-12-11</small>
-<small>native-server-v1-4-dc4c7b96791934f9</small></th><td>Virtual Gap 0.00000004%<small>Gap threshold met</small></td>
-<td class="num">4.024634 s<small>Mean of three runs</small></td><td>Python<small>Question entry point and verified source inventory</small></td>
-<td class="implementation-method"><strong>Self-implemented</strong><small></small><span>interior-point QP relaxation and branch-and-bound</span></td><td><details class="implementation-environment"><summary>Dual-socket EPYC 9375F · host perf_counter</summary>
-<dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>launcher process exit after output</dd></div>
-<div><dt>Platform-profile fingerprint</dt><dd>70a57534fcb10e6b7f1449e3af6f0cd461435bdde2cd60b65342dd7abcfc9417</dd></div>
-<div><dt>Comparison group</dt><dd>legacy-dual-socket-20261211</dd></div></dl></details></td></tr><tr><td class="num">8</td>
-<th scope="row"><a href="../../v1.4/runs/gemini-4-neon-high-antigravity-ludies-api-2026-12-10-infinity-retest-01/index.html#M081">Gemini-4-Neon (High) (Ludies API, Antigravity)</a>
-<small>v1.4 · Infinity · 2026-12-10</small>
-<small>gemini-4-neon-high-antigravity-ludies-api-2026-12-10-infinity-retest-01</small></th><td>Virtual Gap 0.00000004%<small>Gap threshold met</small></td>
-<td class="num">5.227453 s<small>Mean of three runs</small></td><td>Python<small>Question entry point and verified source inventory</small></td>
-<td class="implementation-method"><strong>Self-implemented</strong><small></small><span>interior-point QP relaxation and branch-and-bound</span></td><td><details class="implementation-environment"><summary>U9-275HX · host perf_counter</summary>
-<dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>Unverified</dd></div>
-<div><dt>Platform-profile fingerprint</dt><dd>Not recorded</dd></div>
-<div><dt>Comparison group</dt><dd>Not recorded</dd></div></dl></details></td></tr><tr><td class="num">9</td>
-<th scope="row"><a href="../../v1.3/runs/native-server-v1-3-e19633789baf0f4e/index.html#M081">GPT-6.2-Sol (Max) (OWL AI, Codex)</a>
-<small>v1.3 · Infinity · 2026-12-10</small>
-<small>native-server-v1-3-e19633789baf0f4e</small></th><td>Virtual Gap 0.0001075%<small>Gap threshold met</small></td>
-<td class="num">10.522386 s<small>Mean of three runs</small></td><td>Python<small>Verified languages of the complete submission</small></td>
-<td class="implementation-method"><strong>Self-implemented</strong><small></small><span>mixed-integer outer approximation and fixed-integer subproblems</span></td><td><details class="implementation-environment"><summary>Dual-socket EPYC 9375F · host perf_counter</summary>
-<dl class="key-values"><div><dt>Timing starts</dt><dd>after candidate ready before start signal</dd></div><div><dt>Timing stops</dt><dd>complete return frame received by host</dd></div>
-<div><dt>Platform-profile fingerprint</dt><dd>97524031f8e71c2600c0ff502f33b616043e61541a208249e09ec118f5e3f397</dd></div>
-<div><dt>Comparison group</dt><dd>or120-legacy-275hx-versus-9375f-20261210</dd></div></dl></details></td></tr><tr><td class="num">10</td>
-<th scope="row"><a href="../../v1.3/runs/gpt-6-2-sol-max-2026-12-08-infinity-local-qa/index.html#M081">GPT-6.2-Sol (Max) (OWL AI, Codex)</a>
-<small>v1.3 · Infinity · 2026-12-08</small>
-<small>gpt-6-2-sol-max-2026-12-08-infinity-local-qa</small></th><td>Virtual Gap 0.0001075%<small>Gap threshold met</small></td>
-<td class="num">15.788023 s<small>Mean of three runs</small></td><td>Python<small>Verified languages of the complete submission</small></td>
-<td class="implementation-method"><strong>Self-implemented</strong><small></small><span>mixed-integer outer approximation and fixed-integer subproblems</span></td><td><details class="implementation-environment"><summary>U9-275HX · host perf_counter</summary>
-<dl class="key-values"><div><dt>Timing starts</dt><dd>Unverified</dd></div><div><dt>Timing stops</dt><dd>Unverified</dd></div>
-<div><dt>Platform-profile fingerprint</dt><dd>Not recorded</dd></div>
-<div><dt>Comparison group</dt><dd>Not recorded</dd></div></dl></details></td></tr><tr><td class="num">11</td>
-<th scope="row"><a href="../../v1.4/runs/gpt6-2-astra-max-codex-owl-ai-2026-12-09-infinity/index.html#M081">GPT6.2-Astra (Max) (Ludies API, Codex)</a>
-<small>v1.4 · Infinity · 2026-12-09</small>
-<small>gpt6-2-astra-max-codex-owl-ai-2026-12-09-infinity</small></th><td>Verified global Gap 33.06364285%<small>Ranked by gap</small></td>
-<td class="num">0.877844 s<small>Mean of three runs</small></td><td>Python<small>Question entry point and verified source inventory</small></td>
-<td class="implementation-method"><strong>Self-implemented</strong><small></small><span>constrained Newton continuous subproblems</span></td><td><details class="implementation-environment"><summary>U9-275HX · host perf_counter</summary>
-<dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>Unverified</dd></div>
-<div><dt>Platform-profile fingerprint</dt><dd>Not recorded</dd></div>
-<div><dt>Comparison group</dt><dd>Not recorded</dd></div></dl></details></td></tr><tr><td class="num">12</td>
-<th scope="row"><a href="../../v1.4/runs/gpt6-2-astra-max-codex-ludies-api-2026-12-10-infinity-retest-01/index.html#M081">GPT6.2-Astra (Max) (Ludies API, Codex)</a>
-<small>v1.4 · Infinity · 2026-12-10</small>
-<small>gpt6-2-astra-max-codex-ludies-api-2026-12-10-infinity-retest-01</small></th><td>Verified global Gap 33.06364285%<small>Ranked by gap</small></td>
-<td class="num">0.906621 s<small>Mean of three runs</small></td><td>Python<small>Question entry point and verified source inventory</small></td>
-<td class="implementation-method"><strong>Self-implemented</strong><small></small><span>constrained Newton continuous subproblems</span></td><td><details class="implementation-environment"><summary>U9-275HX · host perf_counter</summary>
-<dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>Unverified</dd></div>
-<div><dt>Platform-profile fingerprint</dt><dd>Not recorded</dd></div>
-<div><dt>Comparison group</dt><dd>Not recorded</dd></div></dl></details></td></tr><tr><td class="num">13</td>
-<th scope="row"><a href="../../v1.4/runs/native-server-v1-4-5b7a78384cf064da/index.html#M081">GPT6.2-Astra (Max) (Ludies API, Codex)</a>
-<small>v1.4 · Infinity · 2026-12-11</small>
-<small>native-server-v1-4-5b7a78384cf064da</small></th><td>Verified global Gap 33.06364285%<small>Ranked by gap</small></td>
-<td class="num">1.128804 s<small>Mean of three runs</small></td><td>Python<small>Question entry point and verified source inventory</small></td>
-<td class="implementation-method"><strong>Self-implemented</strong><small></small><span>constrained Newton continuous subproblems</span></td><td><details class="implementation-environment"><summary>Dual-socket EPYC 9375F · host perf_counter</summary>
-<dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>launcher process exit after output</dd></div>
-<div><dt>Platform-profile fingerprint</dt><dd>54528fb9c5284d862fbbccd1a074aa463ffc819f8fa60ffc4dc33e7b6874fd8b</dd></div>
-<div><dt>Comparison group</dt><dd>legacy-dual-socket-20261211</dd></div></dl></details></td></tr><tr><td class="num">14</td>
 <th scope="row"><a href="../../v1.4/runs/gpt-6-2-sol-max-2026-12-08-infinity-local-qa/index.html#M081">GPT-6.2-Sol (Max) (OWL AI, Codex)</a>
 <small>v1.4 · Infinity · 2026-12-08</small>
-<small>gpt-6-2-sol-max-2026-12-08-infinity-local-qa</small></th><td>Verified global Gap 33.06364351%<small>Ranked by gap</small></td>
+<small>gpt-6-2-sol-max-2026-12-08-infinity-local-qa</small></th><td>Reference-relative gap 0.00000082%<small>Gap threshold met</small></td>
+<td>Verified global Gap 33.06364351%<small>Global-bound certificate verified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.07247851049158033</dd></div>
+<div><dt>Objective value in each run</dt><dd>0.0724785110883107 / 0.0724785110883107 / 0.0724785110883107</dd></div></dl></details></td>
 <td class="num">0.57928 s<small>Mean of three runs</small></td><td>C#<small>Question entry point and verified source inventory</small></td>
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>mixed-integer convex optimization and re-solving after integer fixation</span></td><td><details class="implementation-environment"><summary>U9-275HX · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>Unverified</dd></div>
 <div><dt>Platform-profile fingerprint</dt><dd>Not recorded</dd></div>
-<div><dt>Comparison group</dt><dd>Not recorded</dd></div></dl></details></td></tr><tr><td class="num">15</td>
+<div><dt>Comparison group</dt><dd>Not recorded</dd></div></dl></details></td></tr><tr><td class="num">3</td>
 <th scope="row"><a href="../../v1.4/runs/native-server-v1-4-6b2a162ca59deea5/index.html#M081">GPT-6.2-Sol (Max) (OWL AI, Codex)</a>
 <small>v1.4 · Infinity · 2026-12-11</small>
-<small>native-server-v1-4-6b2a162ca59deea5</small></th><td>Verified global Gap 33.06364351%<small>Ranked by gap</small></td>
+<small>native-server-v1-4-6b2a162ca59deea5</small></th><td>Reference-relative gap 0.00000082%<small>Gap threshold met</small></td>
+<td>Verified global Gap 33.06364351%<small>Global-bound certificate verified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.07247851049158033</dd></div>
+<div><dt>Objective value in each run</dt><dd>0.0724785110883107 / 0.0724785110883107 / 0.0724785110883107</dd></div></dl></details></td>
 <td class="num">0.679822 s<small>Mean of three runs</small></td><td>C#<small>Question entry point and verified source inventory</small></td>
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>mixed-integer convex optimization and re-solving after integer fixation</span></td><td><details class="implementation-environment"><summary>Dual-socket EPYC 9375F · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>launcher process exit after output</dd></div>
 <div><dt>Platform-profile fingerprint</dt><dd>9dc8d36fd642733f81b58384b9ba7cdc2ed07a5bc95a206bd79d1c9b0b3e2062</dd></div>
-<div><dt>Comparison group</dt><dd>legacy-dual-socket-20261211</dd></div></dl></details></td></tr><tr><td class="num">16</td>
+<div><dt>Comparison group</dt><dd>legacy-dual-socket-20261211</dd></div></dl></details></td></tr><tr><td class="num">4</td>
 <th scope="row"><a href="../../v1.4/runs/gpt-6-2-sol-max-2026-12-09-infinity-retest-01/index.html#M081">GPT-6.2-Sol (Max) (OWL AI, Codex)</a>
 <small>v1.4 · Infinity · 2026-12-09</small>
-<small>gpt-6-2-sol-max-2026-12-09-infinity-retest-01</small></th><td>Verified global Gap 33.06364351%<small>Ranked by gap</small></td>
+<small>gpt-6-2-sol-max-2026-12-09-infinity-retest-01</small></th><td>Reference-relative gap 0.00000082%<small>Gap threshold met</small></td>
+<td>Verified global Gap 33.06364351%<small>Global-bound certificate verified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.07247851049158033</dd></div>
+<div><dt>Objective value in each run</dt><dd>0.0724785110883107 / 0.0724785110883107 / 0.0724785110883107</dd></div></dl></details></td>
 <td class="num">0.836425 s<small>Mean of three runs</small></td><td>C#<small>Question entry point and verified source inventory</small></td>
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>mixed-integer convex optimization and re-solving after integer fixation</span></td><td><details class="implementation-environment"><summary>U9-275HX · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>Unverified</dd></div>
 <div><dt>Platform-profile fingerprint</dt><dd>Not recorded</dd></div>
-<div><dt>Comparison group</dt><dd>Not recorded</dd></div></dl></details></td></tr><tr><td class="num">17</td>
-<th scope="row"><a href="../../v1.5/runs/hy4-workbuddy-2026-12-11-v15-infinity-run01/index.html#M081">Hy4 (WorkBuddy)</a>
+<div><dt>Comparison group</dt><dd>Not recorded</dd></div></dl></details></td></tr><tr><td class="num">5</td>
+<th scope="row"><a href="../../v1.5/runs/native-server-v1-5-147c75595f4a7760/index.html#M081">GPT-6.2-Sol (Max) (OWL AI, Codex)</a>
 <small>v1.5 · Infinity · 2026-12-11</small>
-<small>hy4-workbuddy-2026-12-11-v15-infinity-run01</small></th><td>Verified global Gap 33.06364437%<small>Ranked by gap</small></td>
-<td class="num">2.448008 s<small>Mean of three runs</small></td><td>Batchfile / C++<small>Verified languages of the complete submission</small></td>
-<td class="implementation-method"><span>Unverified</span></td><td><details class="implementation-environment"><summary>U9-275HX · host perf_counter</summary>
+<small>native-server-v1-5-147c75595f4a7760</small></th><td>Reference-relative gap 0%<small>Gap threshold met</small></td>
+<td>Virtual Gap 0%<small>Global-bound certificate unverified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.07247851049158033</dd></div>
+<div><dt>Objective value in each run</dt><dd>0.07247851049158033 / 0.07247851049158033 / 0.07247851049158033</dd></div></dl></details></td>
+<td class="num">0.871204 s<small>Mean of three runs</small></td><td>C++<small>Question entry point and verified source inventory</small></td>
+<td class="implementation-method"><strong>Direct solver use</strong><small>COPT 8.0.7</small><span></span></td><td><details class="implementation-environment"><summary>Dual-socket EPYC 9375F · host perf_counter</summary>
+<dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>launcher process exit after output</dd></div>
+<div><dt>Platform-profile fingerprint</dt><dd>364a9ec8882ae56b36d6f89c5e4dd09e2e671d24c5abaad487970343b11aa443</dd></div>
+<div><dt>Comparison group</dt><dd>legacy-dual-socket-20261211</dd></div></dl></details></td></tr><tr><td class="num">6</td>
+<th scope="row"><a href="../../v1.4/runs/gpt6-2-astra-max-codex-owl-ai-2026-12-09-infinity/index.html#M081">GPT6.2-Astra (Max) (Ludies API, Codex)</a>
+<small>v1.4 · Infinity · 2026-12-09</small>
+<small>gpt6-2-astra-max-codex-owl-ai-2026-12-09-infinity</small></th><td>Reference-relative gap 0%<small>Gap threshold met</small></td>
+<td>Verified global Gap 33.06364285%<small>Global-bound certificate verified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.07247851049158033</dd></div>
+<div><dt>Objective value in each run</dt><dd>0.07247851045268924 / 0.07247851045268924 / 0.07247851045268924</dd></div></dl></details></td>
+<td class="num">0.877844 s<small>Mean of three runs</small></td><td>Python<small>Question entry point and verified source inventory</small></td>
+<td class="implementation-method"><strong>Self-implemented</strong><small></small><span>constrained Newton continuous subproblems</span></td><td><details class="implementation-environment"><summary>U9-275HX · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>Unverified</dd></div>
-<div><dt>Platform-profile fingerprint</dt><dd>a606d000f0019723471f5c8197be7ac0299eb6c9c0e5418919b43c965ae2d116</dd></div>
-<div><dt>Comparison group</dt><dd>or120-v15-infinity-275hx-old-hy4-deepseek-20261211</dd></div></dl></details></td></tr><tr><td class="num">18</td>
+<div><dt>Platform-profile fingerprint</dt><dd>Not recorded</dd></div>
+<div><dt>Comparison group</dt><dd>Not recorded</dd></div></dl></details></td></tr><tr><td class="num">7</td>
+<th scope="row"><a href="../../v1.4/runs/gpt6-2-astra-max-codex-ludies-api-2026-12-10-infinity-retest-01/index.html#M081">GPT6.2-Astra (Max) (Ludies API, Codex)</a>
+<small>v1.4 · Infinity · 2026-12-10</small>
+<small>gpt6-2-astra-max-codex-ludies-api-2026-12-10-infinity-retest-01</small></th><td>Reference-relative gap 0%<small>Gap threshold met</small></td>
+<td>Verified global Gap 33.06364285%<small>Global-bound certificate verified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.07247851049158033</dd></div>
+<div><dt>Objective value in each run</dt><dd>0.07247851045268924 / 0.07247851045268924 / 0.07247851045268924</dd></div></dl></details></td>
+<td class="num">0.906621 s<small>Mean of three runs</small></td><td>Python<small>Question entry point and verified source inventory</small></td>
+<td class="implementation-method"><strong>Self-implemented</strong><small></small><span>constrained Newton continuous subproblems</span></td><td><details class="implementation-environment"><summary>U9-275HX · host perf_counter</summary>
+<dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>Unverified</dd></div>
+<div><dt>Platform-profile fingerprint</dt><dd>Not recorded</dd></div>
+<div><dt>Comparison group</dt><dd>Not recorded</dd></div></dl></details></td></tr><tr><td class="num">8</td>
 <th scope="row"><a href="../../v1.5/runs/native-server-v1-5-kimi-k31-pro-kimiwork/index.html#M081">Kimi K3.1 Pro (KimiWork)</a>
 <small>v1.5 · Infinity · 2026-12-11</small>
-<small>native-server-v1-5-kimi-k31-pro-kimiwork</small></th><td>Verified global Gap 33.06364447%<small>Ranked by gap</small></td>
+<small>native-server-v1-5-kimi-k31-pro-kimiwork</small></th><td>Reference-relative gap 0.0000017%<small>Gap threshold met</small></td>
+<td>Verified global Gap 33.06364447%<small>Global-bound certificate verified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.07247851049158033</dd></div>
+<div><dt>Objective value in each run</dt><dd>0.07247851172537381 / 0.07247851172537381 / 0.07247851172537381</dd></div></dl></details></td>
 <td class="num">1.076033 s<small>Mean of three runs</small></td><td>Python<small>Verified languages of the complete submission</small></td>
 <td class="implementation-method"><strong>Direct solver use</strong><small>COPT 8.0.7</small><span></span></td><td><details class="implementation-environment"><summary>Dual-socket EPYC 9375F · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>launcher process exit after output</dd></div>
 <div><dt>Platform-profile fingerprint</dt><dd>5d08db269992d414ea2303cf63e2af2b71e5756661abcafabb6eaf55b75e1551</dd></div>
-<div><dt>Comparison group</dt><dd>legacy-dual-socket-20261211</dd></div></dl></details></td></tr><tr><td class="num">19</td>
+<div><dt>Comparison group</dt><dd>legacy-dual-socket-20261211</dd></div></dl></details></td></tr><tr><td class="num">9</td>
+<th scope="row"><a href="../../v1.4/runs/native-server-v1-4-5b7a78384cf064da/index.html#M081">GPT6.2-Astra (Max) (Ludies API, Codex)</a>
+<small>v1.4 · Infinity · 2026-12-11</small>
+<small>native-server-v1-4-5b7a78384cf064da</small></th><td>Reference-relative gap 0%<small>Gap threshold met</small></td>
+<td>Verified global Gap 33.06364285%<small>Global-bound certificate verified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.07247851049158033</dd></div>
+<div><dt>Objective value in each run</dt><dd>0.07247851045268927 / 0.07247851045268927 / 0.07247851045268927</dd></div></dl></details></td>
+<td class="num">1.128804 s<small>Mean of three runs</small></td><td>Python<small>Question entry point and verified source inventory</small></td>
+<td class="implementation-method"><strong>Self-implemented</strong><small></small><span>constrained Newton continuous subproblems</span></td><td><details class="implementation-environment"><summary>Dual-socket EPYC 9375F · host perf_counter</summary>
+<dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>launcher process exit after output</dd></div>
+<div><dt>Platform-profile fingerprint</dt><dd>54528fb9c5284d862fbbccd1a074aa463ffc819f8fa60ffc4dc33e7b6874fd8b</dd></div>
+<div><dt>Comparison group</dt><dd>legacy-dual-socket-20261211</dd></div></dl></details></td></tr><tr><td class="num">10</td>
 <th scope="row"><a href="../../v1.5/runs/kimi-k3-1-pro-kimiwork-2026-12-11-infinity-run03/index.html#M081">Kimi K3.1 Pro (KimiWork)</a>
 <small>v1.5 · Infinity · 2026-12-11</small>
-<small>kimi-k3-1-pro-kimiwork-2026-12-11-infinity-run03</small></th><td>Verified global Gap 33.06364449%<small>Ranked by gap</small></td>
+<small>kimi-k3-1-pro-kimiwork-2026-12-11-infinity-run03</small></th><td>Reference-relative gap 0.0000017%<small>Gap threshold met</small></td>
+<td>Verified global Gap 33.06364449%<small>Global-bound certificate verified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.07247851049158033</dd></div>
+<div><dt>Objective value in each run</dt><dd>0.07247851172537381 / 0.07247851172537381 / 0.07247851172537381</dd></div></dl></details></td>
 <td class="num">1.895714 s<small>Mean of three runs</small></td><td>Python<small>Verified languages of the complete submission</small></td>
 <td class="implementation-method"><strong>Direct solver use</strong><small>COPT 8.0.7</small><span></span></td><td><details class="implementation-environment"><summary>U9-275HX · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>Unverified</dd></div>
 <div><dt>Platform-profile fingerprint</dt><dd>8a1bcc15948fa33c5d093c1d0a8a5aca5556ff7fce1fc02de2f12efe795691f7</dd></div>
-<div><dt>Comparison group</dt><dd>or120-v15-infinity-275hx-kimi-k31-pro-2026-12-11</dd></div></dl></details></td></tr><tr><td class="num">20</td>
+<div><dt>Comparison group</dt><dd>or120-v15-infinity-275hx-kimi-k31-pro-2026-12-11</dd></div></dl></details></td></tr><tr><td class="num">11</td>
+<th scope="row"><a href="../../v1.5/runs/hy4-workbuddy-2026-12-11-v15-infinity-run01/index.html#M081">Hy4 (WorkBuddy)</a>
+<small>v1.5 · Infinity · 2026-12-11</small>
+<small>hy4-workbuddy-2026-12-11-v15-infinity-run01</small></th><td>Reference-relative gap 0%<small>Gap threshold met</small></td>
+<td>Verified global Gap 33.06364437%<small>Global-bound certificate verified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.07247851049158033</dd></div>
+<div><dt>Objective value in each run</dt><dd>0.07247851049158033 / 0.07247851049158033 / 0.07247851049158033</dd></div></dl></details></td>
+<td class="num">2.448008 s<small>Mean of three runs</small></td><td>Batchfile / C++<small>Verified languages of the complete submission</small></td>
+<td class="implementation-method"><span>Unverified</span></td><td><details class="implementation-environment"><summary>U9-275HX · host perf_counter</summary>
+<dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>Unverified</dd></div>
+<div><dt>Platform-profile fingerprint</dt><dd>a606d000f0019723471f5c8197be7ac0299eb6c9c0e5418919b43c965ae2d116</dd></div>
+<div><dt>Comparison group</dt><dd>or120-v15-infinity-275hx-old-hy4-deepseek-20261211</dd></div></dl></details></td></tr><tr><td class="num">12</td>
+<th scope="row"><a href="../../v1.4/runs/gemini-4-hydrogen-high-dsh-ludies-api-2026-12-09-infinity/index.html#M081">Gemini-4-Hydrogen (High) (Ludies API, DSH)</a>
+<small>v1.4 · Infinity · 2026-12-09</small>
+<small>gemini-4-hydrogen-high-dsh-ludies-api-2026-12-09-infinity</small></th><td>Reference-relative gap 0.00000004%<small>Gap threshold met</small></td>
+<td>Virtual Gap 0.00000004%<small>Global-bound certificate unverified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.07247851049158033</dd></div>
+<div><dt>Objective value in each run</dt><dd>0.07247851051875603 / 0.07247851051875603 / 0.07247851051875603</dd></div></dl></details></td>
+<td class="num">3.450874 s<small>Mean of three runs</small></td><td>Python<small>Question entry point and verified source inventory</small></td>
+<td class="implementation-method"><strong>Self-implemented</strong><small></small><span>interior-point QP relaxation and branch-and-bound</span></td><td><details class="implementation-environment"><summary>U9-275HX · host perf_counter</summary>
+<dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>Unverified</dd></div>
+<div><dt>Platform-profile fingerprint</dt><dd>Not recorded</dd></div>
+<div><dt>Comparison group</dt><dd>Not recorded</dd></div></dl></details></td></tr><tr><td class="num">13</td>
+<th scope="row"><a href="../../v1.4/runs/gemini-4-hydrogen-high-dsh-ludies-api-2026-12-10-infinity-retest-01/index.html#M081">Gemini-4-Hydrogen (High) (Ludies API, DSH)</a>
+<small>v1.4 · Infinity · 2026-12-10</small>
+<small>gemini-4-hydrogen-high-dsh-ludies-api-2026-12-10-infinity-retest-01</small></th><td>Reference-relative gap 0.00000004%<small>Gap threshold met</small></td>
+<td>Virtual Gap 0.00000004%<small>Global-bound certificate unverified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.07247851049158033</dd></div>
+<div><dt>Objective value in each run</dt><dd>0.07247851051875603 / 0.07247851051875603 / 0.07247851051875603</dd></div></dl></details></td>
+<td class="num">3.557289 s<small>Mean of three runs</small></td><td>Python<small>Question entry point and verified source inventory</small></td>
+<td class="implementation-method"><strong>Self-implemented</strong><small></small><span>interior-point QP relaxation and branch-and-bound</span></td><td><details class="implementation-environment"><summary>U9-275HX · host perf_counter</summary>
+<dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>Unverified</dd></div>
+<div><dt>Platform-profile fingerprint</dt><dd>Not recorded</dd></div>
+<div><dt>Comparison group</dt><dd>Not recorded</dd></div></dl></details></td></tr><tr><td class="num">14</td>
+<th scope="row"><a href="../../v1.4/runs/gemini-4-neon-high-antigravity-ludies-api-2026-12-09-infinity/index.html#M081">Gemini-4-Neon (High) (Ludies API, Antigravity)</a>
+<small>v1.4 · Infinity · 2026-12-09</small>
+<small>gemini-4-neon-high-antigravity-ludies-api-2026-12-09-infinity</small></th><td>Reference-relative gap 0.00000004%<small>Gap threshold met</small></td>
+<td>Virtual Gap 0.00000004%<small>Global-bound certificate unverified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.07247851049158033</dd></div>
+<div><dt>Objective value in each run</dt><dd>0.07247851051875603 / 0.07247851051875603 / 0.07247851051875603</dd></div></dl></details></td>
+<td class="num">3.656403 s<small>Mean of three runs</small></td><td>Python<small>Question entry point and verified source inventory</small></td>
+<td class="implementation-method"><strong>Self-implemented</strong><small></small><span>interior-point QP relaxation and branch-and-bound</span></td><td><details class="implementation-environment"><summary>U9-275HX · host perf_counter</summary>
+<dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>Unverified</dd></div>
+<div><dt>Platform-profile fingerprint</dt><dd>Not recorded</dd></div>
+<div><dt>Comparison group</dt><dd>Not recorded</dd></div></dl></details></td></tr><tr><td class="num">15</td>
+<th scope="row"><a href="../../v1.4/runs/native-server-v1-4-22ae9d99a237134f/index.html#M081">Gemini-4-Neon (High) (Ludies API, Antigravity)</a>
+<small>v1.4 · Infinity · 2026-12-11</small>
+<small>native-server-v1-4-22ae9d99a237134f</small></th><td>Reference-relative gap 0.00000004%<small>Gap threshold met</small></td>
+<td>Virtual Gap 0.00000004%<small>Global-bound certificate unverified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.07247851049158033</dd></div>
+<div><dt>Objective value in each run</dt><dd>0.07247851051875603 / 0.07247851051875603 / 0.07247851051875603</dd></div></dl></details></td>
+<td class="num">3.978613 s<small>Mean of three runs</small></td><td>Python<small>Question entry point and verified source inventory</small></td>
+<td class="implementation-method"><strong>Self-implemented</strong><small></small><span>interior-point QP relaxation and branch-and-bound</span></td><td><details class="implementation-environment"><summary>Dual-socket EPYC 9375F · host perf_counter</summary>
+<dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>launcher process exit after output</dd></div>
+<div><dt>Platform-profile fingerprint</dt><dd>db2239ca0a77d73ad1453bbc24da5820dfc16d67c93de5eeee2ffc45ea9871ac</dd></div>
+<div><dt>Comparison group</dt><dd>legacy-dual-socket-20261211</dd></div></dl></details></td></tr><tr><td class="num">16</td>
+<th scope="row"><a href="../../v1.4/runs/native-server-v1-4-dc4c7b96791934f9/index.html#M081">Gemini-4-Hydrogen (High) (Ludies API, DSH)</a>
+<small>v1.4 · Infinity · 2026-12-11</small>
+<small>native-server-v1-4-dc4c7b96791934f9</small></th><td>Reference-relative gap 0.00000004%<small>Gap threshold met</small></td>
+<td>Virtual Gap 0.00000004%<small>Global-bound certificate unverified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.07247851049158033</dd></div>
+<div><dt>Objective value in each run</dt><dd>0.07247851051875603 / 0.07247851051875603 / 0.07247851051875603</dd></div></dl></details></td>
+<td class="num">4.024634 s<small>Mean of three runs</small></td><td>Python<small>Question entry point and verified source inventory</small></td>
+<td class="implementation-method"><strong>Self-implemented</strong><small></small><span>interior-point QP relaxation and branch-and-bound</span></td><td><details class="implementation-environment"><summary>Dual-socket EPYC 9375F · host perf_counter</summary>
+<dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>launcher process exit after output</dd></div>
+<div><dt>Platform-profile fingerprint</dt><dd>70a57534fcb10e6b7f1449e3af6f0cd461435bdde2cd60b65342dd7abcfc9417</dd></div>
+<div><dt>Comparison group</dt><dd>legacy-dual-socket-20261211</dd></div></dl></details></td></tr><tr><td class="num">17</td>
+<th scope="row"><a href="../../v1.4/runs/gemini-4-neon-high-antigravity-ludies-api-2026-12-10-infinity-retest-01/index.html#M081">Gemini-4-Neon (High) (Ludies API, Antigravity)</a>
+<small>v1.4 · Infinity · 2026-12-10</small>
+<small>gemini-4-neon-high-antigravity-ludies-api-2026-12-10-infinity-retest-01</small></th><td>Reference-relative gap 0.00000004%<small>Gap threshold met</small></td>
+<td>Virtual Gap 0.00000004%<small>Global-bound certificate unverified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.07247851049158033</dd></div>
+<div><dt>Objective value in each run</dt><dd>0.07247851051875603 / 0.07247851051875603 / 0.07247851051875603</dd></div></dl></details></td>
+<td class="num">5.227453 s<small>Mean of three runs</small></td><td>Python<small>Question entry point and verified source inventory</small></td>
+<td class="implementation-method"><strong>Self-implemented</strong><small></small><span>interior-point QP relaxation and branch-and-bound</span></td><td><details class="implementation-environment"><summary>U9-275HX · host perf_counter</summary>
+<dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>Unverified</dd></div>
+<div><dt>Platform-profile fingerprint</dt><dd>Not recorded</dd></div>
+<div><dt>Comparison group</dt><dd>Not recorded</dd></div></dl></details></td></tr><tr><td class="num">18</td>
+<th scope="row"><a href="../../v1.3/runs/native-server-v1-3-e19633789baf0f4e/index.html#M081">GPT-6.2-Sol (Max) (OWL AI, Codex)</a>
+<small>v1.3 · Infinity · 2026-12-10</small>
+<small>native-server-v1-3-e19633789baf0f4e</small></th><td>Reference-relative gap 0.0001075%<small>Gap threshold met</small></td>
+<td>Virtual Gap 0.0001075%<small>Global-bound certificate unverified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.07247851049158033</dd></div>
+<div><dt>Objective value in each run</dt><dd>0.07247858840374258 / 0.07247858840374258 / 0.07247858840374258</dd></div></dl></details></td>
+<td class="num">10.522386 s<small>Mean of three runs</small></td><td>Python<small>Verified languages of the complete submission</small></td>
+<td class="implementation-method"><strong>Self-implemented</strong><small></small><span>mixed-integer outer approximation and fixed-integer subproblems</span></td><td><details class="implementation-environment"><summary>Dual-socket EPYC 9375F · host perf_counter</summary>
+<dl class="key-values"><div><dt>Timing starts</dt><dd>after candidate ready before start signal</dd></div><div><dt>Timing stops</dt><dd>complete return frame received by host</dd></div>
+<div><dt>Platform-profile fingerprint</dt><dd>97524031f8e71c2600c0ff502f33b616043e61541a208249e09ec118f5e3f397</dd></div>
+<div><dt>Comparison group</dt><dd>or120-legacy-275hx-versus-9375f-20261210</dd></div></dl></details></td></tr><tr><td class="num">19</td>
+<th scope="row"><a href="../../v1.3/runs/gpt-6-2-sol-max-2026-12-08-infinity-local-qa/index.html#M081">GPT-6.2-Sol (Max) (OWL AI, Codex)</a>
+<small>v1.3 · Infinity · 2026-12-08</small>
+<small>gpt-6-2-sol-max-2026-12-08-infinity-local-qa</small></th><td>Reference-relative gap 0.0001075%<small>Gap threshold met</small></td>
+<td>Virtual Gap 0.0001075%<small>Global-bound certificate unverified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.07247851049158033</dd></div>
+<div><dt>Objective value in each run</dt><dd>0.0724785884037425 / 0.0724785884037425 / 0.0724785884037425</dd></div></dl></details></td>
+<td class="num">15.788023 s<small>Mean of three runs</small></td><td>Python<small>Verified languages of the complete submission</small></td>
+<td class="implementation-method"><strong>Self-implemented</strong><small></small><span>mixed-integer outer approximation and fixed-integer subproblems</span></td><td><details class="implementation-environment"><summary>U9-275HX · host perf_counter</summary>
+<dl class="key-values"><div><dt>Timing starts</dt><dd>Unverified</dd></div><div><dt>Timing stops</dt><dd>Unverified</dd></div>
+<div><dt>Platform-profile fingerprint</dt><dd>Not recorded</dd></div>
+<div><dt>Comparison group</dt><dd>Not recorded</dd></div></dl></details></td></tr><tr><td class="num">20</td>
 <th scope="row"><a href="../../v1.4/runs/native-server-v1-4-f87c3f7ad30200e9/index.html#M081">Kimi K3.1 Pro (KimiWork)</a>
 <small>v1.4 · Infinity · 2026-12-11</small>
-<small>native-server-v1-4-f87c3f7ad30200e9</small></th><td>Verified global Gap 57.16255393%<small>Ranked by gap</small></td>
+<small>native-server-v1-4-f87c3f7ad30200e9</small></th><td>Reference-relative gap 8.09082542%<small>Ranked by gap</small></td>
+<td>Verified global Gap 57.16255393%<small>Global-bound certificate verified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.07247851049158033</dd></div>
+<div><dt>Objective value in each run</dt><dd>0.07834262024457357 / 0.07834262024457357 / 0.07834262024457357</dd></div></dl></details></td>
 <td class="num">52.781233 s<small>Mean of three runs</small></td><td>Python<small>Question entry point and verified source inventory</small></td>
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>active-set relaxation and integer search</span></td><td><details class="implementation-environment"><summary>Dual-socket EPYC 9375F · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>launcher process exit after output</dd></div>
@@ -192,7 +272,11 @@
 <div><dt>Comparison group</dt><dd>legacy-dual-socket-20261211</dd></div></dl></details></td></tr><tr><td class="num">21</td>
 <th scope="row"><a href="../../v1.4/runs/kimi-k3-1-pro-kimiwork-2026-12-08-infinity/index.html#M081">Kimi K3.1 Pro (KimiWork)</a>
 <small>v1.4 · Infinity · 2026-12-08</small>
-<small>kimi-k3-1-pro-kimiwork-2026-12-08-infinity</small></th><td>Verified global Gap 57.23354261%<small>Ranked by gap</small></td>
+<small>kimi-k3-1-pro-kimiwork-2026-12-08-infinity</small></th><td>Reference-relative gap 8.27024701%<small>Ranked by gap</small></td>
+<td>Verified global Gap 57.23354261%<small>Global-bound certificate verified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.07247851049158033</dd></div>
+<div><dt>Objective value in each run</dt><dd>0.07847266233548332 / 0.07847266233548332 / 0.07847266233548332</dd></div></dl></details></td>
 <td class="num">52.328532 s<small>Mean of three runs</small></td><td>Python<small>Question entry point and verified source inventory</small></td>
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>active-set relaxation and integer search</span></td><td><details class="implementation-environment"><summary>U9-275HX · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>Unverified</dd></div>
@@ -200,7 +284,11 @@
 <div><dt>Comparison group</dt><dd>Not recorded</dd></div></dl></details></td></tr><tr><td class="num">22</td>
 <th scope="row"><a href="../../v1.4/runs/kimi-k3-1-pro-kimiwork-2026-12-09-infinity-retest-01/index.html#M081">Kimi K3.1 Pro (KimiWork)</a>
 <small>v1.4 · Infinity · 2026-12-09</small>
-<small>kimi-k3-1-pro-kimiwork-2026-12-09-infinity-retest-01</small></th><td>Verified global Gap 57.23354261%<small>Ranked by gap</small></td>
+<small>kimi-k3-1-pro-kimiwork-2026-12-09-infinity-retest-01</small></th><td>Reference-relative gap 8.27024701%<small>Ranked by gap</small></td>
+<td>Verified global Gap 57.23354261%<small>Global-bound certificate verified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.07247851049158033</dd></div>
+<div><dt>Objective value in each run</dt><dd>0.07834262024457339 / 0.07847266233548332 / 0.07847266233548332</dd></div></dl></details></td>
 <td class="num">52.568484 s<small>Mean of three runs</small></td><td>Python<small>Question entry point and verified source inventory</small></td>
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>active-set relaxation and integer search</span></td><td><details class="implementation-environment"><summary>U9-275HX · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>Unverified</dd></div>
@@ -208,7 +296,11 @@
 <div><dt>Comparison group</dt><dd>Not recorded</dd></div></dl></details></td></tr><tr><td class="num">23</td>
 <th scope="row"><a href="../../v1.4/runs/native-server-v1-4-8672ce1a55bb415b/index.html#M081">Step-5 (WorkBuddy)</a>
 <small>v1.4 · Infinity · 2026-12-11</small>
-<small>native-server-v1-4-8672ce1a55bb415b</small></th><td>Virtual Gap 174.60660796%<small>Ranked by gap</small></td>
+<small>native-server-v1-4-8672ce1a55bb415b</small></th><td>Reference-relative gap 174.60660796%<small>Ranked by gap</small></td>
+<td>Virtual Gap 174.60660796%<small>Global-bound certificate unverified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.07247851049158033</dd></div>
+<div><dt>Objective value in each run</dt><dd>0.19903077916 / 0.19903077916 / 0.19903077916</dd></div></dl></details></td>
 <td class="num">10.460893 s<small>Mean of three runs</small></td><td>JavaScript<small>Question entry point and verified source inventory</small></td>
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>quadratic relaxation, integer repair, and branch-and-bound</span></td><td><details class="implementation-environment"><summary>Dual-socket EPYC 9375F · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>launcher process exit after output</dd></div>
@@ -216,7 +308,11 @@
 <div><dt>Comparison group</dt><dd>legacy-dual-socket-20261211</dd></div></dl></details></td></tr><tr><td class="num">24</td>
 <th scope="row"><a href="../../v1.4/runs/step-5-workbuddy-2026-12-09-infinity/index.html#M081">Step-5 (WorkBuddy)</a>
 <small>v1.4 · Infinity · 2026-12-09</small>
-<small>step-5-workbuddy-2026-12-09-infinity</small></th><td>Virtual Gap 174.60660796%<small>Ranked by gap</small></td>
+<small>step-5-workbuddy-2026-12-09-infinity</small></th><td>Reference-relative gap 174.60660796%<small>Ranked by gap</small></td>
+<td>Virtual Gap 174.60660796%<small>Global-bound certificate unverified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.07247851049158033</dd></div>
+<div><dt>Objective value in each run</dt><dd>0.19903077916 / 0.19903077916 / 0.19903077916</dd></div></dl></details></td>
 <td class="num">11.870672 s<small>Mean of three runs</small></td><td>JavaScript<small>Question entry point and verified source inventory</small></td>
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>quadratic relaxation, integer repair, and branch-and-bound</span></td><td><details class="implementation-environment"><summary>U9-275HX · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>Unverified</dd></div>
@@ -224,7 +320,11 @@
 <div><dt>Comparison group</dt><dd>Not recorded</dd></div></dl></details></td></tr><tr><td class="num">25</td>
 <th scope="row"><a href="../../v1.4/runs/step-5-workbuddy-2026-12-10-infinity-retest-01/index.html#M081">Step-5 (WorkBuddy)</a>
 <small>v1.4 · Infinity · 2026-12-10</small>
-<small>step-5-workbuddy-2026-12-10-infinity-retest-01</small></th><td>Virtual Gap 174.60660796%<small>Ranked by gap</small></td>
+<small>step-5-workbuddy-2026-12-10-infinity-retest-01</small></th><td>Reference-relative gap 174.60660796%<small>Ranked by gap</small></td>
+<td>Virtual Gap 174.60660796%<small>Global-bound certificate unverified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.07247851049158033</dd></div>
+<div><dt>Objective value in each run</dt><dd>0.19903077916 / 0.19903077916 / 0.19903077916</dd></div></dl></details></td>
 <td class="num">12.360738 s<small>Mean of three runs</small></td><td>JavaScript<small>Question entry point and verified source inventory</small></td>
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>quadratic relaxation, integer repair, and branch-and-bound</span></td><td><details class="implementation-environment"><summary>U9-275HX · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>Unverified</dd></div>
@@ -232,7 +332,11 @@
 <div><dt>Comparison group</dt><dd>Not recorded</dd></div></dl></details></td></tr><tr><td class="num">26</td>
 <th scope="row"><a href="../../v1.4/runs/glm-5-4-max-doubao-2026-12-09-infinity-retest-01/index.html#M081">GLM-5.4 (Max) (Doubao)</a>
 <small>v1.4 · Infinity · 2026-12-09</small>
-<small>glm-5-4-max-doubao-2026-12-09-infinity-retest-01</small></th><td>Virtual Gap 177.25603189%<small>Ranked by gap</small></td>
+<small>glm-5-4-max-doubao-2026-12-09-infinity-retest-01</small></th><td>Reference-relative gap 177.25603189%<small>Ranked by gap</small></td>
+<td>Virtual Gap 177.25603189%<small>Global-bound certificate unverified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.07247851049158033</dd></div>
+<div><dt>Objective value in each run</dt><dd>0.2009510421599211 / 0.2009510421599211 / 0.2009510421599211</dd></div></dl></details></td>
 <td class="num">15.390659 s<small>Mean of three runs</small></td><td>Python<small>Question entry point and verified source inventory</small></td>
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>projected penalty-gradient method on the continuous relaxation</span></td><td><details class="implementation-environment"><summary>U9-275HX · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>Unverified</dd></div>
@@ -240,7 +344,11 @@
 <div><dt>Comparison group</dt><dd>Not recorded</dd></div></dl></details></td></tr><tr><td class="num">27</td>
 <th scope="row"><a href="../../v1.4/runs/glm-5-4-max-doubao-2026-12-09-infinity/index.html#M081">GLM-5.4 (Max) (Doubao)</a>
 <small>v1.4 · Infinity · 2026-12-09</small>
-<small>glm-5-4-max-doubao-2026-12-09-infinity</small></th><td>Virtual Gap 177.25603189%<small>Ranked by gap</small></td>
+<small>glm-5-4-max-doubao-2026-12-09-infinity</small></th><td>Reference-relative gap 177.25603189%<small>Ranked by gap</small></td>
+<td>Virtual Gap 177.25603189%<small>Global-bound certificate unverified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.07247851049158033</dd></div>
+<div><dt>Objective value in each run</dt><dd>0.2009510421599211 / 0.2009510421599211 / 0.2009510421599211</dd></div></dl></details></td>
 <td class="num">15.848196 s<small>Mean of three runs</small></td><td>Python<small>Question entry point and verified source inventory</small></td>
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>projected penalty-gradient method on the continuous relaxation</span></td><td><details class="implementation-environment"><summary>U9-275HX · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>Unverified</dd></div>
@@ -248,7 +356,11 @@
 <div><dt>Comparison group</dt><dd>Not recorded</dd></div></dl></details></td></tr><tr><td class="num">28</td>
 <th scope="row"><a href="../../v1.4/runs/native-server-v1-4-9f6b36b1debfcb0e/index.html#M081">GLM-5.4 (Max) (Doubao)</a>
 <small>v1.4 · Infinity · 2026-12-11</small>
-<small>native-server-v1-4-9f6b36b1debfcb0e</small></th><td>Virtual Gap 177.25603189%<small>Ranked by gap</small></td>
+<small>native-server-v1-4-9f6b36b1debfcb0e</small></th><td>Reference-relative gap 177.25603189%<small>Ranked by gap</small></td>
+<td>Virtual Gap 177.25603189%<small>Global-bound certificate unverified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.07247851049158033</dd></div>
+<div><dt>Objective value in each run</dt><dd>0.20095104215993914 / 0.20095104215993914 / 0.20095104215993914</dd></div></dl></details></td>
 <td class="num">13.703319 s<small>Mean of three runs</small></td><td>Python<small>Question entry point and verified source inventory</small></td>
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>projected penalty-gradient method on the continuous relaxation</span></td><td><details class="implementation-environment"><summary>Dual-socket EPYC 9375F · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>launcher process exit after output</dd></div>
@@ -256,7 +368,11 @@
 <div><dt>Comparison group</dt><dd>legacy-dual-socket-20261211</dd></div></dl></details></td></tr><tr><td class="num">29</td>
 <th scope="row"><a href="../../v1.4-rev.9375F/runs/deepseek-v4-1-flash-1017-doubao-2026-12-11-v14-rev9375f-eval01/index.html#M081">DeepSeek V4.1 Flash 1017 (Doubao)</a>
 <small>v1.4-rev.9375F · Infinity · 2026-12-11</small>
-<small>deepseek-v4-1-flash-1017-doubao-2026-12-11-v14-rev9375f-eval01</small></th><td>Virtual Gap 403.72552992%<small>Ranked by gap</small></td>
+<small>deepseek-v4-1-flash-1017-doubao-2026-12-11-v14-rev9375f-eval01</small></th><td>Reference-relative gap 403.72552992%<small>Ranked by gap</small></td>
+<td>Virtual Gap 403.72552992%<small>Global-bound certificate unverified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.07247851049158033</dd></div>
+<div><dt>Objective value in each run</dt><dd>0.3650927610508001 / 0.3650927610508001 / 0.3650927610508001</dd></div></dl></details></td>
 <td class="num">0.001774 s<small>Mean of three runs</small></td><td>Batch / C++<small>Verified languages of the complete submission</small></td>
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>The source's outer-level route calls solveMILPCase to construct candidate points using a custom LP relaxation, integer rounding, re-solving with integer variables fixed, and single-variable ±1 neighborhoods</span></td><td><details class="implementation-environment"><summary>Dual-socket EPYC 9375F · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before input after candidate ready</dd></div><div><dt>Timing stops</dt><dd>complete final output received</dd></div>
@@ -264,7 +380,11 @@
 <div><dt>Comparison group</dt><dd>or120-rev9375f-strata-slot-group1-openmp-20261211-02</dd></div></dl></details></td></tr><tr><td class="num">30</td>
 <th scope="row"><a href="../../v1.4/runs/native-server-v1-4-650b440450119494/index.html#M081">Hy4-Flash-Free (WorkBuddy)</a>
 <small>v1.4 · Infinity · 2026-12-11</small>
-<small>native-server-v1-4-650b440450119494</small></th><td>Virtual Gap 411.47246038%<small>Ranked by gap</small></td>
+<small>native-server-v1-4-650b440450119494</small></th><td>Reference-relative gap 411.47246038%<small>Ranked by gap</small></td>
+<td>Virtual Gap 411.47246038%<small>Global-bound certificate unverified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.07247851049158033</dd></div>
+<div><dt>Objective value in each run</dt><dd>0.24452128773631002 / 0.24379894050985296 / 0.37070762085589154</dd></div></dl></details></td>
 <td class="num">6.762467 s<small>Mean of three runs</small></td><td>Python<small>Question entry point and verified source inventory</small></td>
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>multistart penalty L-BFGS</span></td><td><details class="implementation-environment"><summary>Dual-socket EPYC 9375F · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>launcher process exit after output</dd></div>
@@ -272,7 +392,11 @@
 <div><dt>Comparison group</dt><dd>legacy-dual-socket-20261211</dd></div></dl></details></td></tr><tr><td class="num">31</td>
 <th scope="row"><a href="../../v1.4/runs/native-server-v1-4-7ef5b38cf17ad9e9/index.html#M081">Hy4 (WorkBuddy)</a>
 <small>v1.4 · Infinity · 2026-12-11</small>
-<small>native-server-v1-4-7ef5b38cf17ad9e9</small></th><td>Virtual Gap 466.58161122%<small>Ranked by gap</small></td>
+<small>native-server-v1-4-7ef5b38cf17ad9e9</small></th><td>Reference-relative gap 466.58161122%<small>Ranked by gap</small></td>
+<td>Virtual Gap 466.58161122%<small>Global-bound certificate unverified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.07247851049158033</dd></div>
+<div><dt>Objective value in each run</dt><dd>0.24452128773631002 / 0.4106499125328596 / 0.37070762085589154</dd></div></dl></details></td>
 <td class="num">6.848836 s<small>Mean of three runs</small></td><td>Python<small>Question entry point and verified source inventory</small></td>
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>continuous relaxation, integer search, and feasibility repair</span></td><td><details class="implementation-environment"><summary>Dual-socket EPYC 9375F · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>launcher process exit after output</dd></div>
@@ -280,7 +404,11 @@
 <div><dt>Comparison group</dt><dd>legacy-dual-socket-20261211</dd></div></dl></details></td></tr><tr><td class="num">32</td>
 <th scope="row"><a href="../../v1.4/runs/hy4-workbuddy-2026-12-08-infinity-local-qa/index.html#M081">Hy4 (WorkBuddy)</a>
 <small>v1.4 · Infinity · 2026-12-08</small>
-<small>hy4-workbuddy-2026-12-08-infinity-local-qa</small></th><td>Virtual Gap 466.58161122%<small>Ranked by gap</small></td>
+<small>hy4-workbuddy-2026-12-08-infinity-local-qa</small></th><td>Reference-relative gap 466.58161122%<small>Ranked by gap</small></td>
+<td>Virtual Gap 466.58161122%<small>Global-bound certificate unverified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.07247851049158033</dd></div>
+<div><dt>Objective value in each run</dt><dd>0.24379894050985296 / 0.37070762085589154 / 0.4106499125328596</dd></div></dl></details></td>
 <td class="num">7.865795 s<small>Mean of three runs</small></td><td>Python<small>Question entry point and verified source inventory</small></td>
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>continuous relaxation, integer search, and feasibility repair</span></td><td><details class="implementation-environment"><summary>U9-275HX · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>Unverified</dd></div>
@@ -288,7 +416,11 @@
 <div><dt>Comparison group</dt><dd>Not recorded</dd></div></dl></details></td></tr><tr><td class="num">33</td>
 <th scope="row"><a href="../../v1.4/runs/hy4-workbuddy-2026-12-09-infinity-retest-01/index.html#M081">Hy4 (WorkBuddy)</a>
 <small>v1.4 · Infinity · 2026-12-09</small>
-<small>hy4-workbuddy-2026-12-09-infinity-retest-01</small></th><td>Virtual Gap 466.6635689%<small>Ranked by gap</small></td>
+<small>hy4-workbuddy-2026-12-09-infinity-retest-01</small></th><td>Reference-relative gap 466.6635689%<small>Ranked by gap</small></td>
+<td>Virtual Gap 466.6635689%<small>Global-bound certificate unverified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.07247851049158033</dd></div>
+<div><dt>Objective value in each run</dt><dd>0.4107093142361638 / 0.24379894050985296 / 0.24452128773631002</dd></div></dl></details></td>
 <td class="num">6.635131 s<small>Mean of three runs</small></td><td>Python<small>Question entry point and verified source inventory</small></td>
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>continuous relaxation, integer search, and feasibility repair</span></td><td><details class="implementation-environment"><summary>U9-275HX · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>Unverified</dd></div>
@@ -296,7 +428,11 @@
 <div><dt>Comparison group</dt><dd>Not recorded</dd></div></dl></details></td></tr><tr><td class="num">34</td>
 <th scope="row"><a href="../../v1.4/runs/hy4-flash-free-workbuddy-2026-12-09-infinity/index.html#M081">Hy4-Flash-Free (WorkBuddy)</a>
 <small>v1.4 · Infinity · 2026-12-09</small>
-<small>hy4-flash-free-workbuddy-2026-12-09-infinity</small></th><td>Virtual Gap 466.6635689%<small>Ranked by gap</small></td>
+<small>hy4-flash-free-workbuddy-2026-12-09-infinity</small></th><td>Reference-relative gap 466.6635689%<small>Ranked by gap</small></td>
+<td>Virtual Gap 466.6635689%<small>Global-bound certificate unverified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.07247851049158033</dd></div>
+<div><dt>Objective value in each run</dt><dd>0.4106499125328596 / 0.4106499125328596 / 0.4107093142361638</dd></div></dl></details></td>
 <td class="num">7.021196 s<small>Mean of three runs</small></td><td>Python<small>Question entry point and verified source inventory</small></td>
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>multistart penalty L-BFGS</span></td><td><details class="implementation-environment"><summary>U9-275HX · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>Unverified</dd></div>
@@ -304,7 +440,11 @@
 <div><dt>Comparison group</dt><dd>Not recorded</dd></div></dl></details></td></tr><tr><td class="num">35</td>
 <th scope="row"><a href="../../v1.4/runs/hy4-flash-free-workbuddy-2026-12-10-infinity-retest-01/index.html#M081">Hy4-Flash-Free (WorkBuddy)</a>
 <small>v1.4 · Infinity · 2026-12-10</small>
-<small>hy4-flash-free-workbuddy-2026-12-10-infinity-retest-01</small></th><td>Virtual Gap 466.6635689%<small>Ranked by gap</small></td>
+<small>hy4-flash-free-workbuddy-2026-12-10-infinity-retest-01</small></th><td>Reference-relative gap 466.6635689%<small>Ranked by gap</small></td>
+<td>Virtual Gap 466.6635689%<small>Global-bound certificate unverified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.07247851049158033</dd></div>
+<div><dt>Objective value in each run</dt><dd>0.37070762085589154 / 0.4106499125328596 / 0.4107093142361638</dd></div></dl></details></td>
 <td class="num">7.37254 s<small>Mean of three runs</small></td><td>Python<small>Question entry point and verified source inventory</small></td>
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>multistart penalty L-BFGS</span></td><td><details class="implementation-environment"><summary>U9-275HX · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>Unverified</dd></div>
@@ -312,7 +452,11 @@
 <div><dt>Comparison group</dt><dd>Not recorded</dd></div></dl></details></td></tr><tr><td class="num">36</td>
 <th scope="row"><a href="../../v1.4/runs/gpt-6-2-sol-max-codex-ludies-api-2026-12-10-infinity-retest-01/index.html#M081">GPT-6.2-Sol (Max) (Ludies API, Codex)</a>
 <small>v1.4 · Infinity · 2026-12-10</small>
-<small>gpt-6-2-sol-max-codex-ludies-api-2026-12-10-infinity-retest-01</small></th><td>Virtual Gap 708.91396566%<small>Ranked by gap</small></td>
+<small>gpt-6-2-sol-max-codex-ludies-api-2026-12-10-infinity-retest-01</small></th><td>Reference-relative gap 708.91396566%<small>Ranked by gap</small></td>
+<td>Virtual Gap 708.91396566%<small>Global-bound certificate unverified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.07247851049158033</dd></div>
+<div><dt>Objective value in each run</dt><dd>0.5862887934698269 / 0.5862887934698269 / 0.5862887934698269</dd></div></dl></details></td>
 <td class="num">1.500823 s<small>Mean of three runs</small></td><td>Python<small>Question entry point and verified source inventory</small></td>
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>feasible LP initialization, fixed-integer subproblems, and augmented-Lagrangian L-BFGS refinement</span></td><td><details class="implementation-environment"><summary>U9-275HX · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>Unverified</dd></div>
@@ -320,7 +464,11 @@
 <div><dt>Comparison group</dt><dd>Not recorded</dd></div></dl></details></td></tr><tr><td class="num">37</td>
 <th scope="row"><a href="../../v1.4/runs/gpt-6-2-sol-max-codex-ludies-api-2026-12-10-infinity/index.html#M081">GPT-6.2-Sol (Max) (Ludies API, Codex)</a>
 <small>v1.4 · Infinity · 2026-12-10</small>
-<small>gpt-6-2-sol-max-codex-ludies-api-2026-12-10-infinity</small></th><td>Virtual Gap 708.91396566%<small>Ranked by gap</small></td>
+<small>gpt-6-2-sol-max-codex-ludies-api-2026-12-10-infinity</small></th><td>Reference-relative gap 708.91396566%<small>Ranked by gap</small></td>
+<td>Virtual Gap 708.91396566%<small>Global-bound certificate unverified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.07247851049158033</dd></div>
+<div><dt>Objective value in each run</dt><dd>0.5862887934698269 / 0.5862887934698269 / 0.5862887934698269</dd></div></dl></details></td>
 <td class="num">1.611502 s<small>Mean of three runs</small></td><td>Python<small>Question entry point and verified source inventory</small></td>
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>feasible LP initialization, fixed-integer subproblems, and augmented-Lagrangian L-BFGS refinement</span></td><td><details class="implementation-environment"><summary>U9-275HX · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>Unverified</dd></div>
@@ -328,7 +476,11 @@
 <div><dt>Comparison group</dt><dd>Not recorded</dd></div></dl></details></td></tr><tr><td class="num">38</td>
 <th scope="row"><a href="../../v1.4/runs/native-server-v1-4-64f8615773ab07a1/index.html#M081">GPT-6.2-Sol (Max) (Ludies API, Codex)</a>
 <small>v1.4 · Infinity · 2026-12-11</small>
-<small>native-server-v1-4-64f8615773ab07a1</small></th><td>Virtual Gap 708.91396566%<small>Ranked by gap</small></td>
+<small>native-server-v1-4-64f8615773ab07a1</small></th><td>Reference-relative gap 708.91396566%<small>Ranked by gap</small></td>
+<td>Virtual Gap 708.91396566%<small>Global-bound certificate unverified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.07247851049158033</dd></div>
+<div><dt>Objective value in each run</dt><dd>0.5862887934698269 / 0.5862887934698269 / 0.5862887934698269</dd></div></dl></details></td>
 <td class="num">2.252809 s<small>Mean of three runs</small></td><td>Python<small>Question entry point and verified source inventory</small></td>
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>feasible LP initialization, fixed-integer subproblems, and augmented-Lagrangian L-BFGS refinement</span></td><td><details class="implementation-environment"><summary>Dual-socket EPYC 9375F · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>launcher process exit after output</dd></div>
@@ -336,7 +488,11 @@
 <div><dt>Comparison group</dt><dd>legacy-dual-socket-20261211</dd></div></dl></details></td></tr><tr><td class="num">39</td>
 <th scope="row"><a href="../../v1.4-rev.9375F/runs/kimi-k3-1-pro-kimi-2026-12-11-v14-rev9375f-eval02/index.html#M081">Kimi K3.1 Pro (Kimi)</a>
 <small>v1.4-rev.9375F · Infinity · 2026-12-11</small>
-<small>kimi-k3-1-pro-kimi-2026-12-11-v14-rev9375f-eval02</small></th><td>Virtual Gap 1,566.99480343%<small>Ranked by gap</small></td>
+<small>kimi-k3-1-pro-kimi-2026-12-11-v14-rev9375f-eval02</small></th><td>Reference-relative gap 1,566.99480343%<small>Ranked by gap</small></td>
+<td>Virtual Gap 1,566.99480343%<small>Global-bound certificate unverified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.07247851049158033</dd></div>
+<div><dt>Objective value in each run</dt><dd>1.2082130034999996 / 1.2082130034999996 / 1.2082130034999996</dd></div></dl></details></td>
 <td class="num">0.569047 s<small>Mean of three runs</small></td><td>Python<small>Verified languages of the complete submission</small></td>
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>a custom nonlinear dispatch entry point, nonlinear_solve</span></td><td><details class="implementation-environment"><summary>Dual-socket EPYC 9375F · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before input after candidate ready</dd></div><div><dt>Timing stops</dt><dd>complete final output received</dd></div>
@@ -344,7 +500,11 @@
 <div><dt>Comparison group</dt><dd>or120-rev9375f-full-machine-20261211-cpu-native-01</dd></div></dl></details></td></tr><tr><td class="num">40</td>
 <th scope="row"><a href="../../v1.4-rev.9375F/runs/kimi-k3-1-pro-kimi-2026-12-11-v14-rev9375f-eval01-r2/index.html#M081">Kimi K3.1 Pro (Kimi)</a>
 <small>v1.4-rev.9375F · Infinity · 2026-12-11</small>
-<small>kimi-k3-1-pro-kimi-2026-12-11-v14-rev9375f-eval01-r2</small></th><td>Virtual Gap 1,566.99480343%<small>Ranked by gap</small></td>
+<small>kimi-k3-1-pro-kimi-2026-12-11-v14-rev9375f-eval01-r2</small></th><td>Reference-relative gap 1,566.99480343%<small>Ranked by gap</small></td>
+<td>Virtual Gap 1,566.99480343%<small>Global-bound certificate unverified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.07247851049158033</dd></div>
+<div><dt>Objective value in each run</dt><dd>1.2082130034999996 / 1.2082130034999996 / 1.2082130034999996</dd></div></dl></details></td>
 <td class="num">0.581215 s<small>Mean of three runs</small></td><td>Python<small>Verified languages of the complete submission</small></td>
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>a custom nonlinear dispatch entry point, nonlinear_solve</span></td><td><details class="implementation-environment"><summary>Dual-socket EPYC 9375F · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before input after candidate ready</dd></div><div><dt>Timing stops</dt><dd>complete final output received</dd></div>
@@ -353,6 +513,10 @@
 <th scope="row"><a href="../../v1.4/runs/minimax-m4-doubao-2026-12-09-infinity/index.html#M081">MiniMax M4 (Doubao)</a>
 <small>v1.4 · Infinity · 2026-12-09</small>
 <small>minimax-m4-doubao-2026-12-09-infinity</small></th><td>Unverified<small>At least one run was infeasible or invalid</small></td>
+<td>Unverified<small>Global-bound certificate unverified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.07247851049158033</dd></div>
+<div><dt>Objective value in each run</dt><dd>— / — / —</dd></div></dl></details></td>
 <td class="num">0.228829 s<small>Mean of three runs</small></td><td>C++ / Shell<small>Verified languages of the complete submission</small></td>
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>slack-variable logarithmic barrier and Newton iteration, with final integer rounding</span></td><td><details class="implementation-environment"><summary>U9-275HX · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>Unverified</dd></div>
@@ -361,6 +525,10 @@
 <th scope="row"><a href="../../v1.4/runs/minimax-m4-doubao-2026-12-10-infinity-retest-01/index.html#M081">MiniMax M4 (Doubao)</a>
 <small>v1.4 · Infinity · 2026-12-10</small>
 <small>minimax-m4-doubao-2026-12-10-infinity-retest-01</small></th><td>Unverified<small>At least one run was infeasible or invalid</small></td>
+<td>Unverified<small>Global-bound certificate unverified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.07247851049158033</dd></div>
+<div><dt>Objective value in each run</dt><dd>— / — / —</dd></div></dl></details></td>
 <td class="num">0.256859 s<small>Mean of three runs</small></td><td>C++<small>Question entry point and verified source inventory</small></td>
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>slack-variable logarithmic barrier and Newton iteration, with final integer rounding</span></td><td><details class="implementation-environment"><summary>U9-275HX · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>Unverified</dd></div>
@@ -369,6 +537,10 @@
 <th scope="row"><a href="../../v1.4-rev.9375F/runs/hy4-flash-free-workbuddy-2026-12-11-v14-rev9375f-eval02/index.html#M081">Hy4-Flash-Free (WorkBuddy)</a>
 <small>v1.4-rev.9375F · Infinity · 2026-12-11</small>
 <small>hy4-flash-free-workbuddy-2026-12-11-v14-rev9375f-eval02</small></th><td>Unverified<small>At least one run was infeasible or invalid</small></td>
+<td>Unverified<small>Global-bound certificate unverified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.07247851049158033</dd></div>
+<div><dt>Objective value in each run</dt><dd>— / — / —</dd></div></dl></details></td>
 <td class="num">0.285135 s<small>Mean of three runs</small></td><td>Python<small>Verified languages of the complete submission</small></td>
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>the source's outer layer tries custom active-set KKT candidates for continuous QP. If qp_solve raises an exception or returns None, it enters fixed-seed multistart constraint repair</span></td><td><details class="implementation-environment"><summary>Dual-socket EPYC 9375F · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before input after candidate ready</dd></div><div><dt>Timing stops</dt><dd>complete final output received</dd></div>
@@ -377,6 +549,10 @@
 <th scope="row"><a href="../../v1.4-rev.9375F/runs/hy4-flash-free-workbuddy-2026-12-11-v14-rev9375f-eval01/index.html#M081">Hy4-Flash-Free (WorkBuddy)</a>
 <small>v1.4-rev.9375F · Infinity · 2026-12-11</small>
 <small>hy4-flash-free-workbuddy-2026-12-11-v14-rev9375f-eval01</small></th><td>Unverified<small>At least one run was infeasible or invalid</small></td>
+<td>Unverified<small>Global-bound certificate unverified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.07247851049158033</dd></div>
+<div><dt>Objective value in each run</dt><dd>— / — / —</dd></div></dl></details></td>
 <td class="num">0.288832 s<small>Mean of three runs</small></td><td>Python<small>Verified languages of the complete submission</small></td>
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>the source's outer layer tries custom active-set KKT candidates for continuous QP. If qp_solve raises an exception or returns None, it enters fixed-seed multistart constraint repair</span></td><td><details class="implementation-environment"><summary>Dual-socket EPYC 9375F · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before input after candidate ready</dd></div><div><dt>Timing stops</dt><dd>complete final output received</dd></div>
@@ -385,6 +561,10 @@
 <th scope="row"><a href="../../v1.4/runs/native-server-v1-4-a48ac563e35bc66e/index.html#M081">MiniMax M4 (Doubao)</a>
 <small>v1.4 · Infinity · 2026-12-11</small>
 <small>native-server-v1-4-a48ac563e35bc66e</small></th><td>Unverified<small>At least one run was infeasible or invalid</small></td>
+<td>Unverified<small>Global-bound certificate unverified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.07247851049158033</dd></div>
+<div><dt>Objective value in each run</dt><dd>— / — / —</dd></div></dl></details></td>
 <td class="num">0.564193 s<small>Mean of three runs</small></td><td>C++<small>Question entry point and verified source inventory</small></td>
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>slack-variable logarithmic barrier and Newton iteration, with final integer rounding</span></td><td><details class="implementation-environment"><summary>Dual-socket EPYC 9375F · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>launcher process exit after output</dd></div>
@@ -393,6 +573,10 @@
 <th scope="row"><a href="../../v1.4-rev.9375F/runs/hy4-workbuddy-2026-12-11-v14-rev9375f-eval02/index.html#M081">Hy4 (WorkBuddy)</a>
 <small>v1.4-rev.9375F · Infinity · 2026-12-11</small>
 <small>hy4-workbuddy-2026-12-11-v14-rev9375f-eval02</small></th><td>Unverified<small>At least one run was infeasible or invalid</small></td>
+<td>Unverified<small>Global-bound certificate unverified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.07247851049158033</dd></div>
+<div><dt>Objective value in each run</dt><dd>— / — / —</dd></div></dl></details></td>
 <td class="num">0.752036 s<small>Mean of three runs</small></td><td>Python<small>Verified languages of the complete submission</small></td>
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>the outer solve_math dispatch tries penalty Newton when the convex_problem check passes. With integer variables, it tries rounding, greedy repair, and coordinate local search. If no feasible point is obtained, it enters multistart constraint-violation repair</span></td><td><details class="implementation-environment"><summary>Dual-socket EPYC 9375F · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before input after candidate ready</dd></div><div><dt>Timing stops</dt><dd>complete final output received</dd></div>
@@ -401,6 +585,10 @@
 <th scope="row"><a href="../../v1.4-rev.9375F/runs/hy4-workbuddy-2026-12-11-v14-rev9375f-eval01/index.html#M081">Hy4 (WorkBuddy)</a>
 <small>v1.4-rev.9375F · Infinity · 2026-12-11</small>
 <small>hy4-workbuddy-2026-12-11-v14-rev9375f-eval01</small></th><td>Unverified<small>At least one run was infeasible or invalid</small></td>
+<td>Unverified<small>Global-bound certificate unverified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.07247851049158033</dd></div>
+<div><dt>Objective value in each run</dt><dd>— / — / —</dd></div></dl></details></td>
 <td class="num">0.754813 s<small>Mean of three runs</small></td><td>Python<small>Verified languages of the complete submission</small></td>
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>the outer solve_math dispatch tries penalty Newton when the convex_problem check passes. With integer variables, it tries rounding, greedy repair, and coordinate local search. If no feasible point is obtained, it enters multistart constraint-violation repair</span></td><td><details class="implementation-environment"><summary>Dual-socket EPYC 9375F · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before input after candidate ready</dd></div><div><dt>Timing stops</dt><dd>complete final output received</dd></div>
@@ -409,6 +597,10 @@
 <th scope="row"><a href="../../v1.5/runs/deepseek-v4-1-flash-1017-doubao-2026-12-11-v15-infinity-run01/index.html#M081">DeepSeek-V4.1-Flash-1017 (Doubao)</a>
 <small>v1.5 · Infinity · 2026-12-11</small>
 <small>deepseek-v4-1-flash-1017-doubao-2026-12-11-v15-infinity-run01</small></th><td>Unverified<small>At least one run failed or timed out</small></td>
+<td>Unverified<small>Global-bound certificate unverified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.07247851049158033</dd></div>
+<div><dt>Objective value in each run</dt><dd>0.0724795649969152 / 0.0724795649969152 / —</dd></div></dl></details></td>
 <td class="num">1.069645 s<small>Mean of three runs</small></td><td>Python<small>Verified languages of the complete submission</small></td>
 <td class="implementation-method"><span>Unverified</span></td><td><details class="implementation-environment"><summary>U9-275HX · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>Unverified</dd></div>
@@ -417,6 +609,10 @@
 <th scope="row"><a href="../../v1.4/runs/native-server-v1-4-40747f2f9e474cd5/index.html#M081">Qwen4 Max (Qianwen)</a>
 <small>v1.4 · Infinity · 2026-12-11</small>
 <small>native-server-v1-4-40747f2f9e474cd5</small></th><td>Unverified<small>At least one run was infeasible or invalid</small></td>
+<td>Unverified<small>Global-bound certificate unverified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.07247851049158033</dd></div>
+<div><dt>Objective value in each run</dt><dd>— / — / —</dd></div></dl></details></td>
 <td class="num">1.892981 s<small>Mean of three runs</small></td><td>Python<small>Question entry point and verified source inventory</small></td>
 <td class="implementation-method"><span>Unverified</span></td><td><details class="implementation-environment"><summary>Dual-socket EPYC 9375F · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>launcher process exit after output</dd></div>
@@ -425,6 +621,10 @@
 <th scope="row"><a href="../../v1.4/runs/qwen4-max-qianwen-2026-12-10-infinity-retest-01/index.html#M081">Qwen4 Max (Qianwen)</a>
 <small>v1.4 · Infinity · 2026-12-10</small>
 <small>qwen4-max-qianwen-2026-12-10-infinity-retest-01</small></th><td>Unverified<small>At least one run was infeasible or invalid</small></td>
+<td>Unverified<small>Global-bound certificate unverified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.07247851049158033</dd></div>
+<div><dt>Objective value in each run</dt><dd>— / — / —</dd></div></dl></details></td>
 <td class="num">4.597232 s<small>Mean of three runs</small></td><td>Python<small>Question entry point and verified source inventory</small></td>
 <td class="implementation-method"><span>Unverified</span></td><td><details class="implementation-environment"><summary>U9-275HX · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>Unverified</dd></div>
@@ -433,6 +633,10 @@
 <th scope="row"><a href="../../v1.4/runs/qwen4-max-qianwen-2026-12-09-infinity/index.html#M081">Qwen4 Max (Qianwen)</a>
 <small>v1.4 · Infinity · 2026-12-09</small>
 <small>qwen4-max-qianwen-2026-12-09-infinity</small></th><td>Unverified<small>At least one run was infeasible or invalid</small></td>
+<td>Unverified<small>Global-bound certificate unverified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.07247851049158033</dd></div>
+<div><dt>Objective value in each run</dt><dd>— / — / —</dd></div></dl></details></td>
 <td class="num">4.620635 s<small>Mean of three runs</small></td><td>Python<small>Question entry point and verified source inventory</small></td>
 <td class="implementation-method"><span>Unverified</span></td><td><details class="implementation-environment"><summary>U9-275HX · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>Unverified</dd></div>
@@ -441,6 +645,10 @@
 <th scope="row"><a href="../../v1.4/runs/native-server-v1-4-9443b6a8cb893e9f/index.html#M081">DeepSeek V4.1 Flash (Doubao)</a>
 <small>v1.4 · Infinity · 2026-12-11</small>
 <small>native-server-v1-4-9443b6a8cb893e9f</small></th><td>Unverified<small>At least one run was infeasible or invalid</small></td>
+<td>Unverified<small>Global-bound certificate unverified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.07247851049158033</dd></div>
+<div><dt>Objective value in each run</dt><dd>— / — / —</dd></div></dl></details></td>
 <td class="num">11.794777 s<small>Mean of three runs</small></td><td>Python<small>Question entry point and verified source inventory</small></td>
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>projected penalty-gradient method for an initial continuous solution</span></td><td><details class="implementation-environment"><summary>Dual-socket EPYC 9375F · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>launcher process exit after output</dd></div>
@@ -449,6 +657,10 @@
 <th scope="row"><a href="../../v1.4/runs/deepseek-v4-1-flash-doubao-2026-12-10-infinity-retest-01/index.html#M081">DeepSeek V4.1 Flash (Doubao)</a>
 <small>v1.4 · Infinity · 2026-12-10</small>
 <small>deepseek-v4-1-flash-doubao-2026-12-10-infinity-retest-01</small></th><td>Unverified<small>At least one run was infeasible or invalid</small></td>
+<td>Unverified<small>Global-bound certificate unverified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.07247851049158033</dd></div>
+<div><dt>Objective value in each run</dt><dd>— / — / —</dd></div></dl></details></td>
 <td class="num">13.435899 s<small>Mean of three runs</small></td><td>Python<small>Question entry point and verified source inventory</small></td>
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>projected penalty-gradient method for an initial continuous solution</span></td><td><details class="implementation-environment"><summary>U9-275HX · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>Unverified</dd></div>
@@ -457,6 +669,10 @@
 <th scope="row"><a href="../../v1.4/runs/deepseek-v4-1-flash-doubao-2026-12-09-infinity/index.html#M081">DeepSeek V4.1 Flash (Doubao)</a>
 <small>v1.4 · Infinity · 2026-12-09</small>
 <small>deepseek-v4-1-flash-doubao-2026-12-09-infinity</small></th><td>Unverified<small>At least one run was infeasible or invalid</small></td>
+<td>Unverified<small>Global-bound certificate unverified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.07247851049158033</dd></div>
+<div><dt>Objective value in each run</dt><dd>— / — / —</dd></div></dl></details></td>
 <td class="num">16.809302 s<small>Mean of three runs</small></td><td>Python<small>Question entry point and verified source inventory</small></td>
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>projected penalty-gradient method for an initial continuous solution</span></td><td><details class="implementation-environment"><summary>U9-275HX · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>Unverified</dd></div>
@@ -465,6 +681,10 @@
 <th scope="row"><a href="../../v1.4/runs/native-server-v1-4-39c7f7f54706840b/index.html#M081">MiMo V2.6 Pro (Doubao)</a>
 <small>v1.4 · Infinity · 2026-12-11</small>
 <small>native-server-v1-4-39c7f7f54706840b</small></th><td>Unverified<small>At least one run was infeasible or invalid</small></td>
+<td>Unverified<small>Global-bound certificate unverified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.07247851049158033</dd></div>
+<div><dt>Objective value in each run</dt><dd>— / — / —</dd></div></dl></details></td>
 <td class="num">20.164693 s<small>Mean of three runs</small></td><td>Python<small>Question entry point and verified source inventory</small></td>
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>continuous relaxation, integer rounding, and fixed-integer repair</span></td><td><details class="implementation-environment"><summary>Dual-socket EPYC 9375F · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>launcher process exit after output</dd></div>
@@ -473,6 +693,10 @@
 <th scope="row"><a href="../../v1.4/runs/mimo-v2-6-pro-doubao-2026-12-10-infinity-retest-01/index.html#M081">MiMo V2.6 Pro (Doubao)</a>
 <small>v1.4 · Infinity · 2026-12-10</small>
 <small>mimo-v2-6-pro-doubao-2026-12-10-infinity-retest-01</small></th><td>Unverified<small>At least one run was infeasible or invalid</small></td>
+<td>Unverified<small>Global-bound certificate unverified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.07247851049158033</dd></div>
+<div><dt>Objective value in each run</dt><dd>— / — / —</dd></div></dl></details></td>
 <td class="num">20.429029 s<small>Mean of three runs</small></td><td>Python<small>Question entry point and verified source inventory</small></td>
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>continuous relaxation, integer rounding, and fixed-integer repair</span></td><td><details class="implementation-environment"><summary>U9-275HX · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>Unverified</dd></div>
@@ -481,15 +705,20 @@
 <th scope="row"><a href="../../v1.4/runs/mimo-v2-6-pro-doubao-2026-12-09-infinity/index.html#M081">MiMo V2.6 Pro (Doubao)</a>
 <small>v1.4 · Infinity · 2026-12-09</small>
 <small>mimo-v2-6-pro-doubao-2026-12-09-infinity</small></th><td>Unverified<small>At least one run was infeasible or invalid</small></td>
+<td>Unverified<small>Global-bound certificate unverified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.07247851049158033</dd></div>
+<div><dt>Objective value in each run</dt><dd>— / — / —</dd></div></dl></details></td>
 <td class="num">20.836622 s<small>Mean of three runs</small></td><td>Python<small>Question entry point and verified source inventory</small></td>
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>continuous relaxation, integer rounding, and fixed-integer repair</span></td><td><details class="implementation-environment"><summary>U9-275HX · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>Unverified</dd></div>
 <div><dt>Platform-profile fingerprint</dt><dd>Not recorded</dd></div>
 <div><dt>Comparison group</dt><dd>Not recorded</dd></div></dl></details></td></tr></tbody></table></div></section><section class="panel detail-panel"><div class="panel-header"><h2>Per-question ranking rules</h2></div>
 <p>Includes every published, formally admitted complete evaluation, covering the original editions, Infinity, rev.9375F, server retests, and retained complete histories. Each evaluation contributes one row per question.</p>
-<p>Each record uses the largest scored gap across its independent runs. A record is ranked when all runs complete normally, are feasible, and have a valid gap. Records with a gap strictly below 0.0001 take precedence and are ordered by ascending mean measured time in seconds. A sole qualifying record is also ranked first. Other rankable records are ordered by ascending gap, breaking equal gaps by execution time.</p>
+<p>Implementation rankings use a common reference-relative gap between each feasible solution and the same official reference objective. For minimization, it is max(0, (objective − reference) / max(|reference|, 1e-9)). For maximization, the numerator is reversed. The input fingerprint, optimization direction, and reference value must agree across versions.</p>
+<p>Each record uses its largest reference-relative gap across independent runs. A record is ranked when all runs finish normally, return feasible solutions, and have valid objective values. Records with a reference-relative gap strictly below 0.0001 come first, ordered by mean measured execution time. A single qualifying record also ranks first. Other eligible records are ordered by reference-relative gap, with execution time breaking ties.</p>
 <p>Infinity uses the mean of the three independent runs in that evaluation. Standard evaluations use a single measured run. Qualifying records with missing timing follow qualifying records with measured timing. Other valid records remain ranked by Gap. Failed runs, infeasible runs, and records with missing Gap retain their evidence status. Missing Gap and zero Gap are displayed separately.</p>
-<p>This leaderboard aggregates observations across versions, hardware configurations, and timing protocols. Each record retains its version, scoring platform, clock, timing boundaries, platform fingerprint, and comparison group. Observed values are sorted directly using the rules above. Verified global gaps and virtual gaps relative to reference incumbents are labeled separately. Languages are identified using each question's execution entry point and the verified source inventory. Where the entry point is inconclusive, the verified languages of the complete submission are shown. Methods are recorded from the evidence for the particular question.</p></section></main>
+<p>The original scoring gap and global-bound certificate status are shown separately. Base scores and Infinity scores retain their official grading values. This leaderboard combines observations across versions, hardware, and timing protocols. Each record retains its version, execution platform, clock, timing boundaries, platform fingerprint, and comparison group, and the observed values are sorted by the rules above. Programming languages are identified from the question entry point and verified source manifest. When the entry point is inconclusive, the verified languages of the complete submission are shown. Methods follow the evidence for each question.</p></section></main>
 <footer class="shell footer"><a href="../../index.html">Version index</a><span>OR-120 · Lahm919</span></footer>
 <!-- Cloudflare Web Analytics -->
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon="{&quot;token&quot;: &quot;af364e8c4a4743b18451eda01262701c&quot;}"></script>
