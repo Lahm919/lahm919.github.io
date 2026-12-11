@@ -5,6 +5,8 @@
 .implementation-table { min-width: 1220px; }
 .implementation-table small, .implementation-method span, .implementation-method strong { display: block; }
 .implementation-table th[scope="row"] { min-width: 260px; }
+.problem-description { max-width: 76rem; margin: .55rem 0 0; color: var(--muted); }
+.problem-size { margin-top: .35rem; font-size: .9rem; }
 .implementation-method { min-width: 245px; max-width: 360px; }
 .implementation-environment { min-width: 210px; }
 .implementation-environment summary { cursor: pointer; color: var(--brand); }

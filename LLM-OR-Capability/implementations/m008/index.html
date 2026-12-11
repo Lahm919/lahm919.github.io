@@ -7,7 +7,7 @@
 <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg?v=2">
 <script src="../../assets/theme.js"></script>
 <link rel="stylesheet" href="../../assets/site.css?v=8">
-<link rel="stylesheet" href="../../assets/extended-boards.css?v=1">
+<link rel="stylesheet" href="../../assets/extended-boards.css?v=2">
 <script src="../../assets/filter.js?v=5" defer></script>
 
 
@@ -26,7 +26,15 @@
 </div></div></div></header>
 <main class="shell" id="content"><nav class="crumb"><a href="../../index.html">版本首页</a><span>/</span><a href="../index.html">120 题最强实现</a></nav>
 <section class="hero version-hero"><p class="eyebrow">OR-120 / IMPLEMENTATIONS / M008</p><h1>M008 <span>lp_gen05</span></h1>
-<p class="lead">LP · 全部公开正式评分与历史记录</p></section>
+<p class="lead">LP · 全部公开正式评分与历史记录</p><p class="problem-description" data-problem-description>求解固定种子生成的线性规划实例，在给定线性约束与变量边界内优化线性目标。</p><p class="problem-size" data-problem-size>原始模型含 20 个变量、10 个约束，Non-zeros 为 84。</p>
+<details data-problem-size-notes><summary>查看模型规模统计口径</summary>
+<dl class="key-values"><div><dt>整数与二元变量</dt><dd>0</dd></div>
+<div><dt>标量约束行</dt><dd>10</dd></div>
+<div><dt>二阶锥块</dt><dd>0</dd></div>
+<div><dt>半定锥块</dt><dd>0</dd></div></dl>
+<p>规模按各版本一致且经哈希核验的原始模型统计。约束数将每条标量行、二阶锥块和半定锥块各计一次，双侧行计一个约束。</p>
+<p>Non-zeros 统计约束表示中变量依赖的结构非零位置。线性与多项式标量行按各行实际依赖的变量去重，二阶锥按头部及每个尾部坐标分别计数，半定锥按矩阵独立上三角元素的变量系数计数。重复单项式与重复矩阵系数先合并，完全抵消后计零。</p>
+<p>目标函数、常数项、约束右端值和变量边界不计入 Non-zeros。</p></details></section>
 <section class="panel detail-panel"><div class="panel-header"><h2>实现排行榜</h2></div><div class="table-wrap"><table class="implementation-table"><thead><tr><th>名次</th><th>模型与评分记录</th>
 <th>参考 Gap</th><th>原评分 Gap 与证书</th><th class="num">用时</th><th>编程语言</th><th>建模与求解方法</th><th>环境与计时口径</th></tr></thead>
 <tbody><tr><td class="num">1</td>
