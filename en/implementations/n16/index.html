@@ -782,6 +782,18 @@
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>launcher process exit after output</dd></div>
 <div><dt>Platform-profile fingerprint</dt><dd>cbdb614418d39b417abaac8dd0dbeb1b627c490debea66a7ebe44dd255ab31f1</dd></div>
 <div><dt>Comparison group</dt><dd>legacy-dual-socket-20261211</dd></div></dl></details></td></tr><tr><td class="num">—</td>
+<th scope="row"><a href="../../v1.4-rev.9375F/runs/minimax-m4-workbuddy-2026-12-11-v14-rev9375f-eval02/index.html#N16">MiniMax-M4 (WorkBuddy)</a>
+<small>v1.4-rev.9375F · Infinity · 2026-12-11</small>
+<small>minimax-m4-workbuddy-2026-12-11-v14-rev9375f-eval02</small></th><td>Unverified<small>At least one run was infeasible or invalid</small></td>
+<td>Unverified<small>Global-bound certificate unverified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>1284.7866317679131</dd></div>
+<div><dt>Objective value in each run</dt><dd>— / — / —</dd></div></dl></details></td>
+<td class="num">8.709917 s<small>Mean of three runs</small></td><td>Python<small>Verified languages of the complete submission</small></td>
+<td class="implementation-method"><strong>Self-implemented</strong><small></small><span>For this natural-language problem, after the problem-specific builder constructs an MIQP for multiperiod facility distribution with quadratic congestion costs from the public input, the source-level outer routing specifies custom box-projected BFGS for the continuous relaxation and quadratic-penalty objective, followed, as the budget permits, by nearest-integer, floor, and ceiling rounding and fixed-seed integer perturbations. The route repeats feasibility search with the integers fixed and applies final rounding. All routes are governed by conditions in the source. The internal branches and fallbacks actually taken have not been observed.</span></td><td><details class="implementation-environment"><summary>Dual-socket EPYC 9375F · host perf_counter</summary>
+<dl class="key-values"><div><dt>Timing starts</dt><dd>before input after candidate ready</dd></div><div><dt>Timing stops</dt><dd>complete final output received</dd></div>
+<div><dt>Platform-profile fingerprint</dt><dd>2f1b3fdd7983f67d8af78886c94dc99ba917c60833c81541e749521d15a280f7</dd></div>
+<div><dt>Comparison group</dt><dd>or120-rev9375f-strata-slot-group1-python313-20261211-03</dd></div></dl></details></td></tr><tr><td class="num">—</td>
 <th scope="row"><a href="../../v1.4-rev.9375F/runs/minimax-m4-workbuddy-2026-12-11-v14-rev9375f-eval01/index.html#N16">MiniMax-M4 (WorkBuddy)</a>
 <small>v1.4-rev.9375F · Infinity · 2026-12-11</small>
 <small>minimax-m4-workbuddy-2026-12-11-v14-rev9375f-eval01</small></th><td>Unverified<small>At least one run was infeasible or invalid</small></td>
