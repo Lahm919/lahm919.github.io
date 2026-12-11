@@ -14,7 +14,7 @@
 
   const formatCount = (value) => {
     if (typeof value === 'number' && Number.isFinite(value)) {
-      return value.toLocaleString('zh-CN');
+      return value.toLocaleString(document.documentElement.lang.startsWith('en') ? 'en-US' : 'zh-CN');
     }
     return '--';
   };

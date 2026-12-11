@@ -10,7 +10,8 @@ for (const figure of document.querySelectorAll('[data-capability-axes]')) {
   const controls = figure.querySelector('.chart-modes');
   const tooltip = figure.querySelector('.chart-tooltip');
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
-  const format = new Intl.NumberFormat('zh-CN', {maximumFractionDigits: 3});
+  const english = document.documentElement.lang.startsWith('en');
+  const format = new Intl.NumberFormat(english ? 'en-US' : 'zh-CN', {maximumFractionDigits: 3});
   const turn = 2 * Math.PI;
   let frame = 0;
   let progress = 1;
@@ -130,13 +131,12 @@ for (const figure of document.querySelectorAll('[data-capability-axes]')) {
     context.textBaseline = 'middle';
     for (const [index, axis] of axes.entries()) {
       const [x, y] = point(index, orbit * 1.36);
-      const label = axis.label.split('-');
-      context.font = `700 ${font}px system-ui, sans-serif`;
+      const label = axis.label.split(/[-\s]+/);
+      const availableWidth = Math.max(font * 3, 2 * Math.min(x, size - x) - 8);
       context.fillStyle = selected === index ? accent : ink;
-      context.fillText(label[0], x, y - (label.length > 1 ? font * .47 : 0));
-      if (label.length > 1) {
-        context.font = `600 ${font * .8}px system-ui, sans-serif`;
-        context.fillText(label[1], x, y + font * .5);
+      for (const [line, text] of label.entries()) {
+        context.font = `${line === 0 ? 700 : 600} ${line === 0 ? font : font * .8}px system-ui, sans-serif`;
+        context.fillText(text, x, y + (line - (label.length - 1) / 2) * font, availableWidth);
       }
     }
   }
@@ -179,7 +179,7 @@ for (const figure of document.querySelectorAll('[data-capability-axes]')) {
       for (const model of plottedModels) {
         const axis = model.axes[index];
         const prefix = model.name ? `${model.name}: ` : '';
-        if (mode !== 'infinity' && axis.base !== null) values.push(`${prefix}基础 ${format.format(axis.base)} / ${axis.maximum}`);
+        if (mode !== 'infinity' && axis.base !== null) values.push(`${prefix}${english ? 'Base' : '基础'} ${format.format(axis.base)} / ${axis.maximum}`);
         if (mode !== 'base' && axis.infinity !== null) values.push(`${prefix}Infinity ${format.format(axis.infinity)}`);
       }
       tooltip.textContent = values.join(' · ');

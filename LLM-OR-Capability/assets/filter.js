@@ -1,4 +1,5 @@
 'use strict';
+const filterEnglish = document.documentElement.lang.startsWith('en');
 const normalize = (value) => value.trim().toLowerCase();
 const historySelect = document.querySelector('[data-history-select]');
 if (historySelect) historySelect.addEventListener('change', () => { window.location.assign(historySelect.value); });
@@ -15,7 +16,7 @@ if (hardwareSelect) {
     for (const note of document.querySelectorAll('[data-hardware-note]')) {
       note.hidden = note.dataset.hardwareNote !== selected;
     }
-    for (const link of document.querySelectorAll('[aria-label="榜单导航"] a')) {
+    for (const link of document.querySelectorAll('[data-board-nav] a')) {
       const metric = link.hash.replace('#', '').replace('-9375f', '');
       const destination = new URL(link.href);
       destination.searchParams.set('hardware', selected);
@@ -65,7 +66,7 @@ for (const board of document.querySelectorAll('.board')) {
       link.setAttribute('href', row.dataset.modelHref);
     }
     const canvas = figure.querySelector('canvas');
-    if (canvas) canvas.setAttribute('aria-label', '12 类优化模型的求解能力图 · ' + row.dataset.modelName);
+    if (canvas) canvas.setAttribute('aria-label', (filterEnglish ? '12-dimensional optimization capability chart · ' : '12 类优化模型的求解能力图 · ') + row.dataset.modelName);
     figure.dataset.capabilityAxes = row.dataset.chartAxes;
     figure.dispatchEvent(new Event('chartdatachange'));
   };
@@ -155,7 +156,7 @@ for (const comparison of document.querySelectorAll('[data-model-comparison]')) {
     }));
     candidates.forEach((item, index) => {
       const on = picked.includes(index);
-      toggles[index].textContent = on ? '✓ 已选' : '+ 添加';
+      toggles[index].textContent = on ? (filterEnglish ? '✓ Selected' : '✓ 已选') : (filterEnglish ? '+ Add' : '+ 添加');
       toggles[index].setAttribute('aria-pressed', String(on));
       toggles[index].disabled = !on && picked.length >= limit;
       items[index].classList.toggle('is-picked', on);
@@ -176,7 +177,7 @@ for (const comparison of document.querySelectorAll('[data-model-comparison]')) {
       const remove = document.createElement('button');
       remove.type = 'button';
       remove.className = 'compare-chip-remove';
-      remove.setAttribute('aria-label', '移除 ' + run.name);
+      remove.setAttribute('aria-label', (filterEnglish ? 'Remove ' : '移除 ') + run.name);
       remove.textContent = '×';
       remove.addEventListener('click', () => {
         picked.splice(order, 1);
@@ -185,13 +186,13 @@ for (const comparison of document.querySelectorAll('[data-model-comparison]')) {
       chip.append(name, remove);
       legend.append(chip);
     });
-    status.textContent = picked.length < 2
-      ? `已选 ${picked.length} / ${limit} 个模型；至少选择 2 个模型以生成对比图`
-      : `已选 ${picked.length} / ${limit} 个模型`;
+    status.textContent = filterEnglish
+      ? `${picked.length} / ${limit} models selected${picked.length < 2 ? '. Select at least 2 models to compare.' : ''}`
+      : `已选 ${picked.length} / ${limit} 个模型${picked.length < 2 ? '；至少选择 2 个模型以生成对比图' : ''}`;
     empty.hidden = runs.length >= 2;
     if (runs.length >= 2) {
       chart.dataset.compareAxes = JSON.stringify(runs);
-      chart.querySelector('canvas').setAttribute('aria-label', '12 维雷达对比图 · ' + runs.map((run) => run.name).join('、'));
+      chart.querySelector('canvas').setAttribute('aria-label', (filterEnglish ? '12-dimensional radar comparison · ' : '12 维雷达对比图 · ') + runs.map((run) => run.name).join(filterEnglish ? ', ' : '、'));
       chart.hidden = false;
       chart.dispatchEvent(new Event('chartdatachange'));
     } else {
@@ -225,8 +226,10 @@ if (questionSearch) {
       row.hidden = !normalize(row.rows[0].textContent).includes(needle)
                    || (group.value !== '' && row.dataset.group !== group.value);
     }
-    document.querySelector('#question-count').textContent =
-      `显示 ${questions.filter((row) => !row.hidden).length} / ${questions.length} 道题。`;
+    const visible = questions.filter((row) => !row.hidden).length;
+    document.querySelector('#question-count').textContent = filterEnglish
+      ? `Showing ${visible} / ${questions.length} questions.`
+      : `显示 ${visible} / ${questions.length} 道题。`;
   };
   questionSearch.addEventListener('input', filter);
   group.addEventListener('change', filter);

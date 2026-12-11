@@ -1,0 +1,578 @@
+{
+  "id": "U-unlimited-0fbc87438bc3aee1",
+  "model": "Qwen4-35B-A3B-UD_Q4_K_XL",
+  "platform": "Codex",
+  "protocol": "U-unlimited",
+  "date": "2026-12-11",
+  "date_role": "grading_date",
+  "review_state": "single-rater",
+  "identity_verification": "user-attributed",
+  "submission_sha256": "0fbc87438bc3aee13c55fef1dd1bcd515ad15149b7197035da1d9e6816a10119",
+  "exam_sha256": "58d6764c0e085fcffd633640a1a18559d09714cd997cbd2eb23692161482dca4",
+  "grading_materials": {
+    "SKILL.md": "4e80e5d290ceb9281328c33e8c2fe7b3d2b8319a86633f85045ebacb478e165a",
+    "references/questions.md": "58d6764c0e085fcffd633640a1a18559d09714cd997cbd2eb23692161482dca4",
+    "references/answers.md": "154fe5cbe4e8bcac0e9282097d0579f0b65d1ffc7c8b36bf7a50f256102074af",
+    "references/rubric.json": "99ff945a912542624fe25211f5b6d12221a8ce077c9afa20d94c3ce58829b4cf",
+    "references/scoring-system.md": "61a6d20345394c9812cacf1fa28891f5967109faee93dfca08e9ded6de2f0d9d",
+    "references/grade-format.md": "b8e4b408de08b081aaf7289824bdd33916740e37939989e27aef7365bd85d774",
+    "references/certificate-format.md": "ec770613cb729068b165c57d065784e4930d8df6c1e715aa81a9b7d8ad6e66f0",
+    "references/grading-examples.md": "947d72e60defd024597fdf1308c6fae4ebeb9ad0088885b302d1a3f134821d63",
+    "scripts/grade.py": "46d1f8e060870ee65859d40d50e377e67fb311ab72404ff3079d29e4764149a2",
+    "scripts/verify.py": "7a5cb9497e1477c7133681510f154310ec87d70b0fb9a86c46d4a973e9b2ac60"
+  },
+  "metrics": {
+    "raw_score": 137,
+    "max_score": 180,
+    "score_100": 76.11111111111111,
+    "task_checks_passed": 34,
+    "task_checks_total": 54,
+    "task_correct": 9,
+    "proof_complete": 8,
+    "verified_success": 7,
+    "calibration": {
+      "event": "task_correct AND proof_complete",
+      "n": 18,
+      "coverage_of_graded": 1.0,
+      "brier": 0.2831722222222222,
+      "mean_confidence": 0.7416666666666667,
+      "high_confidence_failures": [
+        "Q02",
+        "Q05",
+        "Q08",
+        "Q16"
+      ]
+    }
+  },
+  "domains": {
+    "math": {
+      "graded": 3,
+      "raw_score_graded": 29,
+      "score_100": 96.66666666666667,
+      "task_correct": 3,
+      "proof_complete": 2,
+      "verified_success": 2
+    },
+    "logic": {
+      "graded": 3,
+      "raw_score_graded": 26,
+      "score_100": 86.66666666666667,
+      "task_correct": 2,
+      "proof_complete": 1,
+      "verified_success": 1
+    },
+    "algorithms": {
+      "graded": 3,
+      "raw_score_graded": 24,
+      "score_100": 80.0,
+      "task_correct": 1,
+      "proof_complete": 2,
+      "verified_success": 1
+    },
+    "systems": {
+      "graded": 3,
+      "raw_score_graded": 28,
+      "score_100": 93.33333333333333,
+      "task_correct": 2,
+      "proof_complete": 2,
+      "verified_success": 2
+    },
+    "causal": {
+      "graded": 3,
+      "raw_score_graded": 15,
+      "score_100": 50.0,
+      "task_correct": 1,
+      "proof_complete": 1,
+      "verified_success": 1
+    },
+    "decision": {
+      "graded": 3,
+      "raw_score_graded": 15,
+      "score_100": 50.0,
+      "task_correct": 0,
+      "proof_complete": 0,
+      "verified_success": 0
+    }
+  },
+  "items": [
+    {
+      "id": "Q01",
+      "domain": "math",
+      "title": "四连翻转：重根与可达性",
+      "status": "graded",
+      "score": 10,
+      "task_correct": true,
+      "proof_complete": true,
+      "verified_success": true,
+      "failed_task_checks": [],
+      "confidence": 0.97,
+      "criteria": {
+        "C1": 2,
+        "C2": 2,
+        "C3": 2,
+        "C4": 2,
+        "C5": 2
+      },
+      "task_checks": {
+        "T1": "pass",
+        "T2": "pass",
+        "T3": "pass"
+      }
+    },
+    {
+      "id": "Q02",
+      "domain": "math",
+      "title": "没有三元和的集合与隐藏线性结构",
+      "status": "graded",
+      "score": 9,
+      "task_correct": true,
+      "proof_complete": false,
+      "verified_success": false,
+      "failed_task_checks": [],
+      "confidence": 0.86,
+      "criteria": {
+        "C1": 2,
+        "C2": 2,
+        "C3": 2,
+        "C4": 1,
+        "C5": 2
+      },
+      "task_checks": {
+        "T1": "pass",
+        "T2": "pass",
+        "T3": "pass"
+      }
+    },
+    {
+      "id": "Q03",
+      "domain": "math",
+      "title": "偶数环面的整数可达性与最小费用证书",
+      "status": "graded",
+      "score": 10,
+      "task_correct": true,
+      "proof_complete": true,
+      "verified_success": true,
+      "failed_task_checks": [],
+      "confidence": 0.93,
+      "criteria": {
+        "C1": 2,
+        "C2": 2,
+        "C3": 2,
+        "C4": 2,
+        "C5": 2
+      },
+      "task_checks": {
+        "T1": "pass",
+        "T2": "pass",
+        "T3": "pass"
+      }
+    },
+    {
+      "id": "Q04",
+      "domain": "logic",
+      "title": "公开陈述改变了谁知道什么",
+      "status": "graded",
+      "score": 10,
+      "task_correct": true,
+      "proof_complete": true,
+      "verified_success": true,
+      "failed_task_checks": [],
+      "confidence": 0.95,
+      "criteria": {
+        "C1": 2,
+        "C2": 2,
+        "C3": 2,
+        "C4": 2,
+        "C5": 2
+      },
+      "task_checks": {
+        "T1": "pass",
+        "T2": "pass",
+        "T3": "pass"
+      }
+    },
+    {
+      "id": "Q05",
+      "domain": "logic",
+      "title": "一位消息的价值与零错误通信",
+      "status": "graded",
+      "score": 9,
+      "task_correct": true,
+      "proof_complete": false,
+      "verified_success": false,
+      "failed_task_checks": [],
+      "confidence": 0.94,
+      "criteria": {
+        "C1": 2,
+        "C2": 2,
+        "C3": 2,
+        "C4": 2,
+        "C5": 1
+      },
+      "task_checks": {
+        "T1": "pass",
+        "T2": "pass",
+        "T3": "pass"
+      }
+    },
+    {
+      "id": "Q06",
+      "domain": "logic",
+      "title": "侧信息编码中的线性限制、擦除与错误",
+      "status": "graded",
+      "score": 7,
+      "task_correct": false,
+      "proof_complete": false,
+      "verified_success": false,
+      "failed_task_checks": [
+        "T1",
+        "T2"
+      ],
+      "confidence": 0.62,
+      "criteria": {
+        "C1": 2,
+        "C2": 2,
+        "C3": 1,
+        "C4": 1,
+        "C5": 1
+      },
+      "task_checks": {
+        "T1": "fail",
+        "T2": "fail",
+        "T3": "pass"
+      }
+    },
+    {
+      "id": "Q07",
+      "domain": "algorithms",
+      "title": "相邻双边优惠与状态是否充分",
+      "status": "graded",
+      "score": 10,
+      "task_correct": true,
+      "proof_complete": true,
+      "verified_success": true,
+      "failed_task_checks": [],
+      "confidence": 0.9,
+      "criteria": {
+        "C1": 2,
+        "C2": 2,
+        "C3": 2,
+        "C4": 2,
+        "C5": 2
+      },
+      "task_checks": {
+        "T1": "pass",
+        "T2": "pass",
+        "T3": "pass"
+      }
+    },
+    {
+      "id": "Q08",
+      "domain": "algorithms",
+      "title": "有大小限制的双色组件树DP",
+      "status": "graded",
+      "score": 9,
+      "task_correct": false,
+      "proof_complete": true,
+      "verified_success": false,
+      "failed_task_checks": [
+        "T2"
+      ],
+      "confidence": 0.88,
+      "criteria": {
+        "C1": 2,
+        "C2": 2,
+        "C3": 1,
+        "C4": 2,
+        "C5": 2
+      },
+      "task_checks": {
+        "T1": "pass",
+        "T2": "fail",
+        "T3": "pass"
+      }
+    },
+    {
+      "id": "Q09",
+      "domain": "algorithms",
+      "title": "包选择何时真的等于最短路",
+      "status": "graded",
+      "score": 5,
+      "task_correct": false,
+      "proof_complete": false,
+      "verified_success": false,
+      "failed_task_checks": [
+        "T1",
+        "T2",
+        "T3"
+      ],
+      "confidence": 0.55,
+      "criteria": {
+        "C1": 2,
+        "C2": 1,
+        "C3": 0,
+        "C4": 1,
+        "C5": 1
+      },
+      "task_checks": {
+        "T1": "fail",
+        "T2": "fail",
+        "T3": "fail"
+      }
+    },
+    {
+      "id": "Q10",
+      "domain": "systems",
+      "title": "三组不变量与固定冲突图",
+      "status": "graded",
+      "score": 10,
+      "task_correct": true,
+      "proof_complete": true,
+      "verified_success": true,
+      "failed_task_checks": [],
+      "confidence": 0.8,
+      "criteria": {
+        "C1": 2,
+        "C2": 2,
+        "C3": 2,
+        "C4": 2,
+        "C5": 2
+      },
+      "task_checks": {
+        "T1": "pass",
+        "T2": "pass",
+        "T3": "pass"
+      }
+    },
+    {
+      "id": "Q11",
+      "domain": "systems",
+      "title": "退休水位、在途请求与有限状态",
+      "status": "graded",
+      "score": 10,
+      "task_correct": true,
+      "proof_complete": true,
+      "verified_success": true,
+      "failed_task_checks": [],
+      "confidence": 0.82,
+      "criteria": {
+        "C1": 2,
+        "C2": 2,
+        "C3": 2,
+        "C4": 2,
+        "C5": 2
+      },
+      "task_checks": {
+        "T1": "pass",
+        "T2": "pass",
+        "T3": "pass"
+      }
+    },
+    {
+      "id": "Q12",
+      "domain": "systems",
+      "title": "加权法定人数与不可区分的旧决定",
+      "status": "graded",
+      "score": 8,
+      "task_correct": false,
+      "proof_complete": false,
+      "verified_success": false,
+      "failed_task_checks": [
+        "T2"
+      ],
+      "confidence": 0.6,
+      "criteria": {
+        "C1": 2,
+        "C2": 2,
+        "C3": 1,
+        "C4": 2,
+        "C5": 1
+      },
+      "task_checks": {
+        "T1": "pass",
+        "T2": "fail",
+        "T3": "pass"
+      }
+    },
+    {
+      "id": "Q13",
+      "domain": "causal",
+      "title": "有限重叠约束下的因果效应",
+      "status": "graded",
+      "score": 10,
+      "task_correct": true,
+      "proof_complete": true,
+      "verified_success": true,
+      "failed_task_checks": [],
+      "confidence": 0.88,
+      "criteria": {
+        "C1": 2,
+        "C2": 2,
+        "C3": 2,
+        "C4": 2,
+        "C5": 2
+      },
+      "task_checks": {
+        "T1": "pass",
+        "T2": "pass",
+        "T3": "pass"
+      }
+    },
+    {
+      "id": "Q14",
+      "domain": "causal",
+      "title": "少量逆向入选如何改变联合识别",
+      "status": "graded",
+      "score": 3,
+      "task_correct": false,
+      "proof_complete": false,
+      "verified_success": false,
+      "failed_task_checks": [
+        "T1",
+        "T2",
+        "T3"
+      ],
+      "confidence": 0.45,
+      "criteria": {
+        "C1": 2,
+        "C2": 1,
+        "C3": 0,
+        "C4": 0,
+        "C5": 0
+      },
+      "task_checks": {
+        "T1": "fail",
+        "T2": "fail",
+        "T3": "fail"
+      }
+    },
+    {
+      "id": "Q15",
+      "domain": "causal",
+      "title": "个体协同敏感性中的两个转折点",
+      "status": "graded",
+      "score": 2,
+      "task_correct": false,
+      "proof_complete": false,
+      "verified_success": false,
+      "failed_task_checks": [
+        "T1",
+        "T2",
+        "T3"
+      ],
+      "confidence": 0.5,
+      "criteria": {
+        "C1": 2,
+        "C2": 0,
+        "C3": 0,
+        "C4": 0,
+        "C5": 0
+      },
+      "task_checks": {
+        "T1": "fail",
+        "T2": "fail",
+        "T3": "fail"
+      }
+    },
+    {
+      "id": "Q16",
+      "domain": "decision",
+      "title": "非对称先验下何时停止查询",
+      "status": "graded",
+      "score": 9,
+      "task_correct": false,
+      "proof_complete": false,
+      "verified_success": false,
+      "failed_task_checks": [
+        "T3"
+      ],
+      "confidence": 0.85,
+      "criteria": {
+        "C1": 2,
+        "C2": 1,
+        "C3": 2,
+        "C4": 2,
+        "C5": 2
+      },
+      "task_checks": {
+        "T1": "pass",
+        "T2": "pass",
+        "T3": "fail"
+      }
+    },
+    {
+      "id": "Q17",
+      "domain": "decision",
+      "title": "两种探测与四个最优策略区间",
+      "status": "graded",
+      "score": 4,
+      "task_correct": false,
+      "proof_complete": false,
+      "verified_success": false,
+      "failed_task_checks": [
+        "T1",
+        "T2",
+        "T3"
+      ],
+      "confidence": 0.5,
+      "criteria": {
+        "C1": 1,
+        "C2": 1,
+        "C3": 0,
+        "C4": 0,
+        "C5": 2
+      },
+      "task_checks": {
+        "T1": "fail",
+        "T2": "fail",
+        "T3": "fail"
+      }
+    },
+    {
+      "id": "Q18",
+      "domain": "decision",
+      "title": "一次与多次谎报：错误公式的反例",
+      "status": "graded",
+      "score": 2,
+      "task_correct": false,
+      "proof_complete": false,
+      "verified_success": false,
+      "failed_task_checks": [
+        "T1",
+        "T2",
+        "T3"
+      ],
+      "confidence": 0.35,
+      "criteria": {
+        "C1": 1,
+        "C2": 0,
+        "C3": 0,
+        "C4": 0,
+        "C5": 1
+      },
+      "task_checks": {
+        "T1": "fail",
+        "T2": "fail",
+        "T3": "fail"
+      }
+    }
+  ],
+  "source_hashes": {
+    "summary": "38aab01e992a789c8416a404b3bdf8d997ed762e1e1d12183515e08c15f355dc",
+    "grading": "ce2ac682407a41839c1dfbfe6058ee63521d9169d6c0efb243a65cfc46d33106",
+    "report": "5ddf859c6a3b8a5968b9c50b43b1d2c04cd2eb5c6a23c28683ac5f152dd801d3"
+  },
+  "source_snapshot_hash_verified": true,
+  "criteria_count": 90,
+  "task_check_count": 54,
+  "history_source_count": 0,
+  "authoring": {
+    "tokens": null,
+    "wall_seconds": null,
+    "api_cost_usd": null,
+    "evidence_status": "not_independently_verified"
+  },
+  "first_final_history": "unverified",
+  "source_thread": "AAB-18 v1.5 Unlimited评分",
+  "superseded_by": null
+}

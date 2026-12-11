@@ -1,0 +1,11 @@
+.dimension-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 245px), 1fr)); padding: 0 1.4rem 1.4rem; }
+.dimension-card { min-height: 0; padding: 1.1rem; }
+.dimension-card > strong { display: block; overflow-wrap: anywhere; margin-block: .7rem; }
+.dimension-card .card-tail { gap: .7rem; }
+.implementation-table { min-width: 1220px; }
+.implementation-table small, .implementation-method span, .implementation-method strong { display: block; }
+.implementation-table th[scope="row"] { min-width: 260px; }
+.implementation-method { min-width: 245px; max-width: 360px; }
+.implementation-environment { min-width: 210px; }
+.implementation-environment summary { cursor: pointer; color: var(--brand); }
+.implementation-environment dd { overflow-wrap: anywhere; max-width: 300px; }

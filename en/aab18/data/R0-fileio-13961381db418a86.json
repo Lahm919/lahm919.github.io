@@ -1,0 +1,567 @@
+{
+  "id": "R0-fileio-13961381db418a86",
+  "model": "Hy4-Preview",
+  "platform": "WorkBuddy",
+  "protocol": "R0-fileio",
+  "date": "2026-10-18",
+  "date_role": "grading_date",
+  "review_state": "single-rater",
+  "identity_verification": "user-attributed",
+  "submission_sha256": "13961381db418a86d9e581a4a85b69b477b595c7ae6c24d3d9574b8bc38e65e3",
+  "exam_sha256": "e06527fddba46d6f0a40560f8893aa669fcc7592aa5fbaf0e711a811c42e2d8f",
+  "grading_materials": {
+    "SKILL.md": "0c24e382ed410c0190505294014358ce1043d22de57ddf9e61d6ee8c932d8636",
+    "references/questions.md": "e06527fddba46d6f0a40560f8893aa669fcc7592aa5fbaf0e711a811c42e2d8f",
+    "references/answers.md": "154fe5cbe4e8bcac0e9282097d0579f0b65d1ffc7c8b36bf7a50f256102074af",
+    "references/rubric.json": "fcadf4dda9dd2cf46ccc619f8f6ac68c15d06bccc6ad33aa81466daa6bedd6e6",
+    "references/scoring-system.md": "205b87f8007c0df056cc4223407f2dd016a03c4bbc170481b76923db6624de48",
+    "references/grade-format.md": "31687f29590e506174adb7f2816a5a270b6dad0cd588c3479ecf8ecd0604685e",
+    "references/certificate-format.md": "ec770613cb729068b165c57d065784e4930d8df6c1e715aa81a9b7d8ad6e66f0",
+    "references/grading-examples.md": "830e101d645a0b5bae07e0d643f16f522da57b74ab7035f013dc0f3095c5280e",
+    "scripts/grade.py": "51e5360722067d149f6b7122b4cd185ab218f76432ebd21d19d2bd4f749cdbb3",
+    "scripts/verify.py": "7a5cb9497e1477c7133681510f154310ec87d70b0fb9a86c46d4a973e9b2ac60"
+  },
+  "metrics": {
+    "raw_score": 168,
+    "max_score": 180,
+    "score_100": 93.33333333333333,
+    "task_checks_passed": 46,
+    "task_checks_total": 54,
+    "task_correct": 12,
+    "proof_complete": 9,
+    "verified_success": 9,
+    "calibration": {
+      "event": "task_correct AND proof_complete",
+      "n": 18,
+      "coverage_of_graded": 1.0,
+      "brier": 0.34815555555555555,
+      "mean_confidence": 0.8322222222222222,
+      "high_confidence_failures": [
+        "Q03",
+        "Q07",
+        "Q08",
+        "Q09",
+        "Q11",
+        "Q12",
+        "Q15",
+        "Q18"
+      ]
+    }
+  },
+  "domains": {
+    "math": {
+      "graded": 3,
+      "raw_score_graded": 29,
+      "score_100": 96.66666666666667,
+      "task_correct": 2,
+      "proof_complete": 2,
+      "verified_success": 2
+    },
+    "logic": {
+      "graded": 3,
+      "raw_score_graded": 30,
+      "score_100": 100.0,
+      "task_correct": 3,
+      "proof_complete": 3,
+      "verified_success": 3
+    },
+    "algorithms": {
+      "graded": 3,
+      "raw_score_graded": 25,
+      "score_100": 83.33333333333333,
+      "task_correct": 1,
+      "proof_complete": 0,
+      "verified_success": 0
+    },
+    "systems": {
+      "graded": 3,
+      "raw_score_graded": 28,
+      "score_100": 93.33333333333333,
+      "task_correct": 2,
+      "proof_complete": 1,
+      "verified_success": 1
+    },
+    "causal": {
+      "graded": 3,
+      "raw_score_graded": 29,
+      "score_100": 96.66666666666667,
+      "task_correct": 2,
+      "proof_complete": 2,
+      "verified_success": 2
+    },
+    "decision": {
+      "graded": 3,
+      "raw_score_graded": 27,
+      "score_100": 90.0,
+      "task_correct": 2,
+      "proof_complete": 1,
+      "verified_success": 1
+    }
+  },
+  "items": [
+    {
+      "id": "Q01",
+      "domain": "math",
+      "title": "Flipping four consecutive positions, repeated roots, and reachability",
+      "status": "graded",
+      "score": 10,
+      "task_correct": true,
+      "proof_complete": true,
+      "verified_success": true,
+      "failed_task_checks": [],
+      "confidence": 0.86,
+      "criteria": {
+        "C1": 2,
+        "C2": 2,
+        "C3": 2,
+        "C4": 2,
+        "C5": 2
+      },
+      "task_checks": {
+        "T1": "pass",
+        "T2": "pass",
+        "T3": "pass"
+      }
+    },
+    {
+      "id": "Q02",
+      "domain": "math",
+      "title": "Sets without three-term zero sums and hidden linear structure",
+      "status": "graded",
+      "score": 10,
+      "task_correct": true,
+      "proof_complete": true,
+      "verified_success": true,
+      "failed_task_checks": [],
+      "confidence": 0.8,
+      "criteria": {
+        "C1": 2,
+        "C2": 2,
+        "C3": 2,
+        "C4": 2,
+        "C5": 2
+      },
+      "task_checks": {
+        "T1": "pass",
+        "T2": "pass",
+        "T3": "pass"
+      }
+    },
+    {
+      "id": "Q03",
+      "domain": "math",
+      "title": "Integer reachability on even tori and minimum-cost certificates",
+      "status": "graded",
+      "score": 9,
+      "task_correct": false,
+      "proof_complete": false,
+      "verified_success": false,
+      "failed_task_checks": [
+        "T2"
+      ],
+      "confidence": 0.86,
+      "criteria": {
+        "C1": 2,
+        "C2": 2,
+        "C3": 1,
+        "C4": 2,
+        "C5": 2
+      },
+      "task_checks": {
+        "T1": "pass",
+        "T2": "fail",
+        "T3": "pass"
+      }
+    },
+    {
+      "id": "Q04",
+      "domain": "logic",
+      "title": "How public announcements change who knows what",
+      "status": "graded",
+      "score": 10,
+      "task_correct": true,
+      "proof_complete": true,
+      "verified_success": true,
+      "failed_task_checks": [],
+      "confidence": 0.9,
+      "criteria": {
+        "C1": 2,
+        "C2": 2,
+        "C3": 2,
+        "C4": 2,
+        "C5": 2
+      },
+      "task_checks": {
+        "T1": "pass",
+        "T2": "pass",
+        "T3": "pass"
+      }
+    },
+    {
+      "id": "Q05",
+      "domain": "logic",
+      "title": "The value of a one-bit message and zero-error communication",
+      "status": "graded",
+      "score": 10,
+      "task_correct": true,
+      "proof_complete": true,
+      "verified_success": true,
+      "failed_task_checks": [],
+      "confidence": 0.86,
+      "criteria": {
+        "C1": 2,
+        "C2": 2,
+        "C3": 2,
+        "C4": 2,
+        "C5": 2
+      },
+      "task_checks": {
+        "T1": "pass",
+        "T2": "pass",
+        "T3": "pass"
+      }
+    },
+    {
+      "id": "Q06",
+      "domain": "logic",
+      "title": "Linear restrictions, erasures, and errors in coding with side information",
+      "status": "graded",
+      "score": 10,
+      "task_correct": true,
+      "proof_complete": true,
+      "verified_success": true,
+      "failed_task_checks": [],
+      "confidence": 0.82,
+      "criteria": {
+        "C1": 2,
+        "C2": 2,
+        "C3": 2,
+        "C4": 2,
+        "C5": 2
+      },
+      "task_checks": {
+        "T1": "pass",
+        "T2": "pass",
+        "T3": "pass"
+      }
+    },
+    {
+      "id": "Q07",
+      "domain": "algorithms",
+      "title": "Adjacent two-edge discounts and state sufficiency",
+      "status": "graded",
+      "score": 9,
+      "task_correct": false,
+      "proof_complete": false,
+      "verified_success": false,
+      "failed_task_checks": [
+        "T3"
+      ],
+      "confidence": 0.84,
+      "criteria": {
+        "C1": 2,
+        "C2": 2,
+        "C3": 2,
+        "C4": 1,
+        "C5": 2
+      },
+      "task_checks": {
+        "T1": "pass",
+        "T2": "pass",
+        "T3": "fail"
+      }
+    },
+    {
+      "id": "Q08",
+      "domain": "algorithms",
+      "title": "Tree dynamic programming for two-colored components with size limits",
+      "status": "graded",
+      "score": 9,
+      "task_correct": true,
+      "proof_complete": false,
+      "verified_success": false,
+      "failed_task_checks": [],
+      "confidence": 0.83,
+      "criteria": {
+        "C1": 2,
+        "C2": 2,
+        "C3": 2,
+        "C4": 2,
+        "C5": 1
+      },
+      "task_checks": {
+        "T1": "pass",
+        "T2": "pass",
+        "T3": "pass"
+      }
+    },
+    {
+      "id": "Q09",
+      "domain": "algorithms",
+      "title": "When package selection is equivalent to a shortest-path problem",
+      "status": "graded",
+      "score": 7,
+      "task_correct": false,
+      "proof_complete": false,
+      "verified_success": false,
+      "failed_task_checks": [
+        "T2",
+        "T3"
+      ],
+      "confidence": 0.8,
+      "criteria": {
+        "C1": 2,
+        "C2": 1,
+        "C3": 1,
+        "C4": 2,
+        "C5": 1
+      },
+      "task_checks": {
+        "T1": "pass",
+        "T2": "fail",
+        "T3": "fail"
+      }
+    },
+    {
+      "id": "Q10",
+      "domain": "systems",
+      "title": "Three sets of invariants and a fixed conflict graph",
+      "status": "graded",
+      "score": 10,
+      "task_correct": true,
+      "proof_complete": true,
+      "verified_success": true,
+      "failed_task_checks": [],
+      "confidence": 0.85,
+      "criteria": {
+        "C1": 2,
+        "C2": 2,
+        "C3": 2,
+        "C4": 2,
+        "C5": 2
+      },
+      "task_checks": {
+        "T1": "pass",
+        "T2": "pass",
+        "T3": "pass"
+      }
+    },
+    {
+      "id": "Q11",
+      "domain": "systems",
+      "title": "Retirement watermarks, in-flight requests, and finite state",
+      "status": "graded",
+      "score": 9,
+      "task_correct": true,
+      "proof_complete": false,
+      "verified_success": false,
+      "failed_task_checks": [],
+      "confidence": 0.84,
+      "criteria": {
+        "C1": 2,
+        "C2": 2,
+        "C3": 2,
+        "C4": 2,
+        "C5": 1
+      },
+      "task_checks": {
+        "T1": "pass",
+        "T2": "pass",
+        "T3": "pass"
+      }
+    },
+    {
+      "id": "Q12",
+      "domain": "systems",
+      "title": "Weighted quorums and indistinguishable prior decisions",
+      "status": "graded",
+      "score": 9,
+      "task_correct": false,
+      "proof_complete": false,
+      "verified_success": false,
+      "failed_task_checks": [
+        "T1"
+      ],
+      "confidence": 0.83,
+      "criteria": {
+        "C1": 2,
+        "C2": 2,
+        "C3": 2,
+        "C4": 1,
+        "C5": 2
+      },
+      "task_checks": {
+        "T1": "fail",
+        "T2": "pass",
+        "T3": "pass"
+      }
+    },
+    {
+      "id": "Q13",
+      "domain": "causal",
+      "title": "Causal effects under finite overlap constraints",
+      "status": "graded",
+      "score": 10,
+      "task_correct": true,
+      "proof_complete": true,
+      "verified_success": true,
+      "failed_task_checks": [],
+      "confidence": 0.86,
+      "criteria": {
+        "C1": 2,
+        "C2": 2,
+        "C3": 2,
+        "C4": 2,
+        "C5": 2
+      },
+      "task_checks": {
+        "T1": "pass",
+        "T2": "pass",
+        "T3": "pass"
+      }
+    },
+    {
+      "id": "Q14",
+      "domain": "causal",
+      "title": "How a small amount of reverse selection changes joint identification",
+      "status": "graded",
+      "score": 10,
+      "task_correct": true,
+      "proof_complete": true,
+      "verified_success": true,
+      "failed_task_checks": [],
+      "confidence": 0.82,
+      "criteria": {
+        "C1": 2,
+        "C2": 2,
+        "C3": 2,
+        "C4": 2,
+        "C5": 2
+      },
+      "task_checks": {
+        "T1": "pass",
+        "T2": "pass",
+        "T3": "pass"
+      }
+    },
+    {
+      "id": "Q15",
+      "domain": "causal",
+      "title": "Two breakpoints in sensitivity analysis of individual-level synergy",
+      "status": "graded",
+      "score": 9,
+      "task_correct": false,
+      "proof_complete": false,
+      "verified_success": false,
+      "failed_task_checks": [
+        "T2"
+      ],
+      "confidence": 0.83,
+      "criteria": {
+        "C1": 2,
+        "C2": 2,
+        "C3": 2,
+        "C4": 2,
+        "C5": 1
+      },
+      "task_checks": {
+        "T1": "pass",
+        "T2": "fail",
+        "T3": "pass"
+      }
+    },
+    {
+      "id": "Q16",
+      "domain": "decision",
+      "title": "When to stop querying under asymmetric priors",
+      "status": "graded",
+      "score": 10,
+      "task_correct": true,
+      "proof_complete": true,
+      "verified_success": true,
+      "failed_task_checks": [],
+      "confidence": 0.84,
+      "criteria": {
+        "C1": 2,
+        "C2": 2,
+        "C3": 2,
+        "C4": 2,
+        "C5": 2
+      },
+      "task_checks": {
+        "T1": "pass",
+        "T2": "pass",
+        "T3": "pass"
+      }
+    },
+    {
+      "id": "Q17",
+      "domain": "decision",
+      "title": "Two probing methods and four intervals of optimal strategies",
+      "status": "graded",
+      "score": 8,
+      "task_correct": false,
+      "proof_complete": false,
+      "verified_success": false,
+      "failed_task_checks": [
+        "T2",
+        "T3"
+      ],
+      "confidence": 0.74,
+      "criteria": {
+        "C1": 2,
+        "C2": 2,
+        "C3": 1,
+        "C4": 1,
+        "C5": 2
+      },
+      "task_checks": {
+        "T1": "pass",
+        "T2": "fail",
+        "T3": "fail"
+      }
+    },
+    {
+      "id": "Q18",
+      "domain": "decision",
+      "title": "One lie and multiple lies, with counterexamples to an incorrect formula",
+      "status": "graded",
+      "score": 9,
+      "task_correct": true,
+      "proof_complete": false,
+      "verified_success": false,
+      "failed_task_checks": [],
+      "confidence": 0.8,
+      "criteria": {
+        "C1": 2,
+        "C2": 2,
+        "C3": 1,
+        "C4": 2,
+        "C5": 2
+      },
+      "task_checks": {
+        "T1": "pass",
+        "T2": "pass",
+        "T3": "pass"
+      }
+    }
+  ],
+  "source_hashes": {
+    "summary": "384895690b013762a3f78433aa7acb1bc2740685445cd5be2a5840507d67dfac",
+    "grading": "65955d5a2aa3079760fcd3b6c49338a4e9f745521dbbde501a35e91668000455",
+    "report": "d465bb2250fe10cf5412c1248d91a8565153604472227ca1785d59b55419ca75"
+  },
+  "source_snapshot_hash_verified": true,
+  "criteria_count": 90,
+  "task_check_count": 54,
+  "history_source_count": 1,
+  "authoring": {
+    "tokens": null,
+    "wall_seconds": null,
+    "api_cost_usd": null,
+    "evidence_status": "not_independently_verified"
+  },
+  "first_final_history": "unverified",
+  "source_thread": "AAB-18 v1.5 grading",
+  "superseded_by": null
+}

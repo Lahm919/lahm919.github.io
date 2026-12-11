@@ -1,0 +1,31 @@
+.aab-overview { display: grid; grid-template-columns: minmax(0, 2.3fr) minmax(280px, 1fr); gap: 1rem; align-items: start; }
+.aab-overview > .board { grid-column: 1; }
+.aab-overview > .aab-chart { grid-column: 2; grid-row: 1 / span 2; }
+.aab-detail-grid { display: grid; grid-template-columns: minmax(280px, 1fr) minmax(0, 1.5fr); gap: 1rem; align-items: start; }
+.aab-domains { padding-bottom: 1rem; }
+.aab-domains > h3 { padding: .2rem 1.15rem; margin: .4rem 0; font-size: 1rem; }
+.aab-domain-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .7rem; margin: .5rem 1.15rem 1rem; }
+.aab-domain-card { display: grid; gap: .2rem; padding: 1rem; border: 1px solid var(--line); border-radius: .55rem; background: var(--table-row); text-decoration: none; }
+.aab-domain-card strong { font: 750 1.35rem var(--mono); color: var(--brand-strong); }
+.aab-domain-card small { color: var(--muted); overflow-wrap: anywhere; }
+.aab-domain-card > span:last-child { font-size: .8rem; margin-top: .4rem; }
+.aab-question-name { min-width: 250px; white-space: normal; }
+.aab-question-name small, [data-site="aab18"] th small { display: block; font-weight: 500; color: var(--muted); }
+.aab-questions details p { white-space: normal; min-width: 290px; }
+.aab-hashes { grid-template-columns: 1fr; }
+.aab-hashes code { font-size: .78rem; word-break: break-all; }
+.aab-copy { margin: 0 1.15rem 1.1rem; max-width: 80ch; }
+.aab-copy p + p { margin-top: .85rem; }
+.aab-toolbar { margin-top: 1rem; }
+@media (max-width: 1050px) {
+  .aab-overview, .aab-detail-grid { grid-template-columns: 1fr; }
+  .aab-overview > .board, .aab-overview > .aab-chart { grid-column: auto; grid-row: auto; }
+  .aab-overview > .aab-chart { max-width: 650px; width: 100%; justify-self: center; }
+}
+@media (max-width: 640px) {
+  .aab-domain-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; margin-inline: .7rem; }
+  .aab-domain-card { padding: .75rem; }
+  .aab-toolbar nav { width: 100%; }
+  .aab-toolbar .search { width: 100%; }
+  .aab-toolbar input { flex: 1; width: auto; }
+}
