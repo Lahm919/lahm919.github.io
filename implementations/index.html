@@ -146,7 +146,7 @@
 <td><strong>Kimi K3.1 Pro (Kimi)</strong><small>v1.4-rev.9375F · 双路 EPYC 9375F</small></td><td>0.005793 s · 参考 Gap 0.0000006%</td><td><a href="n23/index.html">全部实现 →</a></td></tr><tr><th scope="row"><a href="n24/index.html">N24</a></th><td>食品混合产线非线性能量分配<small>NLP-convex</small></td>
 <td><strong>GPT-6.2-Sol (Max) (OWL AI, Codex)</strong><small>v1.3 · U9-275HX</small></td><td>0.006902 s · 参考 Gap 0.00000714%</td><td><a href="n24/index.html">全部实现 →</a></td></tr><tr><th scope="row"><a href="n25/index.html">N25</a></th><td>仓内分波输送多稳态控制<small>NLP-nonconvex</small></td>
 <td><strong>Kimi K3.1 Pro (Kimi)</strong><small>v1.4-rev.9375F · 双路 EPYC 9375F</small></td><td>0.002918 s · 参考 Gap 0%</td><td><a href="n25/index.html">全部实现 →</a></td></tr></tbody></table></div></section><section class="panel detail-panel"><div class="panel-header"><h2>逐题排名规则</h2></div>
-<p>收录全部已公开且正式准入的完整评分记录，包括原版、Infinity、rev.9375F、服务器复测与保留的完整历史。同一题的一次评分记录占一行。</p>
+<p>展示全部已公开的完整正式评分记录，包括原版、Infinity、rev.9375F、服务器复测与保留的完整历史。同一题的一次评分记录占一行。</p>
 <p>实现榜统一按可行解相对同一官方参考目标值的参考 Gap 排名。最小化取 max(0, (目标值 − 参考值) / max(|参考值|, 1e-9))，最大化反转差值。跨版本的题目输入指纹、目标方向与参考值必须一致。</p>
 <p>每条记录取独立运行中最大的参考 Gap。所有轮次均正常完成、可行且有有效目标值时参与排名。参考 Gap 严格小于 0.0001 的记录优先，按平均实测秒数升序；仅一条达标时也排第一。其余可排名记录按参考 Gap 升序，Gap 相同时按用时排序。</p>
 <p>Infinity 使用该评分记录的三轮独立运行均值，标准版使用单轮实测。计时缺失的达标记录排在有计时的达标记录之后，其余有效记录仍按 Gap 排序。失败、不可行或 Gap 缺失的记录保留原有证据状态。缺失 Gap 与零 Gap 分开显示。</p>
