@@ -3,6 +3,17 @@ const filterEnglish = document.documentElement.lang.startsWith('en');
 const normalize = (value) => value.trim().toLowerCase();
 const historySelect = document.querySelector('[data-history-select]');
 if (historySelect) historySelect.addEventListener('change', () => { window.location.assign(historySelect.value); });
+const homeCapabilitySelect = document.querySelector('[data-home-capability-version]');
+if (homeCapabilitySelect) {
+  const views = document.querySelectorAll('[data-home-capability-view]');
+  const applyCapabilityVersion = () => {
+    for (const view of views) {
+      view.hidden = view.dataset.homeCapabilityView !== homeCapabilitySelect.value;
+    }
+  };
+  homeCapabilitySelect.addEventListener('change', applyCapabilityVersion);
+  applyCapabilityVersion();
+}
 const hardwareSelect = document.querySelector('[data-hardware-select]');
 if (hardwareSelect) {
   const query = new URLSearchParams(location.search);

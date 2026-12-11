@@ -8,7 +8,7 @@
 <script src="assets/theme.js"></script>
 <link rel="stylesheet" href="assets/site.css?v=8">
 <link rel="stylesheet" href="assets/extended-boards.css?v=1">
-<script src="assets/filter.js?v=4" defer></script>
+<script src="assets/filter.js?v=5" defer></script>
 <script src="assets/capability.js?v=3" defer></script>
 <script src="assets/analytics.js?v=1" defer></script>
 <script src="assets/locale.js" defer></script>
@@ -111,10 +111,83 @@
 <td class="num">0</td></tr><tr><th scope="row">NLP-convex</th><td class="num">40 / 40</td>
 <td class="num">17.8538</td></tr><tr><th scope="row">NLP-nonconvex</th><td class="num">27.7405 / 40</td>
 <td class="num">0</td></tr></tbody></table>
-</div></details></section></section><section class="panel detail-panel" aria-labelledby="home-dimensions">
-<div class="panel-header"><div><h2 id="home-dimensions">12 维 OR 能力榜</h2><p>v1.4-rev.9375F · 各能力维度的最高得分模型</p></div>
+</div></details></section></section><section class="panel detail-panel" aria-labelledby="home-dimensions" data-home-capabilities>
+<div class="panel-header"><div><h2 id="home-dimensions">12 维 OR 能力榜</h2><p>各能力维度的最高得分模型</p></div>
+<label class="search">榜单版本 <select data-home-capability-version><option value="v1.3">v1.3</option><option value="v1.4" selected>v1.4</option><option value="v1.5">v1.5</option><option value="v1.4-rev.9375F">v1.4 rev.9375F</option><option value="v1.5-rev.9375F">v1.5 rev.9375F</option></select></label>
 <a href="capabilities/index.html">所有版本与完整能力榜 →</a></div>
-<div class="version-grid dimension-grid"><a class="version-card dimension-card" href="v1.4-rev.9375F/capabilities/lp/index.html">
+<div data-home-capability-view="v1.3" hidden><div class="version-grid dimension-grid"><a class="version-card dimension-card" href="v1.3/capabilities/lp/index.html">
+<div class="card-stripe"><span>LP</span><span aria-hidden="true">↗</span></div>
+<strong>GPT-6.2-Sol (Max) (OWL AI, Codex)</strong><div class="card-tail"><span>24,928.0923</span><span>完整能力榜 →</span></div></a><a class="version-card dimension-card" href="v1.3/capabilities/qp/index.html">
+<div class="card-stripe"><span>QP</span><span aria-hidden="true">↗</span></div>
+<strong>GPT-6.2-Sol (Max) (OWL AI, Codex)</strong><div class="card-tail"><span>1,810.5004</span><span>完整能力榜 →</span></div></a><a class="version-card dimension-card" href="v1.3/capabilities/socp/index.html">
+<div class="card-stripe"><span>SOCP</span><span aria-hidden="true">↗</span></div>
+<strong>GPT-6.2-Sol (Max) (OWL AI, Codex)</strong><div class="card-tail"><span>453.5802</span><span>完整能力榜 →</span></div></a><a class="version-card dimension-card" href="v1.3/capabilities/sdp/index.html">
+<div class="card-stripe"><span>SDP</span><span aria-hidden="true">↗</span></div>
+<strong>GPT-6.2-Sol (Max) (OWL AI, Codex)</strong><div class="card-tail"><span>24</span><span>完整能力榜 →</span></div></a><a class="version-card dimension-card" href="v1.3/capabilities/milp/index.html">
+<div class="card-stripe"><span>MILP</span><span aria-hidden="true">↗</span></div>
+<strong>GPT-6.2-Sol (Max) (OWL AI, Codex)</strong><div class="card-tail"><span>6,498.4427</span><span>完整能力榜 →</span></div></a><a class="version-card dimension-card" href="v1.3/capabilities/miqp/index.html">
+<div class="card-stripe"><span>MIQP</span><span aria-hidden="true">↗</span></div>
+<strong>GPT-6.2-Sol (Max) (OWL AI, Codex)</strong><div class="card-tail"><span>24</span><span>完整能力榜 →</span></div></a><a class="version-card dimension-card" href="v1.3/capabilities/misocp/index.html">
+<div class="card-stripe"><span>MISOCP</span><span aria-hidden="true">↗</span></div>
+<strong>GPT-6.2-Sol (Max) (OWL AI, Codex)</strong><div class="card-tail"><span>24</span><span>完整能力榜 →</span></div></a><a class="version-card dimension-card" href="v1.3/capabilities/misdp/index.html">
+<div class="card-stripe"><span>MISDP</span><span aria-hidden="true">↗</span></div>
+<strong>GPT-6.2-Sol (Max) (OWL AI, Codex)</strong><div class="card-tail"><span>18</span><span>完整能力榜 →</span></div></a><a class="version-card dimension-card" href="v1.3/capabilities/minlp-convex/index.html">
+<div class="card-stripe"><span>MINLP-convex</span><span aria-hidden="true">↗</span></div>
+<strong>GPT-6.2-Sol (Max) (OWL AI, Codex)</strong><div class="card-tail"><span>24</span><span>完整能力榜 →</span></div></a><a class="version-card dimension-card" href="v1.3/capabilities/minlp-nonconvex/index.html">
+<div class="card-stripe"><span>MINLP-nonconvex</span><span aria-hidden="true">↗</span></div>
+<strong>GPT-6.2-Sol (Max) (OWL AI, Codex)</strong><div class="card-tail"><span>20.2406</span><span>完整能力榜 →</span></div></a><a class="version-card dimension-card" href="v1.3/capabilities/nlp-convex/index.html">
+<div class="card-stripe"><span>NLP-convex</span><span aria-hidden="true">↗</span></div>
+<strong>GPT-6.2-Sol (Max) (OWL AI, Codex)</strong><div class="card-tail"><span>24</span><span>完整能力榜 →</span></div></a><a class="version-card dimension-card" href="v1.3/capabilities/nlp-nonconvex/index.html">
+<div class="card-stripe"><span>NLP-nonconvex</span><span aria-hidden="true">↗</span></div>
+<strong>GPT-6.2-Sol (Max) (OWL AI, Codex)</strong><div class="card-tail"><span>26.2406</span><span>完整能力榜 →</span></div></a></div></div><div data-home-capability-view="v1.4"><div class="version-grid dimension-grid"><a class="version-card dimension-card" href="v1.4/capabilities/lp/index.html">
+<div class="card-stripe"><span>LP</span><span aria-hidden="true">↗</span></div>
+<strong>GPT6.2-Astra (Max) (Ludies API, Codex)</strong><div class="card-tail"><span>532.6685</span><span>完整能力榜 →</span></div></a><a class="version-card dimension-card" href="v1.4/capabilities/qp/index.html">
+<div class="card-stripe"><span>QP</span><span aria-hidden="true">↗</span></div>
+<strong>GPT6.2-Astra (Max) (Ludies API, Codex)</strong><div class="card-tail"><span>176.2849</span><span>完整能力榜 →</span></div></a><a class="version-card dimension-card" href="v1.4/capabilities/socp/index.html">
+<div class="card-stripe"><span>SOCP</span><span aria-hidden="true">↗</span></div>
+<strong>GPT6.2-Astra (Max) (Ludies API, Codex)</strong><div class="card-tail"><span>57.6573</span><span>完整能力榜 →</span></div></a><a class="version-card dimension-card" href="v1.4/capabilities/sdp/index.html">
+<div class="card-stripe"><span>SDP</span><span aria-hidden="true">↗</span></div>
+<strong>GPT6.2-Astra (Max) (Ludies API, Codex)</strong><div class="card-tail"><span>56.4112</span><span>完整能力榜 →</span></div></a><a class="version-card dimension-card" href="v1.4/capabilities/milp/index.html">
+<div class="card-stripe"><span>MILP</span><span aria-hidden="true">↗</span></div>
+<strong>GPT6.2-Astra (Max) (Ludies API, Codex)</strong><div class="card-tail"><span>379.5088</span><span>完整能力榜 →</span></div></a><a class="version-card dimension-card" href="v1.4/capabilities/miqp/index.html">
+<div class="card-stripe"><span>MIQP</span><span aria-hidden="true">↗</span></div>
+<strong>GPT-6.2-Sol (Max) (OWL AI, Codex)</strong><div class="card-tail"><span>31.4368</span><span>完整能力榜 →</span></div></a><a class="version-card dimension-card" href="v1.4/capabilities/misocp/index.html">
+<div class="card-stripe"><span>MISOCP</span><span aria-hidden="true">↗</span></div>
+<strong>GPT-6.2-Sol (Max) (OWL AI, Codex)</strong><div class="card-tail"><span>37.7277</span><span>完整能力榜 →</span></div></a><a class="version-card dimension-card" href="v1.4/capabilities/misdp/index.html">
+<div class="card-stripe"><span>MISDP</span><span aria-hidden="true">↗</span></div>
+<strong>GPT6.2-Astra (Max) (Ludies API, Codex)</strong><div class="card-tail"><span>30.6078</span><span>完整能力榜 →</span></div></a><a class="version-card dimension-card" href="v1.4/capabilities/minlp-convex/index.html">
+<div class="card-stripe"><span>MINLP-convex</span><span aria-hidden="true">↗</span></div>
+<strong>GPT-6.2-Sol (Max) (OWL AI, Codex)</strong><div class="card-tail"><span>33.1197</span><span>完整能力榜 →</span></div></a><a class="version-card dimension-card" href="v1.4/capabilities/minlp-nonconvex/index.html">
+<div class="card-stripe"><span>MINLP-nonconvex</span><span aria-hidden="true">↗</span></div>
+<strong>GPT-6.2-Sol (Max) (OWL AI, Codex)</strong><div class="card-tail"><span>23.0813</span><span>完整能力榜 →</span></div></a><a class="version-card dimension-card" href="v1.4/capabilities/nlp-convex/index.html">
+<div class="card-stripe"><span>NLP-convex</span><span aria-hidden="true">↗</span></div>
+<strong>GPT6.2-Astra (Max) (Ludies API, Codex)</strong><div class="card-tail"><span>57.8538</span><span>完整能力榜 →</span></div></a><a class="version-card dimension-card" href="v1.4/capabilities/nlp-nonconvex/index.html">
+<div class="card-stripe"><span>NLP-nonconvex</span><span aria-hidden="true">↗</span></div>
+<strong>GPT-6.2-Sol (Max) (OWL AI, Codex)</strong><div class="card-tail"><span>27.8008</span><span>完整能力榜 →</span></div></a></div></div><div data-home-capability-view="v1.5" hidden><div class="version-grid dimension-grid"><a class="version-card dimension-card" href="v1.5/capabilities/lp/index.html">
+<div class="card-stripe"><span>LP</span><span aria-hidden="true">↗</span></div>
+<strong>GPT-6.2-Sol (Max) (OWL AI, Codex)</strong><div class="card-tail"><span>1,065.9626</span><span>完整能力榜 →</span></div></a><a class="version-card dimension-card" href="v1.5/capabilities/qp/index.html">
+<div class="card-stripe"><span>QP</span><span aria-hidden="true">↗</span></div>
+<strong>GPT-6.2-Sol (Max) (OWL AI, Codex)</strong><div class="card-tail"><span>293.7279</span><span>完整能力榜 →</span></div></a><a class="version-card dimension-card" href="v1.5/capabilities/socp/index.html">
+<div class="card-stripe"><span>SOCP</span><span aria-hidden="true">↗</span></div>
+<strong>GPT-6.2-Sol (Max) (OWL AI, Codex)</strong><div class="card-tail"><span>97.8299</span><span>完整能力榜 →</span></div></a><a class="version-card dimension-card" href="v1.5/capabilities/sdp/index.html">
+<div class="card-stripe"><span>SDP</span><span aria-hidden="true">↗</span></div>
+<strong>GPT-6.2-Sol (Max) (OWL AI, Codex)</strong><div class="card-tail"><span>87.6695</span><span>完整能力榜 →</span></div></a><a class="version-card dimension-card" href="v1.5/capabilities/milp/index.html">
+<div class="card-stripe"><span>MILP</span><span aria-hidden="true">↗</span></div>
+<strong>GPT-6.2-Sol (Max) (OWL AI, Codex)</strong><div class="card-tail"><span>558.9615</span><span>完整能力榜 →</span></div></a><a class="version-card dimension-card" href="v1.5/capabilities/miqp/index.html">
+<div class="card-stripe"><span>MIQP</span><span aria-hidden="true">↗</span></div>
+<strong>Hy4 (WorkBuddy)</strong><div class="card-tail"><span>31.4368</span><span>完整能力榜 →</span></div></a><a class="version-card dimension-card" href="v1.5/capabilities/misocp/index.html">
+<div class="card-stripe"><span>MISOCP</span><span aria-hidden="true">↗</span></div>
+<strong>Kimi K3.1 Pro (KimiWork)</strong><div class="card-tail"><span>37.7277</span><span>完整能力榜 →</span></div></a><a class="version-card dimension-card" href="v1.5/capabilities/misdp/index.html">
+<div class="card-stripe"><span>MISDP</span><span aria-hidden="true">↗</span></div>
+<strong>GPT-6.2-Sol (Max) (OWL AI, Codex)</strong><div class="card-tail"><span>37.9457</span><span>完整能力榜 →</span></div></a><a class="version-card dimension-card" href="v1.5/capabilities/minlp-convex/index.html">
+<div class="card-stripe"><span>MINLP-convex</span><span aria-hidden="true">↗</span></div>
+<strong>Hy4 (WorkBuddy)</strong><div class="card-tail"><span>33.0411</span><span>完整能力榜 →</span></div></a><a class="version-card dimension-card" href="v1.5/capabilities/minlp-nonconvex/index.html">
+<div class="card-stripe"><span>MINLP-nonconvex</span><span aria-hidden="true">↗</span></div>
+<strong>GPT-6.2-Sol (Max) (OWL AI, Codex)</strong><div class="card-tail"><span>21.8193</span><span>完整能力榜 →</span></div></a><a class="version-card dimension-card" href="v1.5/capabilities/nlp-convex/index.html">
+<div class="card-stripe"><span>NLP-convex</span><span aria-hidden="true">↗</span></div>
+<strong>Hy4 (WorkBuddy)</strong><div class="card-tail"><span>42.1232</span><span>完整能力榜 →</span></div></a><a class="version-card dimension-card" href="v1.5/capabilities/nlp-nonconvex/index.html">
+<div class="card-stripe"><span>NLP-nonconvex</span><span aria-hidden="true">↗</span></div>
+<strong>GPT-6.2-Sol (Max) (OWL AI, Codex)</strong><div class="card-tail"><span>28.1228</span><span>完整能力榜 →</span></div></a></div></div><div data-home-capability-view="v1.4-rev.9375F" hidden><div class="version-grid dimension-grid"><a class="version-card dimension-card" href="v1.4-rev.9375F/capabilities/lp/index.html">
 <div class="card-stripe"><span>LP</span><span aria-hidden="true">↗</span></div>
 <strong>DeepSeek V4.1 Flash 1017 (Doubao)</strong><div class="card-tail"><span>41,824.161</span><span>完整能力榜 →</span></div></a><a class="version-card dimension-card" href="v1.4-rev.9375F/capabilities/qp/index.html">
 <div class="card-stripe"><span>QP</span><span aria-hidden="true">↗</span></div>
@@ -138,7 +211,31 @@
 <div class="card-stripe"><span>NLP-convex</span><span aria-hidden="true">↗</span></div>
 <strong>Hy4 (WorkBuddy)</strong><div class="card-tail"><span>246.7671</span><span>完整能力榜 →</span></div></a><a class="version-card dimension-card" href="v1.4-rev.9375F/capabilities/nlp-nonconvex/index.html">
 <div class="card-stripe"><span>NLP-nonconvex</span><span aria-hidden="true">↗</span></div>
-<strong>Kimi K3.1 Pro (Kimi)</strong><div class="card-tail"><span>24</span><span>完整能力榜 →</span></div></a></div></section>
+<strong>Kimi K3.1 Pro (Kimi)</strong><div class="card-tail"><span>24</span><span>完整能力榜 →</span></div></a></div></div><div data-home-capability-view="v1.5-rev.9375F" hidden><div class="version-grid dimension-grid"><a class="version-card dimension-card" href="v1.5-rev.9375F/capabilities/lp/index.html">
+<div class="card-stripe"><span>LP</span><span aria-hidden="true">↗</span></div>
+<span>暂无正式成绩</span><div class="card-tail"><span>—</span><span>完整能力榜 →</span></div></a><a class="version-card dimension-card" href="v1.5-rev.9375F/capabilities/qp/index.html">
+<div class="card-stripe"><span>QP</span><span aria-hidden="true">↗</span></div>
+<span>暂无正式成绩</span><div class="card-tail"><span>—</span><span>完整能力榜 →</span></div></a><a class="version-card dimension-card" href="v1.5-rev.9375F/capabilities/socp/index.html">
+<div class="card-stripe"><span>SOCP</span><span aria-hidden="true">↗</span></div>
+<span>暂无正式成绩</span><div class="card-tail"><span>—</span><span>完整能力榜 →</span></div></a><a class="version-card dimension-card" href="v1.5-rev.9375F/capabilities/sdp/index.html">
+<div class="card-stripe"><span>SDP</span><span aria-hidden="true">↗</span></div>
+<span>暂无正式成绩</span><div class="card-tail"><span>—</span><span>完整能力榜 →</span></div></a><a class="version-card dimension-card" href="v1.5-rev.9375F/capabilities/milp/index.html">
+<div class="card-stripe"><span>MILP</span><span aria-hidden="true">↗</span></div>
+<span>暂无正式成绩</span><div class="card-tail"><span>—</span><span>完整能力榜 →</span></div></a><a class="version-card dimension-card" href="v1.5-rev.9375F/capabilities/miqp/index.html">
+<div class="card-stripe"><span>MIQP</span><span aria-hidden="true">↗</span></div>
+<span>暂无正式成绩</span><div class="card-tail"><span>—</span><span>完整能力榜 →</span></div></a><a class="version-card dimension-card" href="v1.5-rev.9375F/capabilities/misocp/index.html">
+<div class="card-stripe"><span>MISOCP</span><span aria-hidden="true">↗</span></div>
+<span>暂无正式成绩</span><div class="card-tail"><span>—</span><span>完整能力榜 →</span></div></a><a class="version-card dimension-card" href="v1.5-rev.9375F/capabilities/misdp/index.html">
+<div class="card-stripe"><span>MISDP</span><span aria-hidden="true">↗</span></div>
+<span>暂无正式成绩</span><div class="card-tail"><span>—</span><span>完整能力榜 →</span></div></a><a class="version-card dimension-card" href="v1.5-rev.9375F/capabilities/minlp-convex/index.html">
+<div class="card-stripe"><span>MINLP-convex</span><span aria-hidden="true">↗</span></div>
+<span>暂无正式成绩</span><div class="card-tail"><span>—</span><span>完整能力榜 →</span></div></a><a class="version-card dimension-card" href="v1.5-rev.9375F/capabilities/minlp-nonconvex/index.html">
+<div class="card-stripe"><span>MINLP-nonconvex</span><span aria-hidden="true">↗</span></div>
+<span>暂无正式成绩</span><div class="card-tail"><span>—</span><span>完整能力榜 →</span></div></a><a class="version-card dimension-card" href="v1.5-rev.9375F/capabilities/nlp-convex/index.html">
+<div class="card-stripe"><span>NLP-convex</span><span aria-hidden="true">↗</span></div>
+<span>暂无正式成绩</span><div class="card-tail"><span>—</span><span>完整能力榜 →</span></div></a><a class="version-card dimension-card" href="v1.5-rev.9375F/capabilities/nlp-nonconvex/index.html">
+<div class="card-stripe"><span>NLP-nonconvex</span><span aria-hidden="true">↗</span></div>
+<span>暂无正式成绩</span><div class="card-tail"><span>—</span><span>完整能力榜 →</span></div></a></div></div></section>
 <section class="panel detail-panel" aria-labelledby="home-implementations">
 <div class="panel-header"><div><h2 id="home-implementations">120 题最强实现</h2><p>汇总全部已公开正式评分与完整历史，查看逐题领先实现。</p></div>
 <a href="implementations/index.html">进入逐题实现榜 →</a></div>
