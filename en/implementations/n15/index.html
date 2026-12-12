@@ -1033,7 +1033,19 @@
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>quadratic relaxation, integer repair, and branch-and-bound</span></td><td><details class="implementation-environment"><summary>Dual-socket EPYC 9375F · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>launcher process exit after output</dd></div>
 <div><dt>Platform-profile fingerprint</dt><dd>f658195545103e9309a9454d8b8732164c723ce9fd17a03093f3c175df0ee7b2</dd></div>
-<div><dt>Comparison group</dt><dd>legacy-dual-socket-20261211</dd></div></dl></details></td></tr></tbody></table></div></section><section class="panel detail-panel"><div class="panel-header"><h2>Per-question ranking rules</h2></div>
+<div><dt>Comparison group</dt><dd>legacy-dual-socket-20261211</dd></div></dl></details></td></tr><tr><td class="num">—</td>
+<th scope="row"><a href="../../v1.5/runs/native-server-v1-5-deepseek-v41-flash-1017-doubao/index.html#N15">DeepSeek-V4.1-Flash-1017 (Doubao)</a>
+<small>v1.5 · Infinity · 2026-12-12</small>
+<small>native-server-v1-5-deepseek-v41-flash-1017-doubao</small></th><td>Unverified<small>At least one run failed or timed out</small></td>
+<td>Unverified<small>Global-bound certificate unverified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.12365598684033975</dd></div>
+<div><dt>Objective value in each run</dt><dd>0.12365661499994102 / — / —</dd></div></dl></details></td>
+<td class="num">120.479568 s<small>Mean of three runs</small></td><td>Python<small>Verified languages of the complete submission</small></td>
+<td class="implementation-method"><span>Unverified</span></td><td><details class="implementation-environment"><summary>Dual-socket EPYC 9375F · host perf_counter</summary>
+<dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>launcher process exit after output</dd></div>
+<div><dt>Platform-profile fingerprint</dt><dd>7bf9de41ee5abfe194854c18ea16776474d7808689b37d22e9d2bacf4118fe62</dd></div>
+<div><dt>Comparison group</dt><dd>legacy-v15-native-server-two-sockets-20261212</dd></div></dl></details></td></tr></tbody></table></div></section><section class="panel detail-panel"><div class="panel-header"><h2>Per-question ranking rules</h2></div>
 <p>Displays every published complete official evaluation, covering the original editions, Infinity, rev.9375F, server retests, and retained complete histories. Each evaluation contributes one row per question.</p>
 <p>Implementation rankings use a common reference-relative gap between each feasible solution and the same official reference objective. For minimization, it is max(0, (objective − reference) / max(|reference|, 1e-9)). For maximization, the numerator is reversed. The input fingerprint, optimization direction, and reference value must agree across versions.</p>
 <p>Each record uses its largest reference-relative gap across independent runs. A record is ranked when all runs finish normally, return feasible solutions, and have valid objective values. Records with a reference-relative gap strictly below 0.0001 come first, ordered by mean measured execution time. A single qualifying record also ranks first. Other eligible records are ordered by reference-relative gap, with execution time breaking ties.</p>
