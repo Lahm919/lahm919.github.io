@@ -302,7 +302,7 @@ td small { display: block; margin-top: .08rem; color: var(--muted); }
 .legacy-control > summary::-webkit-details-marker { display: none; }
 .legacy-control > summary::after { content: ' +'; }
 .legacy-control[open] > summary::after { content: ' −'; }
-.legacy-panel { position: absolute; right: 0; top: calc(100% + .4rem); z-index: 5; width: min(100%, 44rem); padding: .85rem; border: 1px solid var(--line); border-radius: .65rem; background: var(--paper); box-shadow: 0 12px 32px #101b3c24; }
+.legacy-panel { max-height: 70vh; overflow: auto; position: absolute; right: 0; top: calc(100% + .4rem); z-index: 5; width: min(100%, 44rem); padding: .85rem; border: 1px solid var(--line); border-radius: .65rem; background: var(--paper); box-shadow: 0 12px 32px #101b3c24; }
 .legacy-panel > h3 { margin: 0 0 .4rem; font-size: 1rem; }
 .legacy-panel > a { font-size: .88rem; font-weight: 700; }
 .legacy-panel .home-rankings { display: block; margin-top: .7rem; }

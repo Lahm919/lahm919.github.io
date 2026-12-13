@@ -1,0 +1,48 @@
+<!doctype html>
+<html data-locale="zh" data-locale-endpoint="https://or120-language.1091216703.workers.dev/" data-locale-zh="index.html" data-locale-en="../../en/implementations-v1.6/n19/index.html" lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>N19 最强实现榜 · LLM-OR-Capability Lahm919</title>
+<link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg?v=2">
+<script src="../../assets/theme.js"></script>
+<link rel="stylesheet" href="../../assets/site.css?v=8">
+<link rel="stylesheet" href="../../assets/extended-boards.css?v=2">
+<script src="../../assets/filter.js?v=5" defer></script>
+
+
+<script src="../../assets/locale.js" defer></script>
+<link rel="alternate" hreflang="zh-CN" href="index.html"><link rel="alternate" hreflang="en" href="../../en/implementations-v1.6/n19/index.html">
+<link rel="canonical" href="https://lahm919.github.io/implementations-v1.6/n19/">
+</head>
+<body>
+<a class="skip" href="#content">跳至内容</a>
+<header class="masthead"><div class="shell mast-inner">
+<a class="brand" href="../../index.html"><span class="mark" aria-hidden="true">∑</span><span>LLM-OR-Capability <small>Lahm919</small></span></a>
+<div class="mast-actions"><nav class="language-control" aria-label="Language"><a href="index.html" data-set-language="zh" hreflang="zh-CN" aria-current="true">中文</a><a href="../../en/implementations-v1.6/n19/index.html" data-set-language="en" hreflang="en" aria-current="false">English</a></nav><a class="companion-link" href="../../aab18/index.html" title="18 道推理题，涵盖数学、逻辑、算法、系统、因果与决策六领域">AAB-18 六维推理榜 ↗</a><span class="stamp"><i></i> 公开榜单</span>
+<div class="theme-control" role="group" aria-label="显示主题" hidden>
+<button type="button" data-set-theme="light" aria-pressed="false">日间</button>
+<button type="button" data-set-theme="dark" aria-pressed="false">夜间</button>
+</div></div></div></header>
+<main class="shell" id="content"><nav class="crumb"><a href="../../index.html">版本首页</a><span>/</span><a href="../index.html">v1.6 · 120 题最强实现</a></nav>
+<section class="hero version-hero"><p class="eyebrow">OR-120 / IMPLEMENTATIONS / N19</p><h1>N19 <span>风险准备金与离散干预组合</span></h1>
+<p class="lead">MISDP · 全部公开正式评分与历史记录</p><p class="problem-description" data-problem-description>联合选择离散风险干预和连续准备金，使全部联合风险方向获得覆盖并最小化费用。</p><p class="problem-size" data-problem-size>原始模型含 9 个变量、2 个约束，Non-zeros 为 51。</p>
+<details data-problem-size-notes><summary>查看模型规模统计口径</summary>
+<dl class="key-values"><div><dt>整数与二元变量</dt><dd>5</dd></div>
+<div><dt>标量约束行</dt><dd>1</dd></div>
+<div><dt>二阶锥块</dt><dd>0</dd></div>
+<div><dt>半定锥块</dt><dd>1</dd></div></dl>
+<p>规模按各版本一致且经哈希核验的原始模型统计。约束数将每条标量行、二阶锥块和半定锥块各计一次，双侧行计一个约束。</p>
+<p>Non-zeros 统计约束表示中变量依赖的结构非零位置。线性与多项式标量行按各行实际依赖的变量去重，二阶锥按头部及每个尾部坐标分别计数，半定锥按矩阵独立上三角元素的变量系数计数。重复单项式与重复矩阵系数先合并，完全抵消后计零。</p>
+<p>目标函数、常数项、约束右端值和变量边界不计入 Non-zeros。</p></details></section>
+<section class="panel detail-panel"><div class="panel-header"><h2>实现排行榜</h2></div><p class="empty">暂无正式成绩。</p></section><section class="panel detail-panel"><div class="panel-header"><h2>逐题排名规则</h2></div>
+<p>展示全部已公开的完整正式评分记录，包括原版、Infinity、rev.9375F、服务器复测与保留的完整历史。同一题的一次评分记录占一行。</p>
+<p>实现榜统一按可行解相对同一官方参考目标值的参考 Gap 排名。最小化取 max(0, (目标值 − 参考值) / max(|参考值|, 1e-9))，最大化反转差值。跨版本的题目输入指纹、目标方向与参考值必须一致。</p>
+<p>每条记录取独立运行中最大的参考 Gap。所有轮次均正常完成、可行且有有效目标值时参与排名。参考 Gap 严格小于 0.0001 的记录优先，按平均实测秒数升序；仅一条达标时也排第一。其余可排名记录按参考 Gap 升序，Gap 相同时按用时排序。</p>
+<p>Infinity 使用该评分记录的三轮独立运行均值，标准版使用单轮实测。计时缺失的达标记录排在有计时的达标记录之后，其余有效记录仍按 Gap 排序。失败、不可行或 Gap 缺失的记录保留原有证据状态。缺失 Gap 与零 Gap 分开显示。</p>
+<p>原评分 Gap 与全局界证书状态另列，原基础分与 Infinity 分沿用正式评分。本榜汇总跨版本、跨硬件与不同计时口径的观测值。每条记录保留版本、评分平台、时钟、计时边界、平台指纹与比较组，数值按上述规则直接排序。语言按该题执行入口与已核验源码清单登记，入口无法区分时显示整份提交的已核验语言。方法按该题证据登记。</p></section></main>
+<footer class="shell footer"><a href="../../index.html">版本首页</a><span>OR-120 · Lahm919</span></footer>
+<!-- Cloudflare Web Analytics -->
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "af364e8c4a4743b18451eda01262701c"}'></script>
+<!-- End Cloudflare Web Analytics -->
+</body></html>
