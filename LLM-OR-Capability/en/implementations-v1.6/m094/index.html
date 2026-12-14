@@ -35,7 +35,33 @@
 <p>Sizes are counted from the hash-verified original model shared by the versions. Each scalar row, second-order cone block and positive-semidefinite block counts as one constraint. A two-sided row counts once.</p>
 <p>Nonzeros count structural variable dependencies in the constraint representation. Each scalar linear or polynomial row counts its distinct dependent variables. Each second-order cone head and tail coordinate is counted separately. Positive-semidefinite blocks count variable coefficients in the independent upper-triangle entries. Duplicate monomials and coefficient matrices are combined first, and exact cancellations count as zero.</p>
 <p>The objective, constant terms, constraint right-hand sides and variable bounds are excluded from the nonzero count.</p></details></section>
-<section class="panel detail-panel"><div class="panel-header"><h2>Implementation leaderboard</h2></div><p class="empty">No official scores yet.</p></section><section class="panel detail-panel"><div class="panel-header"><h2>Per-question ranking rules</h2></div>
+<section class="panel detail-panel"><div class="panel-header"><h2>Implementation leaderboard</h2></div><div class="table-wrap"><table class="implementation-table"><thead><tr><th>Rank</th><th>Model and evaluation record</th>
+<th>Reference-relative gap</th><th>Original scoring gap and certificate</th><th class="num">Execution time</th><th>Programming languages</th><th>Modeling and solution method</th><th>Environment and timing protocol</th></tr></thead>
+<tbody><tr><td class="num">1</td>
+<th scope="row"><a href="../../v1.6-rev.9375F/runs/v16-rebalanced-historical-07-20261213-r23/index.html#M094">GPT-6.2-Sol (Max) (OWL AI, Codex)</a>
+<small>v1.6-rev.9375F · Infinity · 2026-12-14</small>
+<small>v16-rebalanced-historical-07-20261213-r23</small></th><td>Reference-relative gap 0%<small>Gap threshold met</small></td>
+<td>Virtual Gap 0%<small>Global-bound certificate unverified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>4.458151229656435</dd></div>
+<div><dt>Objective value in each run</dt><dd>4.458151229656434 / 4.458151229656434 / 4.458151229656434</dd></div></dl></details></td>
+<td class="num">0.147211 s<small>Mean of three runs</small></td><td>Python<small>Question entry point and verified source inventory</small></td>
+<td class="implementation-method"><span>Unverified</span></td><td><details class="implementation-environment"><summary>Dual-socket EPYC 9375F · host perf_counter</summary>
+<dl class="key-values"><div><dt>Timing starts</dt><dd>before input after candidate ready</dd></div><div><dt>Timing stops</dt><dd>complete final output received</dd></div>
+<div><dt>Platform-profile fingerprint</dt><dd>ec2eecd28e50d5c21805e888c70dcbc522f544bff05ec93e5f914f5b7473d319</dd></div>
+<div><dt>Comparison group</dt><dd>or120-v16-rebalanced-20261213-historical</dd></div></dl></details></td></tr><tr><td class="num">2</td>
+<th scope="row"><a href="../../v1.6-rev.9375F/runs/v16-rebalanced-historical-06-20261213-r23/index.html#M094">Kimi K3.1 Pro (Kimi)</a>
+<small>v1.6-rev.9375F · Infinity · 2026-12-13</small>
+<small>v16-rebalanced-historical-06-20261213-r23</small></th><td>Reference-relative gap 0%<small>Gap threshold met</small></td>
+<td>Virtual Gap 0%<small>Global-bound certificate unverified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>4.458151229656435</dd></div>
+<div><dt>Objective value in each run</dt><dd>4.458151229656434 / 4.458151229656434 / 4.458151229656434</dd></div></dl></details></td>
+<td class="num">0.192619 s<small>Mean of three runs</small></td><td>Python<small>Question entry point and verified source inventory</small></td>
+<td class="implementation-method"><span>Unverified</span></td><td><details class="implementation-environment"><summary>Dual-socket EPYC 9375F · host perf_counter</summary>
+<dl class="key-values"><div><dt>Timing starts</dt><dd>before input after candidate ready</dd></div><div><dt>Timing stops</dt><dd>complete final output received</dd></div>
+<div><dt>Platform-profile fingerprint</dt><dd>7e4e8a731fd23a5b0cf18953d12a4f902412092b996684d5e99b56c964203e8f</dd></div>
+<div><dt>Comparison group</dt><dd>or120-v16-rebalanced-20261213-historical</dd></div></dl></details></td></tr></tbody></table></div></section><section class="panel detail-panel"><div class="panel-header"><h2>Per-question ranking rules</h2></div>
 <p>Displays every published complete official evaluation, covering the original editions, Infinity, rev.9375F, server retests, and retained complete histories. Each evaluation contributes one row per question.</p>
 <p>Implementation rankings use a common reference-relative gap between each feasible solution and the same official reference objective. For minimization, it is max(0, (objective − reference) / max(|reference|, 1e-9)). For maximization, the numerator is reversed. The input fingerprint, optimization direction, and reference value must agree across versions.</p>
 <p>Each record uses its largest reference-relative gap across independent runs. A record is ranked when all runs finish normally, return feasible solutions, and have valid objective values. Records with a reference-relative gap strictly below 0.0001 come first, ordered by mean measured execution time. A single qualifying record also ranks first. Other eligible records are ordered by reference-relative gap, with execution time breaking ties.</p>
