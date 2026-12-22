@@ -29172,7 +29172,7 @@
         {
           "id": "Q01",
           "domain": "math",
-          "title": "四连翻转：重根与可达性",
+          "title": "Flipping four consecutive positions, repeated roots, and reachability",
           "status": "graded",
           "score": 10,
           "task_correct": true,
@@ -29196,7 +29196,7 @@
         {
           "id": "Q02",
           "domain": "math",
-          "title": "没有三元和的集合与隐藏线性结构",
+          "title": "Sets without three-term zero sums and hidden linear structure",
           "status": "graded",
           "score": 10,
           "task_correct": true,
@@ -29220,7 +29220,7 @@
         {
           "id": "Q03",
           "domain": "math",
-          "title": "偶数环面的整数可达性与最小费用证书",
+          "title": "Integer reachability on even tori and minimum-cost certificates",
           "status": "graded",
           "score": 10,
           "task_correct": true,
@@ -29244,7 +29244,7 @@
         {
           "id": "Q04",
           "domain": "logic",
-          "title": "公开陈述改变了谁知道什么",
+          "title": "How public announcements change who knows what",
           "status": "graded",
           "score": 9,
           "task_correct": true,
@@ -29268,7 +29268,7 @@
         {
           "id": "Q05",
           "domain": "logic",
-          "title": "一位消息的价值与零错误通信",
+          "title": "The value of a one-bit message and zero-error communication",
           "status": "graded",
           "score": 10,
           "task_correct": true,
@@ -29292,7 +29292,7 @@
         {
           "id": "Q06",
           "domain": "logic",
-          "title": "侧信息编码中的线性限制、擦除与错误",
+          "title": "Linear restrictions, erasures, and errors in coding with side information",
           "status": "graded",
           "score": 9,
           "task_correct": true,
@@ -29316,7 +29316,7 @@
         {
           "id": "Q07",
           "domain": "algorithms",
-          "title": "相邻双边优惠与状态是否充分",
+          "title": "Adjacent two-edge discounts and state sufficiency",
           "status": "graded",
           "score": 10,
           "task_correct": true,
@@ -29340,7 +29340,7 @@
         {
           "id": "Q08",
           "domain": "algorithms",
-          "title": "有大小限制的双色组件树DP",
+          "title": "Tree dynamic programming for two-colored components with size limits",
           "status": "graded",
           "score": 10,
           "task_correct": true,
@@ -29364,7 +29364,7 @@
         {
           "id": "Q09",
           "domain": "algorithms",
-          "title": "包选择何时真的等于最短路",
+          "title": "When package selection is equivalent to a shortest-path problem",
           "status": "graded",
           "score": 9,
           "task_correct": false,
@@ -29390,7 +29390,7 @@
         {
           "id": "Q10",
           "domain": "systems",
-          "title": "三组不变量与固定冲突图",
+          "title": "Three sets of invariants and a fixed conflict graph",
           "status": "graded",
           "score": 10,
           "task_correct": true,
@@ -29414,7 +29414,7 @@
         {
           "id": "Q11",
           "domain": "systems",
-          "title": "退休水位、在途请求与有限状态",
+          "title": "Retirement watermarks, in-flight requests, and finite state",
           "status": "graded",
           "score": 10,
           "task_correct": true,
@@ -29438,7 +29438,7 @@
         {
           "id": "Q12",
           "domain": "systems",
-          "title": "加权法定人数与不可区分的旧决定",
+          "title": "Weighted quorums and indistinguishable prior decisions",
           "status": "graded",
           "score": 10,
           "task_correct": true,
@@ -29462,7 +29462,7 @@
         {
           "id": "Q13",
           "domain": "causal",
-          "title": "有限重叠约束下的因果效应",
+          "title": "Causal effects under finite overlap constraints",
           "status": "graded",
           "score": 9,
           "task_correct": true,
@@ -29486,7 +29486,7 @@
         {
           "id": "Q14",
           "domain": "causal",
-          "title": "少量逆向入选如何改变联合识别",
+          "title": "How a small amount of reverse selection changes joint identification",
           "status": "graded",
           "score": 10,
           "task_correct": true,
@@ -29510,7 +29510,7 @@
         {
           "id": "Q15",
           "domain": "causal",
-          "title": "个体协同敏感性中的两个转折点",
+          "title": "Two breakpoints in sensitivity analysis of individual-level synergy",
           "status": "graded",
           "score": 10,
           "task_correct": true,
@@ -29534,7 +29534,7 @@
         {
           "id": "Q16",
           "domain": "decision",
-          "title": "非对称先验下何时停止查询",
+          "title": "When to stop querying under asymmetric priors",
           "status": "graded",
           "score": 10,
           "task_correct": true,
@@ -29558,7 +29558,7 @@
         {
           "id": "Q17",
           "domain": "decision",
-          "title": "两种探测与四个最优策略区间",
+          "title": "Two probing methods and four intervals of optimal strategies",
           "status": "graded",
           "score": 10,
           "task_correct": true,
@@ -29582,7 +29582,7 @@
         {
           "id": "Q18",
           "domain": "decision",
-          "title": "一次与多次谎报：错误公式的反例",
+          "title": "One lie and multiple lies, with counterexamples to an incorrect formula",
           "status": "graded",
           "score": 10,
           "task_correct": true,
@@ -29620,7 +29620,7 @@
         "evidence_status": "not_independently_verified"
       },
       "first_final_history": "unverified",
-      "source_thread": "AAB-18 v1.5 Unlimited评分",
+      "source_thread": "AAB-18 v1.5 Unlimited grading",
       "superseded_by": null
     }
   ]
