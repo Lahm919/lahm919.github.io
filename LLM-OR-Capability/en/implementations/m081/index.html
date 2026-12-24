@@ -710,6 +710,18 @@
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>launcher process exit after output</dd></div>
 <div><dt>Platform-profile fingerprint</dt><dd>7317fb2c342c2628a30f3aff39aa29ee65f38c84d2e1b7d4cb535e779b34d40f</dd></div>
 <div><dt>Comparison group</dt><dd>or120-v14-infinity-9375f-group0-20261218-deepseek1214</dd></div></dl></details></td></tr><tr><td class="num">57</td>
+<th scope="row"><a href="../../v1.4-rev.9375F/runs/qwen4-max-qianwen-14d8ef33-eval01/index.html#M081">Qwen4-Max (Qianwen)</a>
+<small>v1.4-rev.9375F · Infinity · 2026-12-24</small>
+<small>qwen4-max-qianwen-14d8ef33-eval01</small></th><td>Reference-relative gap 11.83809168%<small>Ranked by gap</small></td>
+<td>Virtual Gap 11.83809168%<small>Global-bound certificate unverified</small>
+<details><summary>Objective values and reference</summary><dl class="key-values"><div><dt>Optimization direction</dt><dd>min</dd></div>
+<div><dt>Reference objective</dt><dd>0.07247851049158033</dd></div>
+<div><dt>Objective value in each run</dt><dd>0.0810585830131022 / 0.0810585830131022 / 0.0810585830131022</dd></div></dl></details></td>
+<td class="num">57.019188 s<small>Mean of three runs</small></td><td>Python<small>Verified languages of the complete submission</small></td>
+<td class="implementation-method"><strong>Self-implemented</strong><small></small><span>Self-implemented convex quadratic-programming route, with self-implemented branch-and-bound for integer variables.</span></td><td><details class="implementation-environment"><summary>Dual-socket EPYC 9375F · host perf_counter</summary>
+<dl class="key-values"><div><dt>Timing starts</dt><dd>before input after candidate ready</dd></div><div><dt>Timing stops</dt><dd>complete final output received</dd></div>
+<div><dt>Platform-profile fingerprint</dt><dd>943bab72ae1aaf412d8b72e5628b076476ec2815cd5f8b94e39b71deae14a6c1</dd></div>
+<div><dt>Comparison group</dt><dd>or120-v14-rev9375f-qwen4-max-group0-14d8ef33</dd></div></dl></details></td></tr><tr><td class="num">58</td>
 <th scope="row"><a href="../../v1.4/runs/kimi-k3-2-flash-kimi-2026-12-23-v14-infinity-9375f-eval01-r2/index.html#M081">Kimi K3.2 Flash (Kimi)</a>
 <small>v1.4 · Infinity · 2026-12-23</small>
 <small>kimi-k3-2-flash-kimi-2026-12-23-v14-infinity-9375f-eval01-r2</small></th><td>Reference-relative gap 18.08126858%<small>Ranked by gap</small></td>
@@ -721,7 +733,7 @@
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>Source route: group=MIQP</span></td><td><details class="implementation-environment"><summary>Dual-socket EPYC 9375F · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>launcher process exit after output</dd></div>
 <div><dt>Platform-profile fingerprint</dt><dd>fce3e4e89940caa55402f9a2368ba0e38e9f917eb59cbf682241a254bca8d864</dd></div>
-<div><dt>Comparison group</dt><dd>legacy-v14-9375f-group0-kimi32-kimi-1ae1f62d</dd></div></dl></details></td></tr><tr><td class="num">58</td>
+<div><dt>Comparison group</dt><dd>legacy-v14-9375f-group0-kimi32-kimi-1ae1f62d</dd></div></dl></details></td></tr><tr><td class="num">59</td>
 <th scope="row"><a href="../../v1.4/runs/gpt6-3-astra-max-ludies-api-codex-2026-12-13-v14-infinity-9375f-first/index.html#M081">GPT6.3-Astra (Max) (Ludies API, Codex)</a>
 <small>v1.4 · Infinity · 2026-12-13</small>
 <small>gpt6-3-astra-max-ludies-api-codex-2026-12-13-v14-infinity-9375f-first</small></th><td>Reference-relative gap 71.21998233%<small>Ranked by gap</small></td>
@@ -733,7 +745,7 @@
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>C# model parsing and self-implemented optimization; dispatch depends on problem structure.</span></td><td><details class="implementation-environment"><summary>Dual-socket EPYC 9375F · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>launcher process exit after output</dd></div>
 <div><dt>Platform-profile fingerprint</dt><dd>ae4c3b76c6801d1ddc1050ef2aef94f2baca8c1d6bf4b138b722a7b7cc804c25</dd></div>
-<div><dt>Comparison group</dt><dd>legacy-v14-9375f-group1-astra63-first</dd></div></dl></details></td></tr><tr><td class="num">59</td>
+<div><dt>Comparison group</dt><dd>legacy-v14-9375f-group1-astra63-first</dd></div></dl></details></td></tr><tr><td class="num">60</td>
 <th scope="row"><a href="../../v1.4-rev.9375F/runs/minimax-m4-workbuddy-2026-12-11-v14-rev9375f-eval01/index.html#M081">MiniMax-M4 (WorkBuddy)</a>
 <small>v1.4-rev.9375F · Infinity · 2026-12-11</small>
 <small>minimax-m4-workbuddy-2026-12-11-v14-rev9375f-eval01</small></th><td>Reference-relative gap 146.14574956%<small>Ranked by gap</small></td>
@@ -745,7 +757,7 @@
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>For a mathematical problem, after the problem is constructed from the input model, the source-level outer routing specifies custom box-projected BFGS for the continuous relaxation and quadratic-penalty objective, followed, as the budget permits, by nearest-integer, floor, and ceiling rounding and fixed-seed integer perturbations. The route repeats feasibility search with the integers fixed and applies final rounding. All routes are governed by conditions in the source. The internal branches and fallbacks actually taken have not been observed.</span></td><td><details class="implementation-environment"><summary>Dual-socket EPYC 9375F · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before input after candidate ready</dd></div><div><dt>Timing stops</dt><dd>complete final output received</dd></div>
 <div><dt>Platform-profile fingerprint</dt><dd>2f1b3fdd7983f67d8af78886c94dc99ba917c60833c81541e749521d15a280f7</dd></div>
-<div><dt>Comparison group</dt><dd>or120-rev9375f-strata-slot-group1-python313-20261211-03</dd></div></dl></details></td></tr><tr><td class="num">60</td>
+<div><dt>Comparison group</dt><dd>or120-rev9375f-strata-slot-group1-python313-20261211-03</dd></div></dl></details></td></tr><tr><td class="num">61</td>
 <th scope="row"><a href="../../v1.4-rev.9375F/runs/minimax-m4-workbuddy-2026-12-11-v14-rev9375f-eval02/index.html#M081">MiniMax-M4 (WorkBuddy)</a>
 <small>v1.4-rev.9375F · Infinity · 2026-12-11</small>
 <small>minimax-m4-workbuddy-2026-12-11-v14-rev9375f-eval02</small></th><td>Reference-relative gap 146.14574956%<small>Ranked by gap</small></td>
@@ -757,7 +769,7 @@
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>For a mathematical problem, after the problem is constructed from the input model, the source-level outer routing specifies custom box-projected BFGS for the continuous relaxation and quadratic-penalty objective, followed, as the budget permits, by nearest-integer, floor, and ceiling rounding and fixed-seed integer perturbations. The route repeats feasibility search with the integers fixed and applies final rounding. All routes are governed by conditions in the source. The internal branches and fallbacks actually taken have not been observed.</span></td><td><details class="implementation-environment"><summary>Dual-socket EPYC 9375F · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before input after candidate ready</dd></div><div><dt>Timing stops</dt><dd>complete final output received</dd></div>
 <div><dt>Platform-profile fingerprint</dt><dd>2f1b3fdd7983f67d8af78886c94dc99ba917c60833c81541e749521d15a280f7</dd></div>
-<div><dt>Comparison group</dt><dd>or120-rev9375f-strata-slot-group1-python313-20261211-03</dd></div></dl></details></td></tr><tr><td class="num">61</td>
+<div><dt>Comparison group</dt><dd>or120-rev9375f-strata-slot-group1-python313-20261211-03</dd></div></dl></details></td></tr><tr><td class="num">62</td>
 <th scope="row"><a href="../../v1.4/runs/native-server-v1-4-8672ce1a55bb415b/index.html#M081">Step-5 (WorkBuddy)</a>
 <small>v1.4 · Infinity · 2026-12-11</small>
 <small>native-server-v1-4-8672ce1a55bb415b</small></th><td>Reference-relative gap 174.60660796%<small>Ranked by gap</small></td>
@@ -769,7 +781,7 @@
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>quadratic relaxation, integer repair, and branch-and-bound</span></td><td><details class="implementation-environment"><summary>Dual-socket EPYC 9375F · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>launcher process exit after output</dd></div>
 <div><dt>Platform-profile fingerprint</dt><dd>f658195545103e9309a9454d8b8732164c723ce9fd17a03093f3c175df0ee7b2</dd></div>
-<div><dt>Comparison group</dt><dd>legacy-dual-socket-20261211</dd></div></dl></details></td></tr><tr><td class="num">62</td>
+<div><dt>Comparison group</dt><dd>legacy-dual-socket-20261211</dd></div></dl></details></td></tr><tr><td class="num">63</td>
 <th scope="row"><a href="../../v1.4/runs/step-5-workbuddy-2026-12-09-infinity/index.html#M081">Step-5 (WorkBuddy)</a>
 <small>v1.4 · Infinity · 2026-12-09</small>
 <small>step-5-workbuddy-2026-12-09-infinity</small></th><td>Reference-relative gap 174.60660796%<small>Ranked by gap</small></td>
@@ -781,7 +793,7 @@
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>quadratic relaxation, integer repair, and branch-and-bound</span></td><td><details class="implementation-environment"><summary>U9-275HX · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>Unverified</dd></div>
 <div><dt>Platform-profile fingerprint</dt><dd>Not recorded</dd></div>
-<div><dt>Comparison group</dt><dd>Not recorded</dd></div></dl></details></td></tr><tr><td class="num">63</td>
+<div><dt>Comparison group</dt><dd>Not recorded</dd></div></dl></details></td></tr><tr><td class="num">64</td>
 <th scope="row"><a href="../../v1.4/runs/step-5-workbuddy-2026-12-10-infinity-retest-01/index.html#M081">Step-5 (WorkBuddy)</a>
 <small>v1.4 · Infinity · 2026-12-10</small>
 <small>step-5-workbuddy-2026-12-10-infinity-retest-01</small></th><td>Reference-relative gap 174.60660796%<small>Ranked by gap</small></td>
@@ -793,7 +805,7 @@
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>quadratic relaxation, integer repair, and branch-and-bound</span></td><td><details class="implementation-environment"><summary>U9-275HX · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>Unverified</dd></div>
 <div><dt>Platform-profile fingerprint</dt><dd>Not recorded</dd></div>
-<div><dt>Comparison group</dt><dd>Not recorded</dd></div></dl></details></td></tr><tr><td class="num">64</td>
+<div><dt>Comparison group</dt><dd>Not recorded</dd></div></dl></details></td></tr><tr><td class="num">65</td>
 <th scope="row"><a href="../../v1.4/runs/glm-5-4-max-doubao-2026-12-09-infinity-retest-01/index.html#M081">GLM-5.4 (Max) (Doubao)</a>
 <small>v1.4 · Infinity · 2026-12-09</small>
 <small>glm-5-4-max-doubao-2026-12-09-infinity-retest-01</small></th><td>Reference-relative gap 177.25603189%<small>Ranked by gap</small></td>
@@ -805,7 +817,7 @@
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>projected penalty-gradient method on the continuous relaxation</span></td><td><details class="implementation-environment"><summary>U9-275HX · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>Unverified</dd></div>
 <div><dt>Platform-profile fingerprint</dt><dd>Not recorded</dd></div>
-<div><dt>Comparison group</dt><dd>Not recorded</dd></div></dl></details></td></tr><tr><td class="num">65</td>
+<div><dt>Comparison group</dt><dd>Not recorded</dd></div></dl></details></td></tr><tr><td class="num">66</td>
 <th scope="row"><a href="../../v1.4/runs/glm-5-4-max-doubao-2026-12-09-infinity/index.html#M081">GLM-5.4 (Max) (Doubao)</a>
 <small>v1.4 · Infinity · 2026-12-09</small>
 <small>glm-5-4-max-doubao-2026-12-09-infinity</small></th><td>Reference-relative gap 177.25603189%<small>Ranked by gap</small></td>
@@ -817,7 +829,7 @@
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>projected penalty-gradient method on the continuous relaxation</span></td><td><details class="implementation-environment"><summary>U9-275HX · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>Unverified</dd></div>
 <div><dt>Platform-profile fingerprint</dt><dd>Not recorded</dd></div>
-<div><dt>Comparison group</dt><dd>Not recorded</dd></div></dl></details></td></tr><tr><td class="num">66</td>
+<div><dt>Comparison group</dt><dd>Not recorded</dd></div></dl></details></td></tr><tr><td class="num">67</td>
 <th scope="row"><a href="../../v1.4/runs/native-server-v1-4-9f6b36b1debfcb0e/index.html#M081">GLM-5.4 (Max) (Doubao)</a>
 <small>v1.4 · Infinity · 2026-12-11</small>
 <small>native-server-v1-4-9f6b36b1debfcb0e</small></th><td>Reference-relative gap 177.25603189%<small>Ranked by gap</small></td>
@@ -829,7 +841,7 @@
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>projected penalty-gradient method on the continuous relaxation</span></td><td><details class="implementation-environment"><summary>Dual-socket EPYC 9375F · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>launcher process exit after output</dd></div>
 <div><dt>Platform-profile fingerprint</dt><dd>1c0e58adb4263b31b55fedd44c02543bbdd6c7f8d85e21970bcd1fe9e5a66cba</dd></div>
-<div><dt>Comparison group</dt><dd>legacy-dual-socket-20261211</dd></div></dl></details></td></tr><tr><td class="num">67</td>
+<div><dt>Comparison group</dt><dd>legacy-dual-socket-20261211</dd></div></dl></details></td></tr><tr><td class="num">68</td>
 <th scope="row"><a href="../../v1.4/runs/deepseek-v4-1-flash-1214-dsh-a47c20da-v14-infinity-9375f-retest-02/index.html#M081">DeepSeek-V4.1-Flash-1214 (Ludies API, DSH)</a>
 <small>v1.4 · Infinity · 2026-12-20</small>
 <small>deepseek-v4-1-flash-1214-dsh-a47c20da-v14-infinity-9375f-retest-02</small></th><td>Reference-relative gap 345.40093838%<small>Ranked by gap</small></td>
@@ -841,7 +853,7 @@
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>Sequential linear programming heuristics</span></td><td><details class="implementation-environment"><summary>Dual-socket EPYC 9375F · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>launcher process exit after output</dd></div>
 <div><dt>Platform-profile fingerprint</dt><dd>08e3fac4e26257024ff22bbe81fa4b2288170c9e15210d672e85a05e96a63182</dd></div>
-<div><dt>Comparison group</dt><dd>or120-v14-infinity-9375f-group0-deepseek1214-dsh-a47c20da</dd></div></dl></details></td></tr><tr><td class="num">68</td>
+<div><dt>Comparison group</dt><dd>or120-v14-infinity-9375f-group0-deepseek1214-dsh-a47c20da</dd></div></dl></details></td></tr><tr><td class="num">69</td>
 <th scope="row"><a href="../../v1.4/runs/deepseek-v4-1-flash-1214-dsh-a47c20da-v14-infinity-9375f-first-r2/index.html#M081">DeepSeek-V4.1-Flash-1214 (Ludies API, DSH)</a>
 <small>v1.4 · Infinity · 2026-12-20</small>
 <small>deepseek-v4-1-flash-1214-dsh-a47c20da-v14-infinity-9375f-first-r2</small></th><td>Reference-relative gap 345.40093838%<small>Ranked by gap</small></td>
@@ -853,7 +865,7 @@
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>Sequential linear programming heuristics</span></td><td><details class="implementation-environment"><summary>Dual-socket EPYC 9375F · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>launcher process exit after output</dd></div>
 <div><dt>Platform-profile fingerprint</dt><dd>aac6d5cc85f75cb58b1bb4d26d75f91fc3aae7eb2db08ca5167903c18037af92</dd></div>
-<div><dt>Comparison group</dt><dd>or120-v14-infinity-9375f-group0-deepseek1214-dsh-a47c20da</dd></div></dl></details></td></tr><tr><td class="num">69</td>
+<div><dt>Comparison group</dt><dd>or120-v14-infinity-9375f-group0-deepseek1214-dsh-a47c20da</dd></div></dl></details></td></tr><tr><td class="num">70</td>
 <th scope="row"><a href="../../v1.4-rev.9375F/runs/deepseek-v4-1-flash-1017-doubao-2026-12-11-v14-rev9375f-eval01/index.html#M081">DeepSeek V4.1 Flash 1017 (Doubao)</a>
 <small>v1.4-rev.9375F · Infinity · 2026-12-11</small>
 <small>deepseek-v4-1-flash-1017-doubao-2026-12-11-v14-rev9375f-eval01</small></th><td>Reference-relative gap 403.72552992%<small>Ranked by gap</small></td>
@@ -865,7 +877,7 @@
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>The source's outer-level route calls solveMILPCase to construct candidate points using a custom LP relaxation, integer rounding, re-solving with integer variables fixed, and single-variable ±1 neighborhoods</span></td><td><details class="implementation-environment"><summary>Dual-socket EPYC 9375F · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before input after candidate ready</dd></div><div><dt>Timing stops</dt><dd>complete final output received</dd></div>
 <div><dt>Platform-profile fingerprint</dt><dd>ed955eb9126180e5fc6fce840dc08e6c8906cac7b5477a1d53ccb7fb38b07139</dd></div>
-<div><dt>Comparison group</dt><dd>or120-rev9375f-strata-slot-group1-openmp-20261211-02</dd></div></dl></details></td></tr><tr><td class="num">70</td>
+<div><dt>Comparison group</dt><dd>or120-rev9375f-strata-slot-group1-openmp-20261211-02</dd></div></dl></details></td></tr><tr><td class="num">71</td>
 <th scope="row"><a href="../../v1.4-rev.9375F/runs/deepseek-v4-1-flash-1017-doubao-2026-12-11-v14-rev9375f-eval02/index.html#M081">DeepSeek V4.1 Flash 1017 (Doubao)</a>
 <small>v1.4-rev.9375F · Infinity · 2026-12-11</small>
 <small>deepseek-v4-1-flash-1017-doubao-2026-12-11-v14-rev9375f-eval02</small></th><td>Reference-relative gap 403.72552992%<small>Ranked by gap</small></td>
@@ -877,7 +889,7 @@
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>The source's outer-level route calls solveMILPCase to construct candidate points using a custom LP relaxation, integer rounding, re-solving with integer variables fixed, and single-variable ±1 neighborhoods</span></td><td><details class="implementation-environment"><summary>Dual-socket EPYC 9375F · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before input after candidate ready</dd></div><div><dt>Timing stops</dt><dd>complete final output received</dd></div>
 <div><dt>Platform-profile fingerprint</dt><dd>ed955eb9126180e5fc6fce840dc08e6c8906cac7b5477a1d53ccb7fb38b07139</dd></div>
-<div><dt>Comparison group</dt><dd>or120-rev9375f-strata-slot-group1-openmp-20261211-02</dd></div></dl></details></td></tr><tr><td class="num">71</td>
+<div><dt>Comparison group</dt><dd>or120-rev9375f-strata-slot-group1-openmp-20261211-02</dd></div></dl></details></td></tr><tr><td class="num">72</td>
 <th scope="row"><a href="../../v1.4/runs/native-server-v1-4-650b440450119494/index.html#M081">Hy4-Flash-Free (WorkBuddy)</a>
 <small>v1.4 · Infinity · 2026-12-11</small>
 <small>native-server-v1-4-650b440450119494</small></th><td>Reference-relative gap 411.47246038%<small>Ranked by gap</small></td>
@@ -889,7 +901,7 @@
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>multistart penalty L-BFGS</span></td><td><details class="implementation-environment"><summary>Dual-socket EPYC 9375F · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>launcher process exit after output</dd></div>
 <div><dt>Platform-profile fingerprint</dt><dd>d4481513df19b95b8a43a45fa59f4da43e29f25ccce01afde215f455f0c4facf</dd></div>
-<div><dt>Comparison group</dt><dd>legacy-dual-socket-20261211</dd></div></dl></details></td></tr><tr><td class="num">72</td>
+<div><dt>Comparison group</dt><dd>legacy-dual-socket-20261211</dd></div></dl></details></td></tr><tr><td class="num">73</td>
 <th scope="row"><a href="../../v1.4/runs/native-server-v1-4-7ef5b38cf17ad9e9/index.html#M081">Hy4 (WorkBuddy)</a>
 <small>v1.4 · Infinity · 2026-12-11</small>
 <small>native-server-v1-4-7ef5b38cf17ad9e9</small></th><td>Reference-relative gap 466.58161122%<small>Ranked by gap</small></td>
@@ -901,7 +913,7 @@
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>continuous relaxation, integer search, and feasibility repair</span></td><td><details class="implementation-environment"><summary>Dual-socket EPYC 9375F · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>launcher process exit after output</dd></div>
 <div><dt>Platform-profile fingerprint</dt><dd>1ea24f9f9bb1d55c2d45cc2c69b0ad05e2925f434ac26eff7aa17e48ccc35d9f</dd></div>
-<div><dt>Comparison group</dt><dd>legacy-dual-socket-20261211</dd></div></dl></details></td></tr><tr><td class="num">73</td>
+<div><dt>Comparison group</dt><dd>legacy-dual-socket-20261211</dd></div></dl></details></td></tr><tr><td class="num">74</td>
 <th scope="row"><a href="../../v1.4/runs/hy4-workbuddy-2026-12-08-infinity-local-qa/index.html#M081">Hy4 (WorkBuddy)</a>
 <small>v1.4 · Infinity · 2026-12-08</small>
 <small>hy4-workbuddy-2026-12-08-infinity-local-qa</small></th><td>Reference-relative gap 466.58161122%<small>Ranked by gap</small></td>
@@ -913,7 +925,7 @@
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>continuous relaxation, integer search, and feasibility repair</span></td><td><details class="implementation-environment"><summary>U9-275HX · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>Unverified</dd></div>
 <div><dt>Platform-profile fingerprint</dt><dd>Not recorded</dd></div>
-<div><dt>Comparison group</dt><dd>Not recorded</dd></div></dl></details></td></tr><tr><td class="num">74</td>
+<div><dt>Comparison group</dt><dd>Not recorded</dd></div></dl></details></td></tr><tr><td class="num">75</td>
 <th scope="row"><a href="../../v1.4/runs/hy4-workbuddy-2026-12-09-infinity-retest-01/index.html#M081">Hy4 (WorkBuddy)</a>
 <small>v1.4 · Infinity · 2026-12-09</small>
 <small>hy4-workbuddy-2026-12-09-infinity-retest-01</small></th><td>Reference-relative gap 466.6635689%<small>Ranked by gap</small></td>
@@ -925,7 +937,7 @@
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>continuous relaxation, integer search, and feasibility repair</span></td><td><details class="implementation-environment"><summary>U9-275HX · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>Unverified</dd></div>
 <div><dt>Platform-profile fingerprint</dt><dd>Not recorded</dd></div>
-<div><dt>Comparison group</dt><dd>Not recorded</dd></div></dl></details></td></tr><tr><td class="num">75</td>
+<div><dt>Comparison group</dt><dd>Not recorded</dd></div></dl></details></td></tr><tr><td class="num">76</td>
 <th scope="row"><a href="../../v1.4/runs/hy4-flash-free-workbuddy-2026-12-09-infinity/index.html#M081">Hy4-Flash-Free (WorkBuddy)</a>
 <small>v1.4 · Infinity · 2026-12-09</small>
 <small>hy4-flash-free-workbuddy-2026-12-09-infinity</small></th><td>Reference-relative gap 466.6635689%<small>Ranked by gap</small></td>
@@ -937,7 +949,7 @@
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>multistart penalty L-BFGS</span></td><td><details class="implementation-environment"><summary>U9-275HX · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>Unverified</dd></div>
 <div><dt>Platform-profile fingerprint</dt><dd>Not recorded</dd></div>
-<div><dt>Comparison group</dt><dd>Not recorded</dd></div></dl></details></td></tr><tr><td class="num">76</td>
+<div><dt>Comparison group</dt><dd>Not recorded</dd></div></dl></details></td></tr><tr><td class="num">77</td>
 <th scope="row"><a href="../../v1.4/runs/hy4-flash-free-workbuddy-2026-12-10-infinity-retest-01/index.html#M081">Hy4-Flash-Free (WorkBuddy)</a>
 <small>v1.4 · Infinity · 2026-12-10</small>
 <small>hy4-flash-free-workbuddy-2026-12-10-infinity-retest-01</small></th><td>Reference-relative gap 466.6635689%<small>Ranked by gap</small></td>
@@ -949,7 +961,7 @@
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>multistart penalty L-BFGS</span></td><td><details class="implementation-environment"><summary>U9-275HX · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>Unverified</dd></div>
 <div><dt>Platform-profile fingerprint</dt><dd>Not recorded</dd></div>
-<div><dt>Comparison group</dt><dd>Not recorded</dd></div></dl></details></td></tr><tr><td class="num">77</td>
+<div><dt>Comparison group</dt><dd>Not recorded</dd></div></dl></details></td></tr><tr><td class="num">78</td>
 <th scope="row"><a href="../../v1.4/runs/gpt-6-2-sol-max-codex-ludies-api-2026-12-10-infinity-retest-01/index.html#M081">GPT-6.2-Sol (Max) (Ludies API, Codex)</a>
 <small>v1.4 · Infinity · 2026-12-10</small>
 <small>gpt-6-2-sol-max-codex-ludies-api-2026-12-10-infinity-retest-01</small></th><td>Reference-relative gap 708.91396566%<small>Ranked by gap</small></td>
@@ -961,7 +973,7 @@
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>feasible LP initialization, fixed-integer subproblems, and augmented-Lagrangian L-BFGS refinement</span></td><td><details class="implementation-environment"><summary>U9-275HX · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>Unverified</dd></div>
 <div><dt>Platform-profile fingerprint</dt><dd>Not recorded</dd></div>
-<div><dt>Comparison group</dt><dd>Not recorded</dd></div></dl></details></td></tr><tr><td class="num">78</td>
+<div><dt>Comparison group</dt><dd>Not recorded</dd></div></dl></details></td></tr><tr><td class="num">79</td>
 <th scope="row"><a href="../../v1.4/runs/gpt-6-2-sol-max-codex-ludies-api-2026-12-10-infinity/index.html#M081">GPT-6.2-Sol (Max) (Ludies API, Codex)</a>
 <small>v1.4 · Infinity · 2026-12-10</small>
 <small>gpt-6-2-sol-max-codex-ludies-api-2026-12-10-infinity</small></th><td>Reference-relative gap 708.91396566%<small>Ranked by gap</small></td>
@@ -973,7 +985,7 @@
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>feasible LP initialization, fixed-integer subproblems, and augmented-Lagrangian L-BFGS refinement</span></td><td><details class="implementation-environment"><summary>U9-275HX · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>Unverified</dd></div>
 <div><dt>Platform-profile fingerprint</dt><dd>Not recorded</dd></div>
-<div><dt>Comparison group</dt><dd>Not recorded</dd></div></dl></details></td></tr><tr><td class="num">79</td>
+<div><dt>Comparison group</dt><dd>Not recorded</dd></div></dl></details></td></tr><tr><td class="num">80</td>
 <th scope="row"><a href="../../v1.4/runs/native-server-v1-4-64f8615773ab07a1/index.html#M081">GPT-6.2-Sol (Max) (Ludies API, Codex)</a>
 <small>v1.4 · Infinity · 2026-12-11</small>
 <small>native-server-v1-4-64f8615773ab07a1</small></th><td>Reference-relative gap 708.91396566%<small>Ranked by gap</small></td>
@@ -985,7 +997,7 @@
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>feasible LP initialization, fixed-integer subproblems, and augmented-Lagrangian L-BFGS refinement</span></td><td><details class="implementation-environment"><summary>Dual-socket EPYC 9375F · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before launching solver or interpreter</dd></div><div><dt>Timing stops</dt><dd>launcher process exit after output</dd></div>
 <div><dt>Platform-profile fingerprint</dt><dd>a9bdebcbd267da41018d504175aecc143c68297afc908a40364fe6c4d484dde6</dd></div>
-<div><dt>Comparison group</dt><dd>legacy-dual-socket-20261211</dd></div></dl></details></td></tr><tr><td class="num">80</td>
+<div><dt>Comparison group</dt><dd>legacy-dual-socket-20261211</dd></div></dl></details></td></tr><tr><td class="num">81</td>
 <th scope="row"><a href="../../v1.4-rev.9375F/runs/kimi-k3-1-pro-kimi-2026-12-11-v14-rev9375f-eval02/index.html#M081">Kimi K3.1 Pro (Kimi)</a>
 <small>v1.4-rev.9375F · Infinity · 2026-12-11</small>
 <small>kimi-k3-1-pro-kimi-2026-12-11-v14-rev9375f-eval02</small></th><td>Reference-relative gap 1,566.99480343%<small>Ranked by gap</small></td>
@@ -997,7 +1009,7 @@
 <td class="implementation-method"><strong>Self-implemented</strong><small></small><span>a custom nonlinear dispatch entry point, nonlinear_solve</span></td><td><details class="implementation-environment"><summary>Dual-socket EPYC 9375F · host perf_counter</summary>
 <dl class="key-values"><div><dt>Timing starts</dt><dd>before input after candidate ready</dd></div><div><dt>Timing stops</dt><dd>complete final output received</dd></div>
 <div><dt>Platform-profile fingerprint</dt><dd>1b03863bc4f6a4cd650c182d44581bc7a6f43c2e85312158b5f23b3132e06814</dd></div>
-<div><dt>Comparison group</dt><dd>or120-rev9375f-full-machine-20261211-cpu-native-01</dd></div></dl></details></td></tr><tr><td class="num">81</td>
+<div><dt>Comparison group</dt><dd>or120-rev9375f-full-machine-20261211-cpu-native-01</dd></div></dl></details></td></tr><tr><td class="num">82</td>
 <th scope="row"><a href="../../v1.4-rev.9375F/runs/kimi-k3-1-pro-kimi-2026-12-11-v14-rev9375f-eval01-r2/index.html#M081">Kimi K3.1 Pro (Kimi)</a>
 <small>v1.4-rev.9375F · Infinity · 2026-12-11</small>
 <small>kimi-k3-1-pro-kimi-2026-12-11-v14-rev9375f-eval01-r2</small></th><td>Reference-relative gap 1,566.99480343%<small>Ranked by gap</small></td>
