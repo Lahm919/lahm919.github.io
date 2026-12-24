@@ -577,5 +577,6 @@
   "source_thread": "AAB-18 v1.5评分",
   "superseded_by": null,
   "administration_note": "模型及平台按用户登记标注。本条为 Ludies API 的第二份独立答卷。答卷自报 agent-batched、每批3题，首次 FINAL 历史未独立核验。预算和实际用量未知。单评分者。",
-  "run_id": "DeepSeekV41Flash1214_DSH_LudiesAPI_2-20261220"
+  "run_id": "DeepSeekV41Flash1214_DSH_LudiesAPI_2-20261220",
+  "date_basis": "Date 2026-12-20 is parsed from self-reported run_id DeepSeekV41Flash1214_DSH_LudiesAPI_2-20261220; it is not a verified grading date."
 }

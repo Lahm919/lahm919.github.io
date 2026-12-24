@@ -3,7 +3,7 @@
   "model": "Hy4-1224",
   "platform": "Workbuddy",
   "protocol": "U-unlimited",
-  "date": "2026-12-11",
+  "date": "2026-12-24",
   "date_role": "grading_date",
   "review_state": "single-rater",
   "identity_verification": "user-attributed",
@@ -542,7 +542,7 @@
   "source_thread": "Codex AAB-18 v1.5 Unlimited grading",
   "superseded_by": null,
   "run_id": "Hy4-1224-WB-20261224-1829",
-  "administration_note": "User-attributed model/platform; submission model_reported is unknown. Submission run_id self-reports 2026-12-24, later than the 2026-12-11 grading date in this environment; runtime not independently verified. Submission reports no exam-specific cap, local Python, no network and no collaborators. Platform hard limits, token use and wall time are unknown.",
+  "administration_note": "User-attributed model/platform; submission model_reported is unknown. Grading bundle files and the submission self-reported run_id are dated 2026-12-24; platform-side runtime logs are unavailable. Submission reports no exam-specific cap, local Python, no network and no collaborators. Platform hard limits, token use and wall time are unknown.",
   "grading_evidence": [
     {
       "id": "Q01",
@@ -1426,5 +1426,6 @@
         }
       }
     }
-  ]
+  ],
+  "date_basis": "Grading bundle files are dated 2026-12-24 and the submission self-reports a run_id on 2026-12-24; platform-side execution logs are unavailable."
 }

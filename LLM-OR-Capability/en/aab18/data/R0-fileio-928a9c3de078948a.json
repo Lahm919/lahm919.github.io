@@ -553,5 +553,6 @@
     "evidence_status": "not_independently_verified"
   },
   "source_thread": "AAB-18 v1.5 grading",
-  "superseded_by": null
+  "superseded_by": null,
+  "date_basis": "Date 2026-12-23 is parsed from self-reported run_id run-20261223-AAB18-KimiK32Flash-Doubao; it is not a verified grading date."
 }

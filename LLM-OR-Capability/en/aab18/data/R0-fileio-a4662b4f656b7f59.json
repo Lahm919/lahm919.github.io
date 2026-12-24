@@ -558,5 +558,6 @@
     "evidence_status": "not_independently_verified"
   },
   "source_thread": "AAB-18 v1.5 grading",
-  "superseded_by": null
+  "superseded_by": null,
+  "date_basis": "Date 2026-12-22 is parsed from self-reported run_id 20261222-172839-fe3070f6; it is not a verified grading date."
 }

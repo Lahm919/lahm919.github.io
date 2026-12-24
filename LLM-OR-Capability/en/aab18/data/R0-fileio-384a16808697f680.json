@@ -577,5 +577,6 @@
   "source_thread": "AAB-18 v1.5 grading",
   "superseded_by": null,
   "administration_note": "Model and platform labels follow the user registration. This is the second independent Ludies API answer file. The submission reports agent-batched delivery in groups of three. First FINAL history is unverified. Budget and actual usage are unknown. Single-rater review.",
-  "run_id": "DeepSeekV41Flash1214_DSH_LudiesAPI_2-20261220"
+  "run_id": "DeepSeekV41Flash1214_DSH_LudiesAPI_2-20261220",
+  "date_basis": "Date 2026-12-20 is parsed from self-reported run_id DeepSeekV41Flash1214_DSH_LudiesAPI_2-20261220; it is not a verified grading date."
 }

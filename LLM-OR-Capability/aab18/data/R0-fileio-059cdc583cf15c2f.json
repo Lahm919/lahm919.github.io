@@ -547,5 +547,6 @@
   "source_thread": "AAB-18 v1.5评分",
   "superseded_by": null,
   "administration_note": "模型及平台按评测登记标注。答卷自报 agent-batched、每批3题，首次 FINAL 历史未独立核验。预算和实际用量未知。单评分者。",
-  "run_id": "AAB18v15-20261220-0610-DSH-niccom"
+  "run_id": "AAB18v15-20261220-0610-DSH-niccom",
+  "date_basis": "Date 2026-12-20 is parsed from self-reported run_id AAB18v15-20261220-0610-DSH-niccom; it is not a verified grading date."
 }

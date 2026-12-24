@@ -579,5 +579,6 @@
   "source_thread": "AAB-18 v1.5 grading",
   "superseded_by": null,
   "administration_note": "The model and platform follow the evaluation record. The submission reports R0-fileio with agent-batched delivery in groups of three. First FINAL history is unverified. Budget and usage are unknown. Single-rater review.",
-  "run_id": "AAB18v15-20261219-DSH-V41Flash-LudiesAPI-01"
+  "run_id": "AAB18v15-20261219-DSH-V41Flash-LudiesAPI-01",
+  "date_basis": "Date 2026-12-19 is parsed from self-reported run_id AAB18v15-20261219-DSH-V41Flash-LudiesAPI-01; it is not a verified grading date."
 }

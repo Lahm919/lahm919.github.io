@@ -562,5 +562,6 @@
   "source_thread": "AAB-18 v1.5 grading",
   "superseded_by": null,
   "administration_note": "Model and platform follow the evaluation record. The submission reports R0-fileio with agent-batched delivery in groups of three. The first FINAL history is unverified. Later corrections to Q15 and Q17 were excluded. Budget and usage are unknown.",
-  "run_id": "AAB18v15-20261215-DSV41F1214-WB-r1"
+  "run_id": "AAB18v15-20261215-DSV41F1214-WB-r1",
+  "date_basis": "Date 2026-12-15 is parsed from self-reported run_id AAB18v15-20261215-DSV41F1214-WB-r1; it is not a verified grading date."
 }

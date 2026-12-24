@@ -579,5 +579,6 @@
   "source_thread": "AAB-18 v1.5评分",
   "superseded_by": null,
   "administration_note": "模型及平台按评测登记。答卷自报 R0-fileio、agent-batched，每批 3 题；首次 FINAL 历史未经独立核验。预算和用量未知，单人评分。",
-  "run_id": "AAB18v15-20261219-DSH-V41Flash-LudiesAPI-01"
+  "run_id": "AAB18v15-20261219-DSH-V41Flash-LudiesAPI-01",
+  "date_basis": "Date 2026-12-19 is parsed from self-reported run_id AAB18v15-20261219-DSH-V41Flash-LudiesAPI-01; it is not a verified grading date."
 }

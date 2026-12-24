@@ -547,5 +547,6 @@
   },
   "first_final_history": "unverified",
   "source_thread": "AAB-18 v1.5 Unlimited grading",
-  "superseded_by": null
+  "superseded_by": null,
+  "date_basis": "Previously published as a grading date and linked to source hashes; original local grading report was not located in this audit, so the date could not be independently rechecked."
 }

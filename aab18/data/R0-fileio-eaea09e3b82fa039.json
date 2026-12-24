@@ -4,7 +4,7 @@
   "platform": "DSH",
   "protocol": "R0-fileio",
   "date": "2026-12-14",
-  "date_role": "run_id_date",
+  "date_role": "unverified_source_date",
   "review_state": "single-rater",
   "identity_verification": "user-attributed",
   "submission_sha256": "eaea09e3b82fa039f87180674e2b6bb5b746de6590a1f3726332edf9845fb54b",
@@ -544,5 +544,6 @@
   "first_final_history": "self_reported",
   "source_thread": "AAB-18 v1.5评分",
   "superseded_by": null,
-  "administration_note": "模型名称来自答卷文件名和评测登记，答卷自报为 unknown。首次 FINAL 锁定由答卷自报，未提供独立会话记录。预算和实际用量未知。"
+  "administration_note": "模型名称来自答卷文件名和评测登记，答卷自报为 unknown。首次 FINAL 锁定由答卷自报，未提供独立会话记录。预算和实际用量未知。 Date is unverified: no run_id or independent grading timestamp was available.",
+  "date_basis": "Stored date 2026-12-14 has no run_id or independent scoring timestamp in the audited source index."
 }
