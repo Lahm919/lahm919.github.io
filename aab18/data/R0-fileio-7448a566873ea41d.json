@@ -235,7 +235,7 @@
         "T2": "pass",
         "T3": "pass"
       },
-      "score_note": "C5 获 1/2：删除两条发送位置的下界论证成立；但对“仅增加一项校验和”的否定只说明存在混淆向量，未给出评分细则要求的明确距离 2 实例或可复核证书。矩阵构造及任务结论正确。"
+      "score_note": "4×4 矩阵满足未知单符号错误的距离条件且最小长度结论正确；C5 对“仅附加一项校验和”的否定缺少细则要求的明确距离2实例/可复核证书。"
     },
     {
       "id": "Q07",
@@ -542,8 +542,8 @@
     "evidence_status": "not_independently_verified"
   },
   "first_final_history": "unverified",
-  "source_thread": "AAB-18 v1.5 grading record",
+  "source_thread": "AAB-18 v1.5评分",
   "superseded_by": null,
-  "administration_note": "Model/platform labels follow user registration; identity is unverified. Administration date, budget, usage, and contamination are unverified. Single-rater.",
+  "administration_note": "模型/平台标签沿用用户登记，身份未独立核验。答卷自报 run_id 含 2026-12-24，与本次评分日 2026-12-14 冲突；实际施测日期未知。答卷称 agent-batched、逐题 FINAL；没有独立提交历史，且 Q13 FINAL 位于全卷 END 之后。预算、实际用量及外部污染未核实。单评分者。",
   "run_id": "Hy41Flash_WB-20261224T182740"
 }

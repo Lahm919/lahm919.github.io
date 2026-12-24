@@ -477,7 +477,7 @@
         "T2": "pass",
         "T3": "fail"
       },
-      "score_note": "C2、C4 各得 1/2：自适应价值函数主要部分正确，但 W=1 时停止的正确率写为 12/25，正确值为 13/25，导致全树比较证明不完整。任务检查 T3 因该后验分支错误未通过；其余结果按原评分保留。"
+      "score_note": "C2/C4各1/2：Q16将P(L=1|W=1)的终止预测正确率写为12/25，正确为13/25；W单独查询正确率写为14/25，正确为74/125。主收益函数数值未变，但全策略证明不完整，T3 fail。"
     },
     {
       "id": "Q17",
@@ -544,8 +544,8 @@
     "evidence_status": "not_independently_verified"
   },
   "first_final_history": "unverified",
-  "source_thread": "AAB-18 v1.5 grading record",
+  "source_thread": "AAB-18 v1.5评分",
   "superseded_by": null,
-  "administration_note": "Model/platform labels follow user registration; identity is unverified. Administration date, budget, usage, and contamination are unverified. Single-rater.",
+  "administration_note": "模型/平台标签沿用用户登记，身份未独立核验。答卷自报 run_id 为 Hy4_1224_WB，不能据此独立确认施测日期；评分日为 2026-12-14，实际施测日期未知。答卷称 agent-batched、逐题 FINAL；18个FINAL与文档END标记均可见，但没有独立提交历史。预算、实际用量及外部污染未核实。单评分者。",
   "run_id": "Hy4_1224_WB"
 }

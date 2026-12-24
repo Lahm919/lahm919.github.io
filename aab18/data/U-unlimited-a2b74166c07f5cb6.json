@@ -524,9 +524,9 @@
     }
   ],
   "source_hashes": {
-    "summary": "78e9f73f1a2fd23b4732826c2343c4487f37afcedec1e43a7694aa3ade181438",
-    "grading": "05cc81b455c365fc505cf8e1e76e27f2777174cc5daed65b6fad652f0584b33f",
-    "report": "726a900cc456bced183d0393917f5a60acc54416b965f4ba2052ffd69362b917"
+    "summary": "28aef0b9f64aa76a63abf9a9794474f9cd0bf9483f2de3659c8cd4baa8ecd7f1",
+    "grading": "7a12c0a8686fd86cdaf7396f049399cb7eba084ff737be488a2a2e4d14866827",
+    "report": "3aec1eb7ead155bc3cf402b8b3e6b303f00fd2e400b1e31cf4d7167d87771c33"
   },
   "source_snapshot_hash_verified": true,
   "criteria_count": 90,
@@ -542,7 +542,7 @@
   "source_thread": "Codex AAB-18 v1.5 Unlimited grading",
   "superseded_by": null,
   "run_id": "Hy4-1224-WB-20261224-1829",
-  "administration_note": "User-attributed model/platform; submission model_reported is unknown. Grading bundle files and the submission self-reported run_id are dated 2026-12-24; platform-side runtime logs are unavailable. Submission reports no exam-specific cap, local Python, no network and no collaborators. Platform hard limits, token use and wall time are unknown.",
+  "administration_note": "User-attributed model/platform; submission model_reported is unknown. The grading bundle files were created/updated on 2026-12-24, and the answer self-reports a 2026-12-24 run_id. The date is recorded as 2026-12-24; platform-side timestamps are unavailable.",
   "grading_evidence": [
     {
       "id": "Q01",
