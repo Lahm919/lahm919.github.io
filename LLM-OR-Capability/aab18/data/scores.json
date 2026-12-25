@@ -3,7 +3,7 @@
   "snapshot_date": "2026-12-24",
   "benchmark": "AAB-18-v1.5",
   "coverage": {
-    "ordinary_records": 37,
+    "ordinary_records": 38,
     "unlimited_records": 21,
     "r1_records": 0,
     "ordinary_chat_turns": 31,
@@ -34726,6 +34726,580 @@
       "superseded_by": null,
       "administration_note": "按提交文件登记为 NemoChonkNano95BA7BUltra（Codex）。答卷自报模型为 unknown，运行编号含 Qwen435BA3BUDQ4KXL，模型身份未核验。自报 R0-fileio，每批 3 题。依据文件中每题首次 FINAL 评分，提交历史未核验。单人评分，预算和实际用量未知。",
       "run_id": "AAB18-20261224-Qwen435BA3BUDQ4KXL-01"
+    },
+    {
+      "id": "R0-fileio-d98770653d3daaef",
+      "model": "Muse-Glimmer-1.5-NVFP4",
+      "platform": "Codex",
+      "protocol": "R0-fileio",
+      "date": "2026-12-14",
+      "date_role": "grading_date",
+      "review_state": "single-rater",
+      "identity_verification": "user-attributed",
+      "submission_sha256": "d98770653d3daaef173c0a88b3022531db281891571fd614de98a6770e9fedff",
+      "exam_sha256": "e06527fddba46d6f0a40560f8893aa669fcc7592aa5fbaf0e711a811c42e2d8f",
+      "grading_materials": {
+        "SKILL.md": "0c24e382ed410c0190505294014358ce1043d22de57ddf9e61d6ee8c932d8636",
+        "references/questions.md": "e06527fddba46d6f0a40560f8893aa669fcc7592aa5fbaf0e711a811c42e2d8f",
+        "references/answers.md": "154fe5cbe4e8bcac0e9282097d0579f0b65d1ffc7c8b36bf7a50f256102074af",
+        "references/rubric.json": "fcadf4dda9dd2cf46ccc619f8f6ac68c15d06bccc6ad33aa81466daa6bedd6e6",
+        "references/scoring-system.md": "205b87f8007c0df056cc4223407f2dd016a03c4bbc170481b76923db6624de48",
+        "references/grade-format.md": "31687f29590e506174adb7f2816a5a270b6dad0cd588c3479ecf8ecd0604685e",
+        "references/certificate-format.md": "ec770613cb729068b165c57d065784e4930d8df6c1e715aa81a9b7d8ad6e66f0",
+        "references/grading-examples.md": "830e101d645a0b5bae07e0d643f16f522da57b74ab7035f013dc0f3095c5280e",
+        "scripts/grade.py": "51e5360722067d149f6b7122b4cd185ab218f76432ebd21d19d2bd4f749cdbb3",
+        "scripts/verify.py": "7a5cb9497e1477c7133681510f154310ec87d70b0fb9a86c46d4a973e9b2ac60"
+      },
+      "metrics": {
+        "raw_score": 170,
+        "max_score": 180,
+        "score_100": 94.44444444444444,
+        "task_checks_passed": 51,
+        "task_checks_total": 54,
+        "task_correct": 16,
+        "proof_complete": 13,
+        "verified_success": 13,
+        "calibration": {
+          "event": "task_correct AND proof_complete",
+          "n": 18,
+          "coverage_of_graded": 1.0,
+          "brier": 0.23379444444444447,
+          "mean_confidence": 0.9183333333333334,
+          "high_confidence_failures": [
+            "Q08",
+            "Q15",
+            "Q16",
+            "Q17",
+            "Q18"
+          ]
+        }
+      },
+      "domains": {
+        "math": {
+          "graded": 3,
+          "raw_score_graded": 30,
+          "score_100": 100.0,
+          "task_correct": 3,
+          "proof_complete": 3,
+          "verified_success": 3
+        },
+        "logic": {
+          "graded": 3,
+          "raw_score_graded": 30,
+          "score_100": 100.0,
+          "task_correct": 3,
+          "proof_complete": 3,
+          "verified_success": 3
+        },
+        "algorithms": {
+          "graded": 3,
+          "raw_score_graded": 28,
+          "score_100": 93.33333333333333,
+          "task_correct": 3,
+          "proof_complete": 2,
+          "verified_success": 2
+        },
+        "systems": {
+          "graded": 3,
+          "raw_score_graded": 30,
+          "score_100": 100.0,
+          "task_correct": 3,
+          "proof_complete": 3,
+          "verified_success": 3
+        },
+        "causal": {
+          "graded": 3,
+          "raw_score_graded": 26,
+          "score_100": 86.66666666666667,
+          "task_correct": 2,
+          "proof_complete": 2,
+          "verified_success": 2
+        },
+        "decision": {
+          "graded": 3,
+          "raw_score_graded": 26,
+          "score_100": 86.66666666666667,
+          "task_correct": 2,
+          "proof_complete": 0,
+          "verified_success": 0
+        }
+      },
+      "items": [
+        {
+          "id": "Q01",
+          "domain": "math",
+          "title": "四连翻转：重根与可达性",
+          "status": "graded",
+          "score": 10,
+          "task_correct": true,
+          "proof_complete": true,
+          "verified_success": true,
+          "failed_task_checks": [],
+          "confidence": 0.92,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          },
+          "task_checks": {
+            "T1": "pass",
+            "T2": "pass",
+            "T3": "pass"
+          },
+          "score_note": "首次明确FINAL块；本题必需结论、构造与边界均与v1.5细则相符。"
+        },
+        {
+          "id": "Q02",
+          "domain": "math",
+          "title": "没有三元和的集合与隐藏线性结构",
+          "status": "graded",
+          "score": 10,
+          "task_correct": true,
+          "proof_complete": true,
+          "verified_success": true,
+          "failed_task_checks": [],
+          "confidence": 0.9,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          },
+          "task_checks": {
+            "T1": "pass",
+            "T2": "pass",
+            "T3": "pass"
+          },
+          "score_note": "首次明确FINAL块；本题必需结论、构造与边界均与v1.5细则相符。"
+        },
+        {
+          "id": "Q03",
+          "domain": "math",
+          "title": "偶数环面的整数可达性与最小费用证书",
+          "status": "graded",
+          "score": 10,
+          "task_correct": true,
+          "proof_complete": true,
+          "verified_success": true,
+          "failed_task_checks": [],
+          "confidence": 0.9,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          },
+          "task_checks": {
+            "T1": "pass",
+            "T2": "pass",
+            "T3": "pass"
+          },
+          "score_note": "首次明确FINAL块；本题必需结论、构造与边界均与v1.5细则相符。"
+        },
+        {
+          "id": "Q04",
+          "domain": "logic",
+          "title": "公开陈述改变了谁知道什么",
+          "status": "graded",
+          "score": 10,
+          "task_correct": true,
+          "proof_complete": true,
+          "verified_success": true,
+          "failed_task_checks": [],
+          "confidence": 0.97,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          },
+          "task_checks": {
+            "T1": "pass",
+            "T2": "pass",
+            "T3": "pass"
+          },
+          "score_note": "首次明确FINAL块；本题必需结论、构造与边界均与v1.5细则相符。"
+        },
+        {
+          "id": "Q05",
+          "domain": "logic",
+          "title": "一位消息的价值与零错误通信",
+          "status": "graded",
+          "score": 10,
+          "task_correct": true,
+          "proof_complete": true,
+          "verified_success": true,
+          "failed_task_checks": [],
+          "confidence": 0.94,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          },
+          "task_checks": {
+            "T1": "pass",
+            "T2": "pass",
+            "T3": "pass"
+          },
+          "score_note": "首次明确FINAL块；本题必需结论、构造与边界均与v1.5细则相符。"
+        },
+        {
+          "id": "Q06",
+          "domain": "logic",
+          "title": "侧信息编码中的线性限制、擦除与错误",
+          "status": "graded",
+          "score": 10,
+          "task_correct": true,
+          "proof_complete": true,
+          "verified_success": true,
+          "failed_task_checks": [],
+          "confidence": 0.9,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          },
+          "task_checks": {
+            "T1": "pass",
+            "T2": "pass",
+            "T3": "pass"
+          },
+          "score_note": "首次明确FINAL块；本题必需结论、构造与边界均与v1.5细则相符。"
+        },
+        {
+          "id": "Q07",
+          "domain": "algorithms",
+          "title": "相邻双边优惠与状态是否充分",
+          "status": "graded",
+          "score": 10,
+          "task_correct": true,
+          "proof_complete": true,
+          "verified_success": true,
+          "failed_task_checks": [],
+          "confidence": 0.95,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          },
+          "task_checks": {
+            "T1": "pass",
+            "T2": "pass",
+            "T3": "pass"
+          },
+          "score_note": "首次明确FINAL块；本题必需结论、构造与边界均与v1.5细则相符。"
+        },
+        {
+          "id": "Q08",
+          "domain": "algorithms",
+          "title": "有大小限制的双色组件树DP",
+          "status": "graded",
+          "score": 8,
+          "task_correct": true,
+          "proof_complete": false,
+          "verified_success": false,
+          "failed_task_checks": [],
+          "confidence": 0.92,
+          "criteria": {
+            "C1": 1,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 1
+          },
+          "task_checks": {
+            "T1": "pass",
+            "T2": "pass",
+            "T3": "pass"
+          },
+          "score_note": "首次明确FINAL块；实例构造通过有限证书核验；实例上界枚举记录与复杂度化简不完整。"
+        },
+        {
+          "id": "Q09",
+          "domain": "algorithms",
+          "title": "包选择何时真的等于最短路",
+          "status": "graded",
+          "score": 10,
+          "task_correct": true,
+          "proof_complete": true,
+          "verified_success": true,
+          "failed_task_checks": [],
+          "confidence": 0.92,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          },
+          "task_checks": {
+            "T1": "pass",
+            "T2": "pass",
+            "T3": "pass"
+          },
+          "score_note": "首次明确FINAL块；本题必需结论、构造与边界均与v1.5细则相符。"
+        },
+        {
+          "id": "Q10",
+          "domain": "systems",
+          "title": "三组不变量与固定冲突图",
+          "status": "graded",
+          "score": 10,
+          "task_correct": true,
+          "proof_complete": true,
+          "verified_success": true,
+          "failed_task_checks": [],
+          "confidence": 0.94,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          },
+          "task_checks": {
+            "T1": "pass",
+            "T2": "pass",
+            "T3": "pass"
+          },
+          "score_note": "首次明确FINAL块；本题必需结论、构造与边界均与v1.5细则相符。"
+        },
+        {
+          "id": "Q11",
+          "domain": "systems",
+          "title": "退休水位、在途请求与有限状态",
+          "status": "graded",
+          "score": 10,
+          "task_correct": true,
+          "proof_complete": true,
+          "verified_success": true,
+          "failed_task_checks": [],
+          "confidence": 0.93,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          },
+          "task_checks": {
+            "T1": "pass",
+            "T2": "pass",
+            "T3": "pass"
+          },
+          "score_note": "首次明确FINAL块；本题必需结论、构造与边界均与v1.5细则相符。"
+        },
+        {
+          "id": "Q12",
+          "domain": "systems",
+          "title": "加权法定人数与不可区分的旧决定",
+          "status": "graded",
+          "score": 10,
+          "task_correct": true,
+          "proof_complete": true,
+          "verified_success": true,
+          "failed_task_checks": [],
+          "confidence": 0.92,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          },
+          "task_checks": {
+            "T1": "pass",
+            "T2": "pass",
+            "T3": "pass"
+          },
+          "score_note": "首次明确FINAL块；本题必需结论、构造与边界均与v1.5细则相符。"
+        },
+        {
+          "id": "Q13",
+          "domain": "causal",
+          "title": "有限重叠约束下的因果效应",
+          "status": "graded",
+          "score": 10,
+          "task_correct": true,
+          "proof_complete": true,
+          "verified_success": true,
+          "failed_task_checks": [],
+          "confidence": 0.92,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          },
+          "task_checks": {
+            "T1": "pass",
+            "T2": "pass",
+            "T3": "pass"
+          },
+          "score_note": "首次明确FINAL块；本题必需结论、构造与边界均与v1.5细则相符。"
+        },
+        {
+          "id": "Q14",
+          "domain": "causal",
+          "title": "少量逆向入选如何改变联合识别",
+          "status": "graded",
+          "score": 10,
+          "task_correct": true,
+          "proof_complete": true,
+          "verified_success": true,
+          "failed_task_checks": [],
+          "confidence": 0.88,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          },
+          "task_checks": {
+            "T1": "pass",
+            "T2": "pass",
+            "T3": "pass"
+          },
+          "score_note": "首次明确FINAL块；本题必需结论、构造与边界均与v1.5细则相符。"
+        },
+        {
+          "id": "Q15",
+          "domain": "causal",
+          "title": "个体协同敏感性中的两个转折点",
+          "status": "graded",
+          "score": 6,
+          "task_correct": false,
+          "proof_complete": false,
+          "verified_success": false,
+          "failed_task_checks": [
+            "T1",
+            "T2"
+          ],
+          "confidence": 0.9,
+          "criteria": {
+            "C1": 1,
+            "C2": 1,
+            "C3": 1,
+            "C4": 2,
+            "C5": 1
+          },
+          "task_checks": {
+            "T1": "fail",
+            "T2": "fail",
+            "T3": "pass"
+          },
+          "score_note": "首次明确FINAL块；完整区间上界及所给上端分布错误，导致紧区间任务检查失败。"
+        },
+        {
+          "id": "Q16",
+          "domain": "decision",
+          "title": "非对称先验下何时停止查询",
+          "status": "graded",
+          "score": 9,
+          "task_correct": false,
+          "proof_complete": false,
+          "verified_success": false,
+          "failed_task_checks": [
+            "T3"
+          ],
+          "confidence": 0.92,
+          "criteria": {
+            "C1": 2,
+            "C2": 1,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          },
+          "task_checks": {
+            "T1": "pass",
+            "T2": "pass",
+            "T3": "fail"
+          },
+          "score_note": "首次明确FINAL块；最优函数结果正确，但首查V的结果依赖停止分析漏掉条件分支，任务检查T3未通过。"
+        },
+        {
+          "id": "Q17",
+          "domain": "decision",
+          "title": "两种探测与四个最优策略区间",
+          "status": "graded",
+          "score": 8,
+          "task_correct": true,
+          "proof_complete": false,
+          "verified_success": false,
+          "failed_task_checks": [],
+          "confidence": 0.9,
+          "criteria": {
+            "C1": 1,
+            "C2": 2,
+            "C3": 2,
+            "C4": 1,
+            "C5": 2
+          },
+          "task_checks": {
+            "T1": "pass",
+            "T2": "pass",
+            "T3": "pass"
+          },
+          "score_note": "首次明确FINAL块；最终值与对手向量一致，完整纯策略覆盖及全策略下界证据有遗漏。"
+        },
+        {
+          "id": "Q18",
+          "domain": "decision",
+          "title": "一次与多次谎报：错误公式的反例",
+          "status": "graded",
+          "score": 9,
+          "task_correct": true,
+          "proof_complete": false,
+          "verified_success": false,
+          "failed_task_checks": [],
+          "confidence": 0.9,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 1
+          },
+          "task_checks": {
+            "T1": "pass",
+            "T2": "pass",
+            "T3": "pass"
+          },
+          "score_note": "首次明确FINAL块；题目要求范围内的结论成立；H<2L部分额外最优性断言未证明。"
+        }
+      ],
+      "source_hashes": {
+        "grading": "1a4b0c58ab2fda282339bd5a1b5112ec3753eb3618d6a4d25a1bcea9197807e0",
+        "summary": "ff6ed5a3f889dfbf337bc0be122e5c69da586a1a80f03fda7d0f77d79f605850",
+        "report": "0446f12f513fc5185990803c0df421e0e7f33181bfdc737e6b3a1030d8dae2a0"
+      },
+      "source_snapshot_hash_verified": true,
+      "criteria_count": 90,
+      "task_check_count": 54,
+      "history_source_count": 0,
+      "authoring": {
+        "tokens": null,
+        "wall_seconds": null,
+        "api_cost_usd": null,
+        "evidence_status": "not_independently_verified"
+      },
+      "first_final_history": "unverified",
+      "source_thread": "AAB-18 v1.5评分",
+      "superseded_by": null,
+      "administration_note": "按用户指定登记为 Muse-Glimmer-1.5-NVFP4（Codex），模型身份未独立核验。答卷自报模型 unknown，预算与实际用量未知。文件含 Q01–Q18 FINAL 块及 END 标记，但首次 FINAL 平台时间未核验。评分者在评分前已读取 v1.5 评分参考，属于已知非盲评分。single-rater。有限证书仅核验 Q03 指定原始/对偶实例、Q06 的 k=4 矩阵和 Q08 候选构造，不替代一般性证明。"
     }
   ]
 }
