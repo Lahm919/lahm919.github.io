@@ -547,5 +547,19 @@
   "source_thread": "AAB-18 v1.5评分",
   "superseded_by": null,
   "administration_note": "模型/平台标签沿用用户登记，身份未独立核验。答卷自报 run_id 为 Hy4_1224_WB，不能据此独立确认施测日期；评分日为 2026-12-14，实际施测日期未知。答卷称 agent-batched、逐题 FINAL；18个FINAL与文档END标记均可见，但没有独立提交历史。预算、实际用量及外部污染未核实。单评分者。",
-  "run_id": "Hy4_1224_WB"
+  "run_id": "Hy4_1224_WB",
+  "usage": {
+    "tokens": {
+      "value": 4899470,
+      "estimated": true
+    },
+    "tokens_per_second": {
+      "value": 100.2845184,
+      "estimated": true
+    },
+    "api_cost_usd": {
+      "value": 1.239188633,
+      "estimated": true
+    }
+  }
 }

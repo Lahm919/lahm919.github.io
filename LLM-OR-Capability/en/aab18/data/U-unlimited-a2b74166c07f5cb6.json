@@ -544,5 +544,19 @@
   "run_id": "Hy4-1224-WB-20261224-1829",
   "administration_note": "User-attributed model/platform; submission model_reported is unknown. The grading bundle files were created/updated on 2026-12-24, and the answer self-reports a 2026-12-24 run_id. The date is recorded as 2026-12-24; platform-side timestamps are unavailable.",
   "date_basis": "Grading bundle files are dated 2026-12-24 and the submission self-reports a run_id on 2026-12-24; platform-side execution logs are unavailable.",
+  "usage": {
+    "tokens": {
+      "value": 13017954,
+      "estimated": false
+    },
+    "tokens_per_second": {
+      "value": 86.03816085,
+      "estimated": true
+    },
+    "api_cost_usd": {
+      "value": 1.356938238,
+      "estimated": true
+    }
+  },
   "grading_evidence_zh": "../../../aab18/data/U-unlimited-a2b74166c07f5cb6.json#/grading_evidence"
 }

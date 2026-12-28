@@ -563,5 +563,19 @@
   },
   "first_final_history": "unverified",
   "source_thread": "AAB-18 v1.5 grading",
-  "superseded_by": null
+  "superseded_by": null,
+  "usage": {
+    "tokens": {
+      "value": 8226103,
+      "estimated": false
+    },
+    "tokens_per_second": {
+      "value": 104.41791962,
+      "estimated": true
+    },
+    "api_cost_usd": {
+      "value": 0.512674215,
+      "estimated": true
+    }
+  }
 }

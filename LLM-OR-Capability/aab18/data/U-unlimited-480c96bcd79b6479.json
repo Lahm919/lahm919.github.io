@@ -1436,5 +1436,19 @@
       }
     }
   ],
-  "date_basis": "Grading bundle files are dated 2026-12-24 and the submission self-reports a run_id on 2026-12-24; platform-side execution logs are unavailable."
+  "date_basis": "Grading bundle files are dated 2026-12-24 and the submission self-reports a run_id on 2026-12-24; platform-side execution logs are unavailable.",
+  "usage": {
+    "tokens": {
+      "value": 45795452,
+      "estimated": true
+    },
+    "tokens_per_second": {
+      "value": 119.83517893,
+      "estimated": true
+    },
+    "api_cost_usd": {
+      "value": 0.271580811,
+      "estimated": true
+    }
+  }
 }

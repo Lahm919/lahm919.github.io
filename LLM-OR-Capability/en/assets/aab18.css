@@ -21,11 +21,24 @@
 .aab-copy { margin: 0 1.15rem 1.1rem; max-width: 80ch; }
 .aab-copy p + p { margin-top: .85rem; }
 .aab-toolbar { margin-top: 1rem; }
+.aab-landing { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-block: 1rem; align-items: start; }
+.aab-landing th small { font-size: .8rem; }
+.aab-usage-button { border: 1px solid var(--line); border-radius: .4rem; background: var(--soft); color: var(--brand-strong); padding: .25rem .5rem; cursor: pointer; font: inherit; }
+.aab-usage-button:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+.aab-usage { padding: .85rem; width: min(20rem, calc(100vw - 1rem)); color: var(--ink); background: var(--paper); border: 1px solid var(--line); border-radius: .55rem; white-space: normal; }
+.aab-usage dl { margin: 0; }
+.aab-usage dl div { display: flex; justify-content: space-between; gap: .75rem; margin: .25rem 0; }
+.aab-usage dd { margin: 0; text-align: end; font-variant-numeric: tabular-nums; }
+.aab-usage p { margin: .5rem 0 0; color: var(--muted); font-size: .82rem; }
+@supports (position-area: bottom span-left) {
+  .aab-usage { inset: auto; margin: .25rem 0; position-area: bottom span-left; position-try-fallbacks: flip-block, flip-inline; }
+}
 @media (max-width: 1050px) {
   .aab-detail-grid, [data-site="aab18"] .board-layout { grid-template-columns: 1fr; }
   [data-site="aab18"] .board-profile { position: static; max-width: 650px; width: 100%; justify-self: center; }
 }
 @media (max-width: 640px) {
+  .aab-landing { grid-template-columns: 1fr; }
   .aab-domain-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; margin-inline: .7rem; }
   .aab-domain-card { padding: .75rem; }
   .aab-toolbar nav { width: 100%; }

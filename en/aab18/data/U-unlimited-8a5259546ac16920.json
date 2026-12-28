@@ -548,5 +548,19 @@
   "first_final_history": "unverified",
   "source_thread": "AAB-18 v1.5 Unlimited grading",
   "superseded_by": null,
-  "date_basis": "Previously published as a grading date and linked to source hashes; original local grading report was not located in this audit, so the date could not be independently rechecked."
+  "date_basis": "Previously published as a grading date and linked to source hashes; original local grading report was not located in this audit, so the date could not be independently rechecked.",
+  "usage": {
+    "tokens": {
+      "value": 81734230,
+      "estimated": false
+    },
+    "tokens_per_second": {
+      "value": 144.22115122,
+      "estimated": true
+    },
+    "api_cost_usd": {
+      "value": 2.47082496,
+      "estimated": true
+    }
+  }
 }

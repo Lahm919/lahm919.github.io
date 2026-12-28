@@ -552,5 +552,19 @@
   },
   "first_final_history": "unverified",
   "source_thread": "AAB-18 v1.5 Unlimited评分",
-  "superseded_by": null
+  "superseded_by": null,
+  "usage": {
+    "tokens": {
+      "value": 15559976,
+      "estimated": true
+    },
+    "tokens_per_second": {
+      "value": 22.35052744,
+      "estimated": true
+    },
+    "api_cost_usd": {
+      "value": 1.078379298,
+      "estimated": true
+    }
+  }
 }

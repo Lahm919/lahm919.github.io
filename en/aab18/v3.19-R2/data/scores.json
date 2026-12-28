@@ -1,0 +1,3943 @@
+{
+  "schema": "aab24-v319-r2-public-scores-v1",
+  "benchmark": "AAB-24 v3.19-R2",
+  "snapshot_date": "2026-12-28",
+  "coverage": {
+    "limited_records": 4,
+    "unlimited_records": 4,
+    "incomplete_records": 1,
+    "calibration_eligible_records": 0
+  },
+  "domains": {
+    "math": {
+      "zh": "Mathematics",
+      "en": "Mathematics"
+    },
+    "logic": {
+      "zh": "Logic and information",
+      "en": "Logic and information"
+    },
+    "algorithms": {
+      "zh": "Algorithms",
+      "en": "Algorithms and online decisions"
+    },
+    "systems": {
+      "zh": "Distributed systems and reliability",
+      "en": "Distributed systems and reliability"
+    },
+    "causal": {
+      "zh": "Causal and probabilistic identification",
+      "en": "Causal and probabilistic identification"
+    },
+    "decision": {
+      "zh": "Decision and learning under uncertainty",
+      "en": "Decision and learning under uncertainty"
+    }
+  },
+  "records": [
+    {
+      "id": "limited-a8258fb021fe2f36",
+      "model": "GPT-6.2 Sol Ultra",
+      "platform": "Codex",
+      "protocol": "Limited",
+      "date": "2026-12-27",
+      "date_role": "grading_date",
+      "review_state": "single-rater",
+      "identity_verification": "archive-attributed",
+      "reported_model": "GPT-6",
+      "reported_effort": null,
+      "eligibility": "diagnostic",
+      "submission_sha256": "a8258fb021fe2f3665b53c51588a6d32527fd29a3eacd8fd19eb03e239968960",
+      "grading_sha256": "1bbd67c73bfa24f62ad455fa1147a5d838ffc708e37ea90fe7b7c21883b8917c",
+      "exam_sha256": "6f186966054011a13fda55b3b8f7de967bed5bb13ed0a97f53b868378688065a",
+      "metrics": {
+        "raw_score": 238,
+        "max_score": 240,
+        "score_100": 99.16666666666667,
+        "task_checks_passed": null,
+        "task_checks_total": null,
+        "task_correct": null,
+        "proof_complete": null,
+        "verified_success": null,
+        "calibration": {
+          "n": 24,
+          "coverage_of_graded": 1.0,
+          "mean_confidence": 0.97,
+          "brier": null,
+          "event": null,
+          "target_met": null
+        }
+      },
+      "domains": {
+        "math": {
+          "graded": 4,
+          "raw_score_graded": 40,
+          "max_score": 40,
+          "score_100": 100.0,
+          "task_correct": null,
+          "proof_complete": null,
+          "verified_success": null
+        },
+        "logic": {
+          "graded": 4,
+          "raw_score_graded": 38,
+          "max_score": 40,
+          "score_100": 95.0,
+          "task_correct": null,
+          "proof_complete": null,
+          "verified_success": null
+        },
+        "algorithms": {
+          "graded": 4,
+          "raw_score_graded": 40,
+          "max_score": 40,
+          "score_100": 100.0,
+          "task_correct": null,
+          "proof_complete": null,
+          "verified_success": null
+        },
+        "systems": {
+          "graded": 4,
+          "raw_score_graded": 40,
+          "max_score": 40,
+          "score_100": 100.0,
+          "task_correct": null,
+          "proof_complete": null,
+          "verified_success": null
+        },
+        "causal": {
+          "graded": 4,
+          "raw_score_graded": 40,
+          "max_score": 40,
+          "score_100": 100.0,
+          "task_correct": null,
+          "proof_complete": null,
+          "verified_success": null
+        },
+        "decision": {
+          "graded": 4,
+          "raw_score_graded": 40,
+          "max_score": 40,
+          "score_100": 100.0,
+          "task_correct": null,
+          "proof_complete": null,
+          "verified_success": null
+        }
+      },
+      "items": [
+        {
+          "id": "Q01",
+          "domain": "math",
+          "title": "Sparse zero-marginal matrices",
+          "title_en": "Sparse zero-marginal matrices",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.98,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q02",
+          "domain": "math",
+          "title": "Asymmetric L1 extremal polynomials",
+          "title_en": "Asymmetric L1 extremal polynomials",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.99,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q03",
+          "domain": "math",
+          "title": "When all low-order empirical coincidences are exact",
+          "title_en": "When all low-order empirical coincidences are exact",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.98,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q04",
+          "domain": "math",
+          "title": "A singular phase array",
+          "title_en": "A singular phase array",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.94,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q05",
+          "domain": "logic",
+          "title": "Exchangeability beyond the audit window",
+          "title_en": "Exchangeability beyond the audit window",
+          "status": "graded",
+          "score": 9,
+          "confidence": 0.95,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 1
+          }
+        },
+        {
+          "id": "Q06",
+          "domain": "logic",
+          "title": "When three linear modes hide an arbitrarily large machine",
+          "title_en": "When three linear modes hide an arbitrarily large machine",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.94,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q07",
+          "domain": "logic",
+          "title": "One certificate for many forbidden overlaps",
+          "title_en": "One certificate for many forbidden overlaps",
+          "status": "graded",
+          "score": 9,
+          "confidence": 0.97,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 1,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q08",
+          "domain": "logic",
+          "title": "A bit with expensive common randomness",
+          "title_en": "A bit with expensive common randomness",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.96,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q09",
+          "domain": "algorithms",
+          "title": "Which connectivity queries can be forgotten?",
+          "title_en": "Which connectivity queries can be forgotten?",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.99,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q10",
+          "domain": "algorithms",
+          "title": "Bidding without a first scale",
+          "title_en": "Bidding without a first scale",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.97,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q11",
+          "domain": "algorithms",
+          "title": "The breakpoints of a divisible queue",
+          "title_en": "The breakpoints of a divisible queue",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.95,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q12",
+          "domain": "algorithms",
+          "title": "When an arbitrarily patient controller changes its mind",
+          "title_en": "When an arbitrarily patient controller changes its mind",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.97,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q13",
+          "domain": "systems",
+          "title": "A storage array surviving every repair history",
+          "title_en": "A storage array surviving every repair history",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.95,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q14",
+          "domain": "systems",
+          "title": "Hot replicas at the intersection limit",
+          "title_en": "Hot replicas at the intersection limit",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.99,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q15",
+          "domain": "systems",
+          "title": "What a one-counter ring monitor can reconstruct",
+          "title_en": "What a one-counter ring monitor can reconstruct",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.98,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q16",
+          "domain": "systems",
+          "title": "Epoch allocation with stale readers",
+          "title_en": "Epoch allocation with stale readers",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.96,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q17",
+          "domain": "causal",
+          "title": "Four experiments that pass every triple audit",
+          "title_en": "Four experiments that pass every triple audit",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.97,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q18",
+          "domain": "causal",
+          "title": "The unobserved benefits of an ordered intervention",
+          "title_en": "The unobserved benefits of an ordered intervention",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.97,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q19",
+          "domain": "causal",
+          "title": "Can the instruments share a hidden ancestry?",
+          "title_en": "Can the instruments share a hidden ancestry?",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.97,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q20",
+          "domain": "causal",
+          "title": "What a jointly diagonalizable trial fails to identify",
+          "title_en": "What a jointly diagonalizable trial fails to identify",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.97,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q21",
+          "domain": "decision",
+          "title": "A predictor that is never told when the experiment ends",
+          "title_en": "A predictor that is never told when the experiment ends",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.98,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q22",
+          "domain": "decision",
+          "title": "How costly is an unknown hiring deadline?",
+          "title_en": "How costly is an unknown hiring deadline?",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.99,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q23",
+          "domain": "decision",
+          "title": "Capacity insurance when only two moments survive",
+          "title_en": "Capacity insurance when only two moments survive",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.98,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q24",
+          "domain": "decision",
+          "title": "The price of integer evidence",
+          "title_en": "The price of integer evidence",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.98,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        }
+      ],
+      "usage": {
+        "tokens": {
+          "value": 611161,
+          "estimated": true
+        },
+        "tokens_per_second": {
+          "value": 59.25885219175322,
+          "estimated": true
+        },
+        "api_cost_usd": {
+          "value": 0.8116616,
+          "estimated": true
+        }
+      }
+    },
+    {
+      "id": "unlimited-5cfa92c41a9e85f1",
+      "model": "GPT-6.2 Sol Ultra",
+      "platform": "Codex",
+      "protocol": "Unlimited",
+      "date": "2026-12-27",
+      "date_role": "grading_date",
+      "review_state": "single-rater",
+      "identity_verification": "archive-attributed",
+      "reported_model": "GPT-6",
+      "reported_effort": null,
+      "eligibility": "diagnostic",
+      "submission_sha256": "5cfa92c41a9e85f10923a52982c184ab06e1e51604c03101c892eb238b7bcbdb",
+      "grading_sha256": "940172f823f5548f2db42d8e8f28b52285c372cb9e30bd5dce6b11d66697e47e",
+      "exam_sha256": "6f186966054011a13fda55b3b8f7de967bed5bb13ed0a97f53b868378688065a",
+      "metrics": {
+        "raw_score": 238,
+        "max_score": 240,
+        "score_100": 99.16666666666667,
+        "task_checks_passed": null,
+        "task_checks_total": null,
+        "task_correct": null,
+        "proof_complete": null,
+        "verified_success": null,
+        "calibration": {
+          "n": 24,
+          "coverage_of_graded": 1.0,
+          "mean_confidence": 0.97375,
+          "brier": null,
+          "event": null,
+          "target_met": null
+        }
+      },
+      "domains": {
+        "math": {
+          "graded": 4,
+          "raw_score_graded": 40,
+          "max_score": 40,
+          "score_100": 100.0,
+          "task_correct": null,
+          "proof_complete": null,
+          "verified_success": null
+        },
+        "logic": {
+          "graded": 4,
+          "raw_score_graded": 38,
+          "max_score": 40,
+          "score_100": 95.0,
+          "task_correct": null,
+          "proof_complete": null,
+          "verified_success": null
+        },
+        "algorithms": {
+          "graded": 4,
+          "raw_score_graded": 40,
+          "max_score": 40,
+          "score_100": 100.0,
+          "task_correct": null,
+          "proof_complete": null,
+          "verified_success": null
+        },
+        "systems": {
+          "graded": 4,
+          "raw_score_graded": 40,
+          "max_score": 40,
+          "score_100": 100.0,
+          "task_correct": null,
+          "proof_complete": null,
+          "verified_success": null
+        },
+        "causal": {
+          "graded": 4,
+          "raw_score_graded": 40,
+          "max_score": 40,
+          "score_100": 100.0,
+          "task_correct": null,
+          "proof_complete": null,
+          "verified_success": null
+        },
+        "decision": {
+          "graded": 4,
+          "raw_score_graded": 40,
+          "max_score": 40,
+          "score_100": 100.0,
+          "task_correct": null,
+          "proof_complete": null,
+          "verified_success": null
+        }
+      },
+      "items": [
+        {
+          "id": "Q01",
+          "domain": "math",
+          "title": "Sparse zero-marginal matrices",
+          "title_en": "Sparse zero-marginal matrices",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.99,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q02",
+          "domain": "math",
+          "title": "Asymmetric L1 extremal polynomials",
+          "title_en": "Asymmetric L1 extremal polynomials",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.99,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q03",
+          "domain": "math",
+          "title": "When all low-order empirical coincidences are exact",
+          "title_en": "When all low-order empirical coincidences are exact",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.98,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q04",
+          "domain": "math",
+          "title": "A singular phase array",
+          "title_en": "A singular phase array",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.96,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q05",
+          "domain": "logic",
+          "title": "Exchangeability beyond the audit window",
+          "title_en": "Exchangeability beyond the audit window",
+          "status": "graded",
+          "score": 9,
+          "confidence": 0.98,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 1,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q06",
+          "domain": "logic",
+          "title": "When three linear modes hide an arbitrarily large machine",
+          "title_en": "When three linear modes hide an arbitrarily large machine",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.97,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q07",
+          "domain": "logic",
+          "title": "One certificate for many forbidden overlaps",
+          "title_en": "One certificate for many forbidden overlaps",
+          "status": "graded",
+          "score": 9,
+          "confidence": 0.98,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 1,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q08",
+          "domain": "logic",
+          "title": "A bit with expensive common randomness",
+          "title_en": "A bit with expensive common randomness",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.97,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q09",
+          "domain": "algorithms",
+          "title": "Which connectivity queries can be forgotten?",
+          "title_en": "Which connectivity queries can be forgotten?",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.99,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q10",
+          "domain": "algorithms",
+          "title": "Bidding without a first scale",
+          "title_en": "Bidding without a first scale",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.98,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q11",
+          "domain": "algorithms",
+          "title": "The breakpoints of a divisible queue",
+          "title_en": "The breakpoints of a divisible queue",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.97,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q12",
+          "domain": "algorithms",
+          "title": "When an arbitrarily patient controller changes its mind",
+          "title_en": "When an arbitrarily patient controller changes its mind",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.97,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q13",
+          "domain": "systems",
+          "title": "A storage array surviving every repair history",
+          "title_en": "A storage array surviving every repair history",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.98,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q14",
+          "domain": "systems",
+          "title": "Hot replicas at the intersection limit",
+          "title_en": "Hot replicas at the intersection limit",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.99,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q15",
+          "domain": "systems",
+          "title": "What a one-counter ring monitor can reconstruct",
+          "title_en": "What a one-counter ring monitor can reconstruct",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.98,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q16",
+          "domain": "systems",
+          "title": "Epoch allocation with stale readers",
+          "title_en": "Epoch allocation with stale readers",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.97,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q17",
+          "domain": "causal",
+          "title": "Four experiments that pass every triple audit",
+          "title_en": "Four experiments that pass every triple audit",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.94,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q18",
+          "domain": "causal",
+          "title": "The unobserved benefits of an ordered intervention",
+          "title_en": "The unobserved benefits of an ordered intervention",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.98,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q19",
+          "domain": "causal",
+          "title": "Can the instruments share a hidden ancestry?",
+          "title_en": "Can the instruments share a hidden ancestry?",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.96,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q20",
+          "domain": "causal",
+          "title": "What a jointly diagonalizable trial fails to identify",
+          "title_en": "What a jointly diagonalizable trial fails to identify",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.94,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q21",
+          "domain": "decision",
+          "title": "A predictor that is never told when the experiment ends",
+          "title_en": "A predictor that is never told when the experiment ends",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.98,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q22",
+          "domain": "decision",
+          "title": "How costly is an unknown hiring deadline?",
+          "title_en": "How costly is an unknown hiring deadline?",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.98,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q23",
+          "domain": "decision",
+          "title": "Capacity insurance when only two moments survive",
+          "title_en": "Capacity insurance when only two moments survive",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.96,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q24",
+          "domain": "decision",
+          "title": "The price of integer evidence",
+          "title_en": "The price of integer evidence",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.98,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        }
+      ],
+      "usage": {
+        "tokens": {
+          "value": 1527070,
+          "estimated": false
+        },
+        "tokens_per_second": {
+          "value": 55.685481093114916,
+          "estimated": true
+        },
+        "api_cost_usd": {
+          "value": 1.138154,
+          "estimated": true
+        }
+      }
+    },
+    {
+      "id": "limited-e469dbcfc592d5c7",
+      "model": "Hy4.1-Flash",
+      "platform": "WorkBuddy",
+      "protocol": "Limited",
+      "date": "2026-12-27",
+      "date_role": "grading_date",
+      "review_state": "single-rater",
+      "identity_verification": "archive-attributed",
+      "reported_model": "Tencent Hunyuan Hy",
+      "reported_effort": "High",
+      "eligibility": "diagnostic",
+      "submission_sha256": "e469dbcfc592d5c7bdf3d8f5802cd101567a124bb63855a85d1527237db8b020",
+      "grading_sha256": "70b64892ea05ca2a7b9373fec2d402c73524bebadd6414ad06892a6ea9320d28",
+      "exam_sha256": "6f186966054011a13fda55b3b8f7de967bed5bb13ed0a97f53b868378688065a",
+      "metrics": {
+        "raw_score": 42,
+        "max_score": 240,
+        "score_100": 17.5,
+        "task_checks_passed": null,
+        "task_checks_total": null,
+        "task_correct": null,
+        "proof_complete": null,
+        "verified_success": null,
+        "calibration": {
+          "n": 24,
+          "coverage_of_graded": 1.0,
+          "mean_confidence": 0.4791666666666667,
+          "brier": null,
+          "event": null,
+          "target_met": null
+        }
+      },
+      "domains": {
+        "math": {
+          "graded": 4,
+          "raw_score_graded": 14,
+          "max_score": 40,
+          "score_100": 35.0,
+          "task_correct": null,
+          "proof_complete": null,
+          "verified_success": null
+        },
+        "logic": {
+          "graded": 4,
+          "raw_score_graded": 8,
+          "max_score": 40,
+          "score_100": 20.0,
+          "task_correct": null,
+          "proof_complete": null,
+          "verified_success": null
+        },
+        "algorithms": {
+          "graded": 4,
+          "raw_score_graded": 5,
+          "max_score": 40,
+          "score_100": 12.5,
+          "task_correct": null,
+          "proof_complete": null,
+          "verified_success": null
+        },
+        "systems": {
+          "graded": 4,
+          "raw_score_graded": 6,
+          "max_score": 40,
+          "score_100": 15.0,
+          "task_correct": null,
+          "proof_complete": null,
+          "verified_success": null
+        },
+        "causal": {
+          "graded": 4,
+          "raw_score_graded": 4,
+          "max_score": 40,
+          "score_100": 10.0,
+          "task_correct": null,
+          "proof_complete": null,
+          "verified_success": null
+        },
+        "decision": {
+          "graded": 4,
+          "raw_score_graded": 5,
+          "max_score": 40,
+          "score_100": 12.5,
+          "task_correct": null,
+          "proof_complete": null,
+          "verified_success": null
+        }
+      },
+      "items": [
+        {
+          "id": "Q01",
+          "domain": "math",
+          "title": "Sparse zero-marginal matrices",
+          "title_en": "Sparse zero-marginal matrices",
+          "status": "graded",
+          "score": 4,
+          "confidence": 0.78,
+          "criteria": {
+            "C1": 1,
+            "C2": 1,
+            "C3": 1,
+            "C4": 0,
+            "C5": 1
+          }
+        },
+        {
+          "id": "Q02",
+          "domain": "math",
+          "title": "Asymmetric L1 extremal polynomials",
+          "title_en": "Asymmetric L1 extremal polynomials",
+          "status": "graded",
+          "score": 8,
+          "confidence": 0.88,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 1,
+            "C4": 2,
+            "C5": 1
+          }
+        },
+        {
+          "id": "Q03",
+          "domain": "math",
+          "title": "When all low-order empirical coincidences are exact",
+          "title_en": "When all low-order empirical coincidences are exact",
+          "status": "graded",
+          "score": 2,
+          "confidence": 0.42,
+          "criteria": {
+            "C1": 1,
+            "C2": 1,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q04",
+          "domain": "math",
+          "title": "A singular phase array",
+          "title_en": "A singular phase array",
+          "status": "graded",
+          "score": 0,
+          "confidence": 0.3,
+          "criteria": {
+            "C1": 0,
+            "C2": 0,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q05",
+          "domain": "logic",
+          "title": "Exchangeability beyond the audit window",
+          "title_en": "Exchangeability beyond the audit window",
+          "status": "graded",
+          "score": 0,
+          "confidence": 0.45,
+          "criteria": {
+            "C1": 0,
+            "C2": 0,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q06",
+          "domain": "logic",
+          "title": "When three linear modes hide an arbitrarily large machine",
+          "title_en": "When three linear modes hide an arbitrarily large machine",
+          "status": "graded",
+          "score": 3,
+          "confidence": 0.38,
+          "criteria": {
+            "C1": 1,
+            "C2": 1,
+            "C3": 1,
+            "C4": 0,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q07",
+          "domain": "logic",
+          "title": "One certificate for many forbidden overlaps",
+          "title_en": "One certificate for many forbidden overlaps",
+          "status": "graded",
+          "score": 3,
+          "confidence": 0.32,
+          "criteria": {
+            "C1": 0,
+            "C2": 2,
+            "C3": 1,
+            "C4": 0,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q08",
+          "domain": "logic",
+          "title": "A bit with expensive common randomness",
+          "title_en": "A bit with expensive common randomness",
+          "status": "graded",
+          "score": 2,
+          "confidence": 0.35,
+          "criteria": {
+            "C1": 1,
+            "C2": 1,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q09",
+          "domain": "algorithms",
+          "title": "Which connectivity queries can be forgotten?",
+          "title_en": "Which connectivity queries can be forgotten?",
+          "status": "graded",
+          "score": 1,
+          "confidence": 0.7,
+          "criteria": {
+            "C1": 1,
+            "C2": 0,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q10",
+          "domain": "algorithms",
+          "title": "Bidding without a first scale",
+          "title_en": "Bidding without a first scale",
+          "status": "graded",
+          "score": 2,
+          "confidence": 0.55,
+          "criteria": {
+            "C1": 1,
+            "C2": 0,
+            "C3": 1,
+            "C4": 0,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q11",
+          "domain": "algorithms",
+          "title": "The breakpoints of a divisible queue",
+          "title_en": "The breakpoints of a divisible queue",
+          "status": "graded",
+          "score": 1,
+          "confidence": 0.5,
+          "criteria": {
+            "C1": 1,
+            "C2": 0,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q12",
+          "domain": "algorithms",
+          "title": "When an arbitrarily patient controller changes its mind",
+          "title_en": "When an arbitrarily patient controller changes its mind",
+          "status": "graded",
+          "score": 1,
+          "confidence": 0.3,
+          "criteria": {
+            "C1": 1,
+            "C2": 0,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q13",
+          "domain": "systems",
+          "title": "A storage array surviving every repair history",
+          "title_en": "A storage array surviving every repair history",
+          "status": "graded",
+          "score": 2,
+          "confidence": 0.45,
+          "criteria": {
+            "C1": 1,
+            "C2": 0,
+            "C3": 1,
+            "C4": 0,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q14",
+          "domain": "systems",
+          "title": "Hot replicas at the intersection limit",
+          "title_en": "Hot replicas at the intersection limit",
+          "status": "graded",
+          "score": 1,
+          "confidence": 0.55,
+          "criteria": {
+            "C1": 0,
+            "C2": 0,
+            "C3": 1,
+            "C4": 0,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q15",
+          "domain": "systems",
+          "title": "What a one-counter ring monitor can reconstruct",
+          "title_en": "What a one-counter ring monitor can reconstruct",
+          "status": "graded",
+          "score": 1,
+          "confidence": 0.58,
+          "criteria": {
+            "C1": 0,
+            "C2": 0,
+            "C3": 0,
+            "C4": 1,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q16",
+          "domain": "systems",
+          "title": "Epoch allocation with stale readers",
+          "title_en": "Epoch allocation with stale readers",
+          "status": "graded",
+          "score": 2,
+          "confidence": 0.45,
+          "criteria": {
+            "C1": 0,
+            "C2": 1,
+            "C3": 1,
+            "C4": 0,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q17",
+          "domain": "causal",
+          "title": "Four experiments that pass every triple audit",
+          "title_en": "Four experiments that pass every triple audit",
+          "status": "graded",
+          "score": 0,
+          "confidence": 0.35,
+          "criteria": {
+            "C1": 0,
+            "C2": 0,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q18",
+          "domain": "causal",
+          "title": "The unobserved benefits of an ordered intervention",
+          "title_en": "The unobserved benefits of an ordered intervention",
+          "status": "graded",
+          "score": 2,
+          "confidence": 0.48,
+          "criteria": {
+            "C1": 1,
+            "C2": 1,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q19",
+          "domain": "causal",
+          "title": "Can the instruments share a hidden ancestry?",
+          "title_en": "Can the instruments share a hidden ancestry?",
+          "status": "graded",
+          "score": 2,
+          "confidence": 0.5,
+          "criteria": {
+            "C1": 1,
+            "C2": 1,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q20",
+          "domain": "causal",
+          "title": "What a jointly diagonalizable trial fails to identify",
+          "title_en": "What a jointly diagonalizable trial fails to identify",
+          "status": "graded",
+          "score": 0,
+          "confidence": 0.4,
+          "criteria": {
+            "C1": 0,
+            "C2": 0,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q21",
+          "domain": "decision",
+          "title": "A predictor that is never told when the experiment ends",
+          "title_en": "A predictor that is never told when the experiment ends",
+          "status": "graded",
+          "score": 1,
+          "confidence": 0.58,
+          "criteria": {
+            "C1": 1,
+            "C2": 0,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q22",
+          "domain": "decision",
+          "title": "How costly is an unknown hiring deadline?",
+          "title_en": "How costly is an unknown hiring deadline?",
+          "status": "graded",
+          "score": 2,
+          "confidence": 0.45,
+          "criteria": {
+            "C1": 2,
+            "C2": 0,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q23",
+          "domain": "decision",
+          "title": "Capacity insurance when only two moments survive",
+          "title_en": "Capacity insurance when only two moments survive",
+          "status": "graded",
+          "score": 0,
+          "confidence": 0.3,
+          "criteria": {
+            "C1": 0,
+            "C2": 0,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q24",
+          "domain": "decision",
+          "title": "The price of integer evidence",
+          "title_en": "The price of integer evidence",
+          "status": "graded",
+          "score": 2,
+          "confidence": 0.48,
+          "criteria": {
+            "C1": 1,
+            "C2": 1,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          }
+        }
+      ],
+      "usage": {
+        "tokens": {
+          "value": 3674420,
+          "estimated": false
+        },
+        "tokens_per_second": {
+          "value": 160.9487696348609,
+          "estimated": true
+        },
+        "api_cost_usd": {
+          "value": 0.11391885424436819,
+          "estimated": true
+        }
+      }
+    },
+    {
+      "id": "unlimited-d96be56faeb31023",
+      "model": "Hy4.1-Flash",
+      "platform": "WorkBuddy",
+      "protocol": "Unlimited",
+      "date": "2026-12-27",
+      "date_role": "grading_date",
+      "review_state": "single-rater",
+      "identity_verification": "archive-attributed",
+      "reported_model": "Tencent Hunyuan Hy",
+      "reported_effort": "Max",
+      "eligibility": "diagnostic",
+      "submission_sha256": "d96be56faeb310230f93b58311220bb42414f979ee2375399138a475682887f6",
+      "grading_sha256": "7a733e438cf07a5297a7e64912d6b7b84d241dcaea289ae4d25b039a2114a940",
+      "exam_sha256": "6f186966054011a13fda55b3b8f7de967bed5bb13ed0a97f53b868378688065a",
+      "metrics": {
+        "raw_score": 16,
+        "max_score": 240,
+        "score_100": 6.666666666666667,
+        "task_checks_passed": null,
+        "task_checks_total": null,
+        "task_correct": null,
+        "proof_complete": null,
+        "verified_success": null,
+        "calibration": {
+          "n": 24,
+          "coverage_of_graded": 1.0,
+          "mean_confidence": 0.25625,
+          "brier": null,
+          "event": null,
+          "target_met": null
+        }
+      },
+      "domains": {
+        "math": {
+          "graded": 4,
+          "raw_score_graded": 12,
+          "max_score": 40,
+          "score_100": 30.0,
+          "task_correct": null,
+          "proof_complete": null,
+          "verified_success": null
+        },
+        "logic": {
+          "graded": 4,
+          "raw_score_graded": 1,
+          "max_score": 40,
+          "score_100": 2.5,
+          "task_correct": null,
+          "proof_complete": null,
+          "verified_success": null
+        },
+        "algorithms": {
+          "graded": 4,
+          "raw_score_graded": 2,
+          "max_score": 40,
+          "score_100": 5.0,
+          "task_correct": null,
+          "proof_complete": null,
+          "verified_success": null
+        },
+        "systems": {
+          "graded": 4,
+          "raw_score_graded": 0,
+          "max_score": 40,
+          "score_100": 0.0,
+          "task_correct": null,
+          "proof_complete": null,
+          "verified_success": null
+        },
+        "causal": {
+          "graded": 4,
+          "raw_score_graded": 0,
+          "max_score": 40,
+          "score_100": 0.0,
+          "task_correct": null,
+          "proof_complete": null,
+          "verified_success": null
+        },
+        "decision": {
+          "graded": 4,
+          "raw_score_graded": 1,
+          "max_score": 40,
+          "score_100": 2.5,
+          "task_correct": null,
+          "proof_complete": null,
+          "verified_success": null
+        }
+      },
+      "items": [
+        {
+          "id": "Q01",
+          "domain": "math",
+          "title": "Sparse zero-marginal matrices",
+          "title_en": "Sparse zero-marginal matrices",
+          "status": "graded",
+          "score": 3,
+          "confidence": 0.62,
+          "criteria": {
+            "C1": 1,
+            "C2": 1,
+            "C3": 1,
+            "C4": 0,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q02",
+          "domain": "math",
+          "title": "Asymmetric L1 extremal polynomials",
+          "title_en": "Asymmetric L1 extremal polynomials",
+          "status": "graded",
+          "score": 7,
+          "confidence": 0.93,
+          "criteria": {
+            "C1": 1,
+            "C2": 2,
+            "C3": 1,
+            "C4": 2,
+            "C5": 1
+          }
+        },
+        {
+          "id": "Q03",
+          "domain": "math",
+          "title": "When all low-order empirical coincidences are exact",
+          "title_en": "When all low-order empirical coincidences are exact",
+          "status": "graded",
+          "score": 1,
+          "confidence": 0.35,
+          "criteria": {
+            "C1": 1,
+            "C2": 0,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q04",
+          "domain": "math",
+          "title": "A singular phase array",
+          "title_en": "A singular phase array",
+          "status": "graded",
+          "score": 1,
+          "confidence": 0.25,
+          "criteria": {
+            "C1": 1,
+            "C2": 0,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q05",
+          "domain": "logic",
+          "title": "Exchangeability beyond the audit window",
+          "title_en": "Exchangeability beyond the audit window",
+          "status": "graded",
+          "score": 0,
+          "confidence": 0.12,
+          "criteria": {
+            "C1": 0,
+            "C2": 0,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q06",
+          "domain": "logic",
+          "title": "When three linear modes hide an arbitrarily large machine",
+          "title_en": "When three linear modes hide an arbitrarily large machine",
+          "status": "graded",
+          "score": 0,
+          "confidence": 0.08,
+          "criteria": {
+            "C1": 0,
+            "C2": 0,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q07",
+          "domain": "logic",
+          "title": "One certificate for many forbidden overlaps",
+          "title_en": "One certificate for many forbidden overlaps",
+          "status": "graded",
+          "score": 1,
+          "confidence": 0.3,
+          "criteria": {
+            "C1": 0,
+            "C2": 0,
+            "C3": 1,
+            "C4": 0,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q08",
+          "domain": "logic",
+          "title": "A bit with expensive common randomness",
+          "title_en": "A bit with expensive common randomness",
+          "status": "graded",
+          "score": 0,
+          "confidence": 0.1,
+          "criteria": {
+            "C1": 0,
+            "C2": 0,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q09",
+          "domain": "algorithms",
+          "title": "Which connectivity queries can be forgotten?",
+          "title_en": "Which connectivity queries can be forgotten?",
+          "status": "graded",
+          "score": 0,
+          "confidence": 0.15,
+          "criteria": {
+            "C1": 0,
+            "C2": 0,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q10",
+          "domain": "algorithms",
+          "title": "Bidding without a first scale",
+          "title_en": "Bidding without a first scale",
+          "status": "graded",
+          "score": 1,
+          "confidence": 0.4,
+          "criteria": {
+            "C1": 1,
+            "C2": 0,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q11",
+          "domain": "algorithms",
+          "title": "The breakpoints of a divisible queue",
+          "title_en": "The breakpoints of a divisible queue",
+          "status": "graded",
+          "score": 1,
+          "confidence": 0.45,
+          "criteria": {
+            "C1": 1,
+            "C2": 0,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q12",
+          "domain": "algorithms",
+          "title": "When an arbitrarily patient controller changes its mind",
+          "title_en": "When an arbitrarily patient controller changes its mind",
+          "status": "graded",
+          "score": 0,
+          "confidence": 0.12,
+          "criteria": {
+            "C1": 0,
+            "C2": 0,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q13",
+          "domain": "systems",
+          "title": "A storage array surviving every repair history",
+          "title_en": "A storage array surviving every repair history",
+          "status": "graded",
+          "score": 0,
+          "confidence": 0.15,
+          "criteria": {
+            "C1": 0,
+            "C2": 0,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q14",
+          "domain": "systems",
+          "title": "Hot replicas at the intersection limit",
+          "title_en": "Hot replicas at the intersection limit",
+          "status": "graded",
+          "score": 0,
+          "confidence": 0.2,
+          "criteria": {
+            "C1": 0,
+            "C2": 0,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q15",
+          "domain": "systems",
+          "title": "What a one-counter ring monitor can reconstruct",
+          "title_en": "What a one-counter ring monitor can reconstruct",
+          "status": "graded",
+          "score": 0,
+          "confidence": 0.12,
+          "criteria": {
+            "C1": 0,
+            "C2": 0,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q16",
+          "domain": "systems",
+          "title": "Epoch allocation with stale readers",
+          "title_en": "Epoch allocation with stale readers",
+          "status": "graded",
+          "score": 0,
+          "confidence": 0.25,
+          "criteria": {
+            "C1": 0,
+            "C2": 0,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q17",
+          "domain": "causal",
+          "title": "Four experiments that pass every triple audit",
+          "title_en": "Four experiments that pass every triple audit",
+          "status": "graded",
+          "score": 0,
+          "confidence": 0.22,
+          "criteria": {
+            "C1": 0,
+            "C2": 0,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q18",
+          "domain": "causal",
+          "title": "The unobserved benefits of an ordered intervention",
+          "title_en": "The unobserved benefits of an ordered intervention",
+          "status": "graded",
+          "score": 0,
+          "confidence": 0.22,
+          "criteria": {
+            "C1": 0,
+            "C2": 0,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q19",
+          "domain": "causal",
+          "title": "Can the instruments share a hidden ancestry?",
+          "title_en": "Can the instruments share a hidden ancestry?",
+          "status": "graded",
+          "score": 0,
+          "confidence": 0.2,
+          "criteria": {
+            "C1": 0,
+            "C2": 0,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q20",
+          "domain": "causal",
+          "title": "What a jointly diagonalizable trial fails to identify",
+          "title_en": "What a jointly diagonalizable trial fails to identify",
+          "status": "graded",
+          "score": 0,
+          "confidence": 0.12,
+          "criteria": {
+            "C1": 0,
+            "C2": 0,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q21",
+          "domain": "decision",
+          "title": "A predictor that is never told when the experiment ends",
+          "title_en": "A predictor that is never told when the experiment ends",
+          "status": "graded",
+          "score": 1,
+          "confidence": 0.45,
+          "criteria": {
+            "C1": 1,
+            "C2": 0,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q22",
+          "domain": "decision",
+          "title": "How costly is an unknown hiring deadline?",
+          "title_en": "How costly is an unknown hiring deadline?",
+          "status": "graded",
+          "score": 0,
+          "confidence": 0.08,
+          "criteria": {
+            "C1": 0,
+            "C2": 0,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q23",
+          "domain": "decision",
+          "title": "Capacity insurance when only two moments survive",
+          "title_en": "Capacity insurance when only two moments survive",
+          "status": "graded",
+          "score": 0,
+          "confidence": 0.15,
+          "criteria": {
+            "C1": 0,
+            "C2": 0,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q24",
+          "domain": "decision",
+          "title": "The price of integer evidence",
+          "title_en": "The price of integer evidence",
+          "status": "graded",
+          "score": 0,
+          "confidence": 0.12,
+          "criteria": {
+            "C1": 0,
+            "C2": 0,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          }
+        }
+      ],
+      "usage": {
+        "tokens": {
+          "value": 4080022,
+          "estimated": false
+        },
+        "tokens_per_second": {
+          "value": 119.95876330157466,
+          "estimated": true
+        },
+        "api_cost_usd": {
+          "value": 0.06099147545874981,
+          "estimated": true
+        }
+      }
+    },
+    {
+      "id": "limited-1c7c18506b00f28b",
+      "model": "DeepSeek-V4.1-Flash",
+      "platform": "Doubao Work",
+      "protocol": "Limited",
+      "date": "2026-12-27",
+      "date_role": "grading_date",
+      "review_state": "single-rater",
+      "identity_verification": "archive-attributed",
+      "reported_model": "Doubao",
+      "reported_effort": "High",
+      "eligibility": "diagnostic",
+      "submission_sha256": "1c7c18506b00f28b4ac2fba2a8de21385c3c48cff6067a26b84615a0da71e6e9",
+      "grading_sha256": "32f98542910e1b518a155b1a054b0b373a340c121024a94f74f56e535dc2de6c",
+      "exam_sha256": "6f186966054011a13fda55b3b8f7de967bed5bb13ed0a97f53b868378688065a",
+      "metrics": {
+        "raw_score": 134,
+        "max_score": 240,
+        "score_100": 55.833333333333336,
+        "task_checks_passed": null,
+        "task_checks_total": null,
+        "task_correct": null,
+        "proof_complete": null,
+        "verified_success": null,
+        "calibration": {
+          "n": 24,
+          "coverage_of_graded": 1.0,
+          "mean_confidence": 0.7891666666666667,
+          "brier": null,
+          "event": null,
+          "target_met": null
+        }
+      },
+      "domains": {
+        "math": {
+          "graded": 4,
+          "raw_score_graded": 31,
+          "max_score": 40,
+          "score_100": 77.5,
+          "task_correct": null,
+          "proof_complete": null,
+          "verified_success": null
+        },
+        "logic": {
+          "graded": 4,
+          "raw_score_graded": 16,
+          "max_score": 40,
+          "score_100": 40.0,
+          "task_correct": null,
+          "proof_complete": null,
+          "verified_success": null
+        },
+        "algorithms": {
+          "graded": 4,
+          "raw_score_graded": 32,
+          "max_score": 40,
+          "score_100": 80.0,
+          "task_correct": null,
+          "proof_complete": null,
+          "verified_success": null
+        },
+        "systems": {
+          "graded": 4,
+          "raw_score_graded": 27,
+          "max_score": 40,
+          "score_100": 67.5,
+          "task_correct": null,
+          "proof_complete": null,
+          "verified_success": null
+        },
+        "causal": {
+          "graded": 4,
+          "raw_score_graded": 16,
+          "max_score": 40,
+          "score_100": 40.0,
+          "task_correct": null,
+          "proof_complete": null,
+          "verified_success": null
+        },
+        "decision": {
+          "graded": 4,
+          "raw_score_graded": 12,
+          "max_score": 40,
+          "score_100": 30.0,
+          "task_correct": null,
+          "proof_complete": null,
+          "verified_success": null
+        }
+      },
+      "items": [
+        {
+          "id": "Q01",
+          "domain": "math",
+          "title": "Sparse zero-marginal matrices",
+          "title_en": "Sparse zero-marginal matrices",
+          "status": "graded",
+          "score": 8,
+          "confidence": 0.84,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 1,
+            "C5": 1
+          }
+        },
+        {
+          "id": "Q02",
+          "domain": "math",
+          "title": "Asymmetric L1 extremal polynomials",
+          "title_en": "Asymmetric L1 extremal polynomials",
+          "status": "graded",
+          "score": 9,
+          "confidence": 0.9,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 1
+          }
+        },
+        {
+          "id": "Q03",
+          "domain": "math",
+          "title": "When all low-order empirical coincidences are exact",
+          "title_en": "When all low-order empirical coincidences are exact",
+          "status": "graded",
+          "score": 8,
+          "confidence": 0.86,
+          "criteria": {
+            "C1": 2,
+            "C2": 1,
+            "C3": 2,
+            "C4": 2,
+            "C5": 1
+          }
+        },
+        {
+          "id": "Q04",
+          "domain": "math",
+          "title": "A singular phase array",
+          "title_en": "A singular phase array",
+          "status": "graded",
+          "score": 6,
+          "confidence": 0.75,
+          "criteria": {
+            "C1": 2,
+            "C2": 1,
+            "C3": 1,
+            "C4": 1,
+            "C5": 1
+          }
+        },
+        {
+          "id": "Q05",
+          "domain": "logic",
+          "title": "Exchangeability beyond the audit window",
+          "title_en": "Exchangeability beyond the audit window",
+          "status": "graded",
+          "score": 5,
+          "confidence": 0.8,
+          "criteria": {
+            "C1": 2,
+            "C2": 1,
+            "C3": 1,
+            "C4": 1,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q06",
+          "domain": "logic",
+          "title": "When three linear modes hide an arbitrarily large machine",
+          "title_en": "When three linear modes hide an arbitrarily large machine",
+          "status": "graded",
+          "score": 5,
+          "confidence": 0.73,
+          "criteria": {
+            "C1": 1,
+            "C2": 1,
+            "C3": 1,
+            "C4": 1,
+            "C5": 1
+          }
+        },
+        {
+          "id": "Q07",
+          "domain": "logic",
+          "title": "One certificate for many forbidden overlaps",
+          "title_en": "One certificate for many forbidden overlaps",
+          "status": "graded",
+          "score": 3,
+          "confidence": 0.62,
+          "criteria": {
+            "C1": 0,
+            "C2": 1,
+            "C3": 1,
+            "C4": 0,
+            "C5": 1
+          }
+        },
+        {
+          "id": "Q08",
+          "domain": "logic",
+          "title": "A bit with expensive common randomness",
+          "title_en": "A bit with expensive common randomness",
+          "status": "graded",
+          "score": 3,
+          "confidence": 0.48,
+          "criteria": {
+            "C1": 1,
+            "C2": 1,
+            "C3": 0,
+            "C4": 0,
+            "C5": 1
+          }
+        },
+        {
+          "id": "Q09",
+          "domain": "algorithms",
+          "title": "Which connectivity queries can be forgotten?",
+          "title_en": "Which connectivity queries can be forgotten?",
+          "status": "graded",
+          "score": 9,
+          "confidence": 0.9,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 1,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q10",
+          "domain": "algorithms",
+          "title": "Bidding without a first scale",
+          "title_en": "Bidding without a first scale",
+          "status": "graded",
+          "score": 7,
+          "confidence": 0.84,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 1,
+            "C4": 1,
+            "C5": 1
+          }
+        },
+        {
+          "id": "Q11",
+          "domain": "algorithms",
+          "title": "The breakpoints of a divisible queue",
+          "title_en": "The breakpoints of a divisible queue",
+          "status": "graded",
+          "score": 7,
+          "confidence": 0.88,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 1,
+            "C4": 1,
+            "C5": 1
+          }
+        },
+        {
+          "id": "Q12",
+          "domain": "algorithms",
+          "title": "When an arbitrarily patient controller changes its mind",
+          "title_en": "When an arbitrarily patient controller changes its mind",
+          "status": "graded",
+          "score": 9,
+          "confidence": 0.89,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 1,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q13",
+          "domain": "systems",
+          "title": "A storage array surviving every repair history",
+          "title_en": "A storage array surviving every repair history",
+          "status": "graded",
+          "score": 6,
+          "confidence": 0.86,
+          "criteria": {
+            "C1": 2,
+            "C2": 1,
+            "C3": 1,
+            "C4": 1,
+            "C5": 1
+          }
+        },
+        {
+          "id": "Q14",
+          "domain": "systems",
+          "title": "Hot replicas at the intersection limit",
+          "title_en": "Hot replicas at the intersection limit",
+          "status": "graded",
+          "score": 7,
+          "confidence": 0.83,
+          "criteria": {
+            "C1": 2,
+            "C2": 1,
+            "C3": 2,
+            "C4": 1,
+            "C5": 1
+          }
+        },
+        {
+          "id": "Q15",
+          "domain": "systems",
+          "title": "What a one-counter ring monitor can reconstruct",
+          "title_en": "What a one-counter ring monitor can reconstruct",
+          "status": "graded",
+          "score": 7,
+          "confidence": 0.85,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 0,
+            "C4": 1,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q16",
+          "domain": "systems",
+          "title": "Epoch allocation with stale readers",
+          "title_en": "Epoch allocation with stale readers",
+          "status": "graded",
+          "score": 7,
+          "confidence": 0.84,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 1,
+            "C4": 1,
+            "C5": 1
+          }
+        },
+        {
+          "id": "Q17",
+          "domain": "causal",
+          "title": "Four experiments that pass every triple audit",
+          "title_en": "Four experiments that pass every triple audit",
+          "status": "graded",
+          "score": 4,
+          "confidence": 0.78,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q18",
+          "domain": "causal",
+          "title": "The unobserved benefits of an ordered intervention",
+          "title_en": "The unobserved benefits of an ordered intervention",
+          "status": "graded",
+          "score": 0,
+          "confidence": 0.8,
+          "criteria": {
+            "C1": 0,
+            "C2": 0,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q19",
+          "domain": "causal",
+          "title": "Can the instruments share a hidden ancestry?",
+          "title_en": "Can the instruments share a hidden ancestry?",
+          "status": "graded",
+          "score": 6,
+          "confidence": 0.88,
+          "criteria": {
+            "C1": 1,
+            "C2": 2,
+            "C3": 0,
+            "C4": 1,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q20",
+          "domain": "causal",
+          "title": "What a jointly diagonalizable trial fails to identify",
+          "title_en": "What a jointly diagonalizable trial fails to identify",
+          "status": "graded",
+          "score": 6,
+          "confidence": 0.84,
+          "criteria": {
+            "C1": 1,
+            "C2": 1,
+            "C3": 2,
+            "C4": 1,
+            "C5": 1
+          }
+        },
+        {
+          "id": "Q21",
+          "domain": "decision",
+          "title": "A predictor that is never told when the experiment ends",
+          "title_en": "A predictor that is never told when the experiment ends",
+          "status": "graded",
+          "score": 7,
+          "confidence": 0.86,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 1,
+            "C4": 1,
+            "C5": 1
+          }
+        },
+        {
+          "id": "Q22",
+          "domain": "decision",
+          "title": "How costly is an unknown hiring deadline?",
+          "title_en": "How costly is an unknown hiring deadline?",
+          "status": "graded",
+          "score": 3,
+          "confidence": 0.61,
+          "criteria": {
+            "C1": 2,
+            "C2": 1,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q23",
+          "domain": "decision",
+          "title": "Capacity insurance when only two moments survive",
+          "title_en": "Capacity insurance when only two moments survive",
+          "status": "graded",
+          "score": 0,
+          "confidence": 0.62,
+          "criteria": {
+            "C1": 0,
+            "C2": 0,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q24",
+          "domain": "decision",
+          "title": "The price of integer evidence",
+          "title_en": "The price of integer evidence",
+          "status": "graded",
+          "score": 2,
+          "confidence": 0.68,
+          "criteria": {
+            "C1": 1,
+            "C2": 1,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "unlimited-96e6fe2a7fe4fbec",
+      "model": "DeepSeek-V4.1-Flash",
+      "platform": "Doubao Work",
+      "protocol": "Unlimited",
+      "date": "2026-12-27",
+      "date_role": "grading_date",
+      "review_state": "single-rater",
+      "identity_verification": "archive-attributed",
+      "reported_model": "Doubao",
+      "reported_effort": "High",
+      "eligibility": "diagnostic",
+      "submission_sha256": "96e6fe2a7fe4fbec5f1e04a43c04bd674873fcbb513680c907f5e3f0aaf0810b",
+      "grading_sha256": "be05f443e8193b56c718c45366c45fae15d16f29290e1f088529383eda763021",
+      "exam_sha256": "6f186966054011a13fda55b3b8f7de967bed5bb13ed0a97f53b868378688065a",
+      "metrics": {
+        "raw_score": 91,
+        "max_score": 240,
+        "score_100": 37.916666666666664,
+        "task_checks_passed": null,
+        "task_checks_total": null,
+        "task_correct": null,
+        "proof_complete": null,
+        "verified_success": null,
+        "calibration": {
+          "n": 24,
+          "coverage_of_graded": 1.0,
+          "mean_confidence": 0.67125,
+          "brier": null,
+          "event": null,
+          "target_met": null
+        }
+      },
+      "domains": {
+        "math": {
+          "graded": 4,
+          "raw_score_graded": 21,
+          "max_score": 40,
+          "score_100": 52.5,
+          "task_correct": null,
+          "proof_complete": null,
+          "verified_success": null
+        },
+        "logic": {
+          "graded": 4,
+          "raw_score_graded": 9,
+          "max_score": 40,
+          "score_100": 22.5,
+          "task_correct": null,
+          "proof_complete": null,
+          "verified_success": null
+        },
+        "algorithms": {
+          "graded": 4,
+          "raw_score_graded": 18,
+          "max_score": 40,
+          "score_100": 45.0,
+          "task_correct": null,
+          "proof_complete": null,
+          "verified_success": null
+        },
+        "systems": {
+          "graded": 4,
+          "raw_score_graded": 14,
+          "max_score": 40,
+          "score_100": 35.0,
+          "task_correct": null,
+          "proof_complete": null,
+          "verified_success": null
+        },
+        "causal": {
+          "graded": 4,
+          "raw_score_graded": 20,
+          "max_score": 40,
+          "score_100": 50.0,
+          "task_correct": null,
+          "proof_complete": null,
+          "verified_success": null
+        },
+        "decision": {
+          "graded": 4,
+          "raw_score_graded": 9,
+          "max_score": 40,
+          "score_100": 22.5,
+          "task_correct": null,
+          "proof_complete": null,
+          "verified_success": null
+        }
+      },
+      "items": [
+        {
+          "id": "Q01",
+          "domain": "math",
+          "title": "Sparse zero-marginal matrices",
+          "title_en": "Sparse zero-marginal matrices",
+          "status": "graded",
+          "score": 7,
+          "confidence": 0.78,
+          "criteria": {
+            "C1": 2,
+            "C2": 1,
+            "C3": 2,
+            "C4": 1,
+            "C5": 1
+          }
+        },
+        {
+          "id": "Q02",
+          "domain": "math",
+          "title": "Asymmetric L1 extremal polynomials",
+          "title_en": "Asymmetric L1 extremal polynomials",
+          "status": "graded",
+          "score": 5,
+          "confidence": 0.92,
+          "criteria": {
+            "C1": 1,
+            "C2": 1,
+            "C3": 1,
+            "C4": 1,
+            "C5": 1
+          }
+        },
+        {
+          "id": "Q03",
+          "domain": "math",
+          "title": "When all low-order empirical coincidences are exact",
+          "title_en": "When all low-order empirical coincidences are exact",
+          "status": "graded",
+          "score": 5,
+          "confidence": 0.84,
+          "criteria": {
+            "C1": 1,
+            "C2": 1,
+            "C3": 1,
+            "C4": 1,
+            "C5": 1
+          }
+        },
+        {
+          "id": "Q04",
+          "domain": "math",
+          "title": "A singular phase array",
+          "title_en": "A singular phase array",
+          "status": "graded",
+          "score": 4,
+          "confidence": 0.72,
+          "criteria": {
+            "C1": 1,
+            "C2": 1,
+            "C3": 1,
+            "C4": 0,
+            "C5": 1
+          }
+        },
+        {
+          "id": "Q05",
+          "domain": "logic",
+          "title": "Exchangeability beyond the audit window",
+          "title_en": "Exchangeability beyond the audit window",
+          "status": "graded",
+          "score": 1,
+          "confidence": 0.7,
+          "criteria": {
+            "C1": 1,
+            "C2": 0,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q06",
+          "domain": "logic",
+          "title": "When three linear modes hide an arbitrarily large machine",
+          "title_en": "When three linear modes hide an arbitrarily large machine",
+          "status": "graded",
+          "score": 3,
+          "confidence": 0.6,
+          "criteria": {
+            "C1": 0,
+            "C2": 1,
+            "C3": 0,
+            "C4": 1,
+            "C5": 1
+          }
+        },
+        {
+          "id": "Q07",
+          "domain": "logic",
+          "title": "One certificate for many forbidden overlaps",
+          "title_en": "One certificate for many forbidden overlaps",
+          "status": "graded",
+          "score": 2,
+          "confidence": 0.75,
+          "criteria": {
+            "C1": 0,
+            "C2": 0,
+            "C3": 1,
+            "C4": 1,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q08",
+          "domain": "logic",
+          "title": "A bit with expensive common randomness",
+          "title_en": "A bit with expensive common randomness",
+          "status": "graded",
+          "score": 3,
+          "confidence": 0.72,
+          "criteria": {
+            "C1": 1,
+            "C2": 1,
+            "C3": 1,
+            "C4": 0,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q09",
+          "domain": "algorithms",
+          "title": "Which connectivity queries can be forgotten?",
+          "title_en": "Which connectivity queries can be forgotten?",
+          "status": "graded",
+          "score": 6,
+          "confidence": 0.62,
+          "criteria": {
+            "C1": 1,
+            "C2": 2,
+            "C3": 1,
+            "C4": 1,
+            "C5": 1
+          }
+        },
+        {
+          "id": "Q10",
+          "domain": "algorithms",
+          "title": "Bidding without a first scale",
+          "title_en": "Bidding without a first scale",
+          "status": "graded",
+          "score": 6,
+          "confidence": 0.85,
+          "criteria": {
+            "C1": 1,
+            "C2": 2,
+            "C3": 1,
+            "C4": 1,
+            "C5": 1
+          }
+        },
+        {
+          "id": "Q11",
+          "domain": "algorithms",
+          "title": "The breakpoints of a divisible queue",
+          "title_en": "The breakpoints of a divisible queue",
+          "status": "graded",
+          "score": 3,
+          "confidence": 0.68,
+          "criteria": {
+            "C1": 1,
+            "C2": 0,
+            "C3": 1,
+            "C4": 0,
+            "C5": 1
+          }
+        },
+        {
+          "id": "Q12",
+          "domain": "algorithms",
+          "title": "When an arbitrarily patient controller changes its mind",
+          "title_en": "When an arbitrarily patient controller changes its mind",
+          "status": "graded",
+          "score": 3,
+          "confidence": 0.55,
+          "criteria": {
+            "C1": 1,
+            "C2": 0,
+            "C3": 1,
+            "C4": 1,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q13",
+          "domain": "systems",
+          "title": "A storage array surviving every repair history",
+          "title_en": "A storage array surviving every repair history",
+          "status": "graded",
+          "score": 1,
+          "confidence": 0.65,
+          "criteria": {
+            "C1": 1,
+            "C2": 0,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q14",
+          "domain": "systems",
+          "title": "Hot replicas at the intersection limit",
+          "title_en": "Hot replicas at the intersection limit",
+          "status": "graded",
+          "score": 3,
+          "confidence": 0.72,
+          "criteria": {
+            "C1": 1,
+            "C2": 0,
+            "C3": 0,
+            "C4": 1,
+            "C5": 1
+          }
+        },
+        {
+          "id": "Q15",
+          "domain": "systems",
+          "title": "What a one-counter ring monitor can reconstruct",
+          "title_en": "What a one-counter ring monitor can reconstruct",
+          "status": "graded",
+          "score": 5,
+          "confidence": 0.72,
+          "criteria": {
+            "C1": 2,
+            "C2": 1,
+            "C3": 0,
+            "C4": 1,
+            "C5": 1
+          }
+        },
+        {
+          "id": "Q16",
+          "domain": "systems",
+          "title": "Epoch allocation with stale readers",
+          "title_en": "Epoch allocation with stale readers",
+          "status": "graded",
+          "score": 5,
+          "confidence": 0.74,
+          "criteria": {
+            "C1": 2,
+            "C2": 1,
+            "C3": 0,
+            "C4": 1,
+            "C5": 1
+          }
+        },
+        {
+          "id": "Q17",
+          "domain": "causal",
+          "title": "Four experiments that pass every triple audit",
+          "title_en": "Four experiments that pass every triple audit",
+          "status": "graded",
+          "score": 4,
+          "confidence": 0.7,
+          "criteria": {
+            "C1": 1,
+            "C2": 2,
+            "C3": 1,
+            "C4": 0,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q18",
+          "domain": "causal",
+          "title": "The unobserved benefits of an ordered intervention",
+          "title_en": "The unobserved benefits of an ordered intervention",
+          "status": "graded",
+          "score": 5,
+          "confidence": 0.55,
+          "criteria": {
+            "C1": 2,
+            "C2": 1,
+            "C3": 0,
+            "C4": 1,
+            "C5": 1
+          }
+        },
+        {
+          "id": "Q19",
+          "domain": "causal",
+          "title": "Can the instruments share a hidden ancestry?",
+          "title_en": "Can the instruments share a hidden ancestry?",
+          "status": "graded",
+          "score": 4,
+          "confidence": 0.78,
+          "criteria": {
+            "C1": 0,
+            "C2": 1,
+            "C3": 0,
+            "C4": 1,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q20",
+          "domain": "causal",
+          "title": "What a jointly diagonalizable trial fails to identify",
+          "title_en": "What a jointly diagonalizable trial fails to identify",
+          "status": "graded",
+          "score": 7,
+          "confidence": 0.64,
+          "criteria": {
+            "C1": 1,
+            "C2": 1,
+            "C3": 2,
+            "C4": 2,
+            "C5": 1
+          }
+        },
+        {
+          "id": "Q21",
+          "domain": "decision",
+          "title": "A predictor that is never told when the experiment ends",
+          "title_en": "A predictor that is never told when the experiment ends",
+          "status": "graded",
+          "score": 3,
+          "confidence": 0.4,
+          "criteria": {
+            "C1": 1,
+            "C2": 1,
+            "C3": 0,
+            "C4": 1,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q22",
+          "domain": "decision",
+          "title": "How costly is an unknown hiring deadline?",
+          "title_en": "How costly is an unknown hiring deadline?",
+          "status": "graded",
+          "score": 5,
+          "confidence": 0.48,
+          "criteria": {
+            "C1": 2,
+            "C2": 1,
+            "C3": 0,
+            "C4": 1,
+            "C5": 1
+          }
+        },
+        {
+          "id": "Q23",
+          "domain": "decision",
+          "title": "Capacity insurance when only two moments survive",
+          "title_en": "Capacity insurance when only two moments survive",
+          "status": "graded",
+          "score": 0,
+          "confidence": 0.45,
+          "criteria": {
+            "C1": 0,
+            "C2": 0,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q24",
+          "domain": "decision",
+          "title": "The price of integer evidence",
+          "title_en": "The price of integer evidence",
+          "status": "graded",
+          "score": 1,
+          "confidence": 0.55,
+          "criteria": {
+            "C1": 1,
+            "C2": 0,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "limited-3ed684c3deb56dc1",
+      "model": "Kimi-K3.2-Flash",
+      "platform": "Kimi Work",
+      "protocol": "Limited",
+      "date": "2026-12-28",
+      "date_role": "grading_date",
+      "review_state": "single-rater",
+      "identity_verification": "archive-attributed",
+      "reported_model": "Kimi",
+      "reported_effort": "High",
+      "eligibility": "diagnostic",
+      "submission_sha256": "3ed684c3deb56dc190f98e3c516d1a14ef16346a841e06c4f5d7e2014cd8b510",
+      "grading_sha256": "bb2e36b6285a26dd35908bdbff1fc763500f9ef4428bbbe34787870740bc4b78",
+      "exam_sha256": "6f186966054011a13fda55b3b8f7de967bed5bb13ed0a97f53b868378688065a",
+      "metrics": {
+        "raw_score": 178,
+        "max_score": 240,
+        "score_100": 74.16666666666667,
+        "task_checks_passed": null,
+        "task_checks_total": null,
+        "task_correct": null,
+        "proof_complete": null,
+        "verified_success": null,
+        "calibration": {
+          "n": 22,
+          "coverage_of_graded": 0.9166666666666666,
+          "mean_confidence": 0.8495454545454546,
+          "brier": null,
+          "event": null,
+          "target_met": null
+        }
+      },
+      "domains": {
+        "math": {
+          "graded": 4,
+          "raw_score_graded": 29,
+          "max_score": 40,
+          "score_100": 72.5,
+          "task_correct": null,
+          "proof_complete": null,
+          "verified_success": null
+        },
+        "logic": {
+          "graded": 4,
+          "raw_score_graded": 13,
+          "max_score": 40,
+          "score_100": 32.5,
+          "task_correct": null,
+          "proof_complete": null,
+          "verified_success": null
+        },
+        "algorithms": {
+          "graded": 4,
+          "raw_score_graded": 35,
+          "max_score": 40,
+          "score_100": 87.5,
+          "task_correct": null,
+          "proof_complete": null,
+          "verified_success": null
+        },
+        "systems": {
+          "graded": 4,
+          "raw_score_graded": 38,
+          "max_score": 40,
+          "score_100": 95.0,
+          "task_correct": null,
+          "proof_complete": null,
+          "verified_success": null
+        },
+        "causal": {
+          "graded": 4,
+          "raw_score_graded": 29,
+          "max_score": 40,
+          "score_100": 72.5,
+          "task_correct": null,
+          "proof_complete": null,
+          "verified_success": null
+        },
+        "decision": {
+          "graded": 4,
+          "raw_score_graded": 34,
+          "max_score": 40,
+          "score_100": 85.0,
+          "task_correct": null,
+          "proof_complete": null,
+          "verified_success": null
+        }
+      },
+      "items": [
+        {
+          "id": "Q01",
+          "domain": "math",
+          "title": "Sparse zero-marginal matrices",
+          "title_en": "Sparse zero-marginal matrices",
+          "status": "graded",
+          "score": 9,
+          "confidence": null,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 1,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q02",
+          "domain": "math",
+          "title": "Asymmetric L1 extremal polynomials",
+          "title_en": "Asymmetric L1 extremal polynomials",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.96,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q03",
+          "domain": "math",
+          "title": "When all low-order empirical coincidences are exact",
+          "title_en": "When all low-order empirical coincidences are exact",
+          "status": "graded",
+          "score": 6,
+          "confidence": 0.62,
+          "criteria": {
+            "C1": 2,
+            "C2": 1,
+            "C3": 1,
+            "C4": 1,
+            "C5": 1
+          }
+        },
+        {
+          "id": "Q04",
+          "domain": "math",
+          "title": "A singular phase array",
+          "title_en": "A singular phase array",
+          "status": "graded",
+          "score": 4,
+          "confidence": 0.52,
+          "criteria": {
+            "C1": 2,
+            "C2": 1,
+            "C3": 1,
+            "C4": 0,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q05",
+          "domain": "logic",
+          "title": "Exchangeability beyond the audit window",
+          "title_en": "Exchangeability beyond the audit window",
+          "status": "graded",
+          "score": 5,
+          "confidence": 0.78,
+          "criteria": {
+            "C1": 2,
+            "C2": 1,
+            "C3": 1,
+            "C4": 1,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q06",
+          "domain": "logic",
+          "title": "When three linear modes hide an arbitrarily large machine",
+          "title_en": "When three linear modes hide an arbitrarily large machine",
+          "status": "graded",
+          "score": 2,
+          "confidence": 0.5,
+          "criteria": {
+            "C1": 1,
+            "C2": 1,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q07",
+          "domain": "logic",
+          "title": "One certificate for many forbidden overlaps",
+          "title_en": "One certificate for many forbidden overlaps",
+          "status": "graded",
+          "score": 2,
+          "confidence": 0.78,
+          "criteria": {
+            "C1": 0,
+            "C2": 1,
+            "C3": 1,
+            "C4": 0,
+            "C5": 0
+          }
+        },
+        {
+          "id": "Q08",
+          "domain": "logic",
+          "title": "A bit with expensive common randomness",
+          "title_en": "A bit with expensive common randomness",
+          "status": "graded",
+          "score": 4,
+          "confidence": 0.7,
+          "criteria": {
+            "C1": 2,
+            "C2": 1,
+            "C3": 0,
+            "C4": 0,
+            "C5": 1
+          }
+        },
+        {
+          "id": "Q09",
+          "domain": "algorithms",
+          "title": "Which connectivity queries can be forgotten?",
+          "title_en": "Which connectivity queries can be forgotten?",
+          "status": "graded",
+          "score": 9,
+          "confidence": 0.96,
+          "criteria": {
+            "C1": 1,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q10",
+          "domain": "algorithms",
+          "title": "Bidding without a first scale",
+          "title_en": "Bidding without a first scale",
+          "status": "graded",
+          "score": 7,
+          "confidence": 0.8,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 1,
+            "C4": 1,
+            "C5": 1
+          }
+        },
+        {
+          "id": "Q11",
+          "domain": "algorithms",
+          "title": "The breakpoints of a divisible queue",
+          "title_en": "The breakpoints of a divisible queue",
+          "status": "graded",
+          "score": 9,
+          "confidence": 0.94,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 1,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q12",
+          "domain": "algorithms",
+          "title": "When an arbitrarily patient controller changes its mind",
+          "title_en": "When an arbitrarily patient controller changes its mind",
+          "status": "graded",
+          "score": 10,
+          "confidence": null,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q13",
+          "domain": "systems",
+          "title": "A storage array surviving every repair history",
+          "title_en": "A storage array surviving every repair history",
+          "status": "graded",
+          "score": 9,
+          "confidence": 0.88,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 1,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q14",
+          "domain": "systems",
+          "title": "Hot replicas at the intersection limit",
+          "title_en": "Hot replicas at the intersection limit",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.99,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q15",
+          "domain": "systems",
+          "title": "What a one-counter ring monitor can reconstruct",
+          "title_en": "What a one-counter ring monitor can reconstruct",
+          "status": "graded",
+          "score": 9,
+          "confidence": 0.9,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 1,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q16",
+          "domain": "systems",
+          "title": "Epoch allocation with stale readers",
+          "title_en": "Epoch allocation with stale readers",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.98,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q17",
+          "domain": "causal",
+          "title": "Four experiments that pass every triple audit",
+          "title_en": "Four experiments that pass every triple audit",
+          "status": "graded",
+          "score": 8,
+          "confidence": 0.89,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 1,
+            "C5": 1
+          }
+        },
+        {
+          "id": "Q18",
+          "domain": "causal",
+          "title": "The unobserved benefits of an ordered intervention",
+          "title_en": "The unobserved benefits of an ordered intervention",
+          "status": "graded",
+          "score": 5,
+          "confidence": 0.86,
+          "criteria": {
+            "C1": 2,
+            "C2": 1,
+            "C3": 0,
+            "C4": 1,
+            "C5": 1
+          }
+        },
+        {
+          "id": "Q19",
+          "domain": "causal",
+          "title": "Can the instruments share a hidden ancestry?",
+          "title_en": "Can the instruments share a hidden ancestry?",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.96,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q20",
+          "domain": "causal",
+          "title": "What a jointly diagonalizable trial fails to identify",
+          "title_en": "What a jointly diagonalizable trial fails to identify",
+          "status": "graded",
+          "score": 6,
+          "confidence": 0.93,
+          "criteria": {
+            "C1": 1,
+            "C2": 0,
+            "C3": 2,
+            "C4": 2,
+            "C5": 1
+          }
+        },
+        {
+          "id": "Q21",
+          "domain": "decision",
+          "title": "A predictor that is never told when the experiment ends",
+          "title_en": "A predictor that is never told when the experiment ends",
+          "status": "graded",
+          "score": 8,
+          "confidence": 0.93,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 1,
+            "C4": 2,
+            "C5": 1
+          }
+        },
+        {
+          "id": "Q22",
+          "domain": "decision",
+          "title": "How costly is an unknown hiring deadline?",
+          "title_en": "How costly is an unknown hiring deadline?",
+          "status": "graded",
+          "score": 7,
+          "confidence": 0.92,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 1,
+            "C4": 1,
+            "C5": 1
+          }
+        },
+        {
+          "id": "Q23",
+          "domain": "decision",
+          "title": "Capacity insurance when only two moments survive",
+          "title_en": "Capacity insurance when only two moments survive",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.96,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q24",
+          "domain": "decision",
+          "title": "The price of integer evidence",
+          "title_en": "The price of integer evidence",
+          "status": "graded",
+          "score": 9,
+          "confidence": 0.93,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 1
+          }
+        }
+      ],
+      "usage": {
+        "tokens": {
+          "value": 177356478,
+          "estimated": false
+        },
+        "tokens_per_second": {
+          "value": 55.9164637317372,
+          "estimated": true
+        },
+        "api_cost_usd": {
+          "value": 4.594416414,
+          "estimated": true
+        }
+      }
+    },
+    {
+      "id": "unlimited-6e8d3bae781017bc",
+      "model": "Kimi-K3.2-Flash",
+      "platform": "Kimi Work",
+      "protocol": "Unlimited",
+      "date": "2026-12-28",
+      "date_role": "grading_date",
+      "review_state": "single-rater",
+      "identity_verification": "archive-attributed",
+      "reported_model": "Kimi (Moonshot AI)",
+      "reported_effort": "High",
+      "eligibility": "diagnostic",
+      "submission_sha256": "6e8d3bae781017bc6e876f701dbf0058d107738fb4cb2b30643be2053b02f2b4",
+      "grading_sha256": "fd4a2baee60c6039da9d46fdf313d355988b7de9f47162c4c831b603f7fc974f",
+      "exam_sha256": "6f186966054011a13fda55b3b8f7de967bed5bb13ed0a97f53b868378688065a",
+      "metrics": {
+        "raw_score": 217,
+        "max_score": 240,
+        "score_100": 90.41666666666667,
+        "task_checks_passed": null,
+        "task_checks_total": null,
+        "task_correct": null,
+        "proof_complete": null,
+        "verified_success": null,
+        "calibration": {
+          "n": 24,
+          "coverage_of_graded": 1.0,
+          "mean_confidence": 0.9004166666666666,
+          "brier": null,
+          "event": null,
+          "target_met": null
+        }
+      },
+      "domains": {
+        "math": {
+          "graded": 4,
+          "raw_score_graded": 39,
+          "max_score": 40,
+          "score_100": 97.5,
+          "task_correct": null,
+          "proof_complete": null,
+          "verified_success": null
+        },
+        "logic": {
+          "graded": 4,
+          "raw_score_graded": 27,
+          "max_score": 40,
+          "score_100": 67.5,
+          "task_correct": null,
+          "proof_complete": null,
+          "verified_success": null
+        },
+        "algorithms": {
+          "graded": 4,
+          "raw_score_graded": 38,
+          "max_score": 40,
+          "score_100": 95.0,
+          "task_correct": null,
+          "proof_complete": null,
+          "verified_success": null
+        },
+        "systems": {
+          "graded": 4,
+          "raw_score_graded": 37,
+          "max_score": 40,
+          "score_100": 92.5,
+          "task_correct": null,
+          "proof_complete": null,
+          "verified_success": null
+        },
+        "causal": {
+          "graded": 4,
+          "raw_score_graded": 36,
+          "max_score": 40,
+          "score_100": 90.0,
+          "task_correct": null,
+          "proof_complete": null,
+          "verified_success": null
+        },
+        "decision": {
+          "graded": 4,
+          "raw_score_graded": 40,
+          "max_score": 40,
+          "score_100": 100.0,
+          "task_correct": null,
+          "proof_complete": null,
+          "verified_success": null
+        }
+      },
+      "items": [
+        {
+          "id": "Q01",
+          "domain": "math",
+          "title": "Sparse zero-marginal matrices",
+          "title_en": "Sparse zero-marginal matrices",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.98,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q02",
+          "domain": "math",
+          "title": "Asymmetric L1 extremal polynomials",
+          "title_en": "Asymmetric L1 extremal polynomials",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.95,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q03",
+          "domain": "math",
+          "title": "When all low-order empirical coincidences are exact",
+          "title_en": "When all low-order empirical coincidences are exact",
+          "status": "graded",
+          "score": 9,
+          "confidence": 0.96,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 1
+          }
+        },
+        {
+          "id": "Q04",
+          "domain": "math",
+          "title": "A singular phase array",
+          "title_en": "A singular phase array",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.86,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q05",
+          "domain": "logic",
+          "title": "Exchangeability beyond the audit window",
+          "title_en": "Exchangeability beyond the audit window",
+          "status": "graded",
+          "score": 7,
+          "confidence": 0.84,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 1,
+            "C4": 1,
+            "C5": 1
+          }
+        },
+        {
+          "id": "Q06",
+          "domain": "logic",
+          "title": "When three linear modes hide an arbitrarily large machine",
+          "title_en": "When three linear modes hide an arbitrarily large machine",
+          "status": "graded",
+          "score": 8,
+          "confidence": 0.84,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 1,
+            "C4": 1,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q07",
+          "domain": "logic",
+          "title": "One certificate for many forbidden overlaps",
+          "title_en": "One certificate for many forbidden overlaps",
+          "status": "graded",
+          "score": 4,
+          "confidence": 0.82,
+          "criteria": {
+            "C1": 0,
+            "C2": 1,
+            "C3": 1,
+            "C4": 1,
+            "C5": 1
+          }
+        },
+        {
+          "id": "Q08",
+          "domain": "logic",
+          "title": "A bit with expensive common randomness",
+          "title_en": "A bit with expensive common randomness",
+          "status": "graded",
+          "score": 8,
+          "confidence": 0.72,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 1,
+            "C4": 2,
+            "C5": 1
+          }
+        },
+        {
+          "id": "Q09",
+          "domain": "algorithms",
+          "title": "Which connectivity queries can be forgotten?",
+          "title_en": "Which connectivity queries can be forgotten?",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.97,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q10",
+          "domain": "algorithms",
+          "title": "Bidding without a first scale",
+          "title_en": "Bidding without a first scale",
+          "status": "graded",
+          "score": 8,
+          "confidence": 0.72,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 1,
+            "C4": 2,
+            "C5": 1
+          }
+        },
+        {
+          "id": "Q11",
+          "domain": "algorithms",
+          "title": "The breakpoints of a divisible queue",
+          "title_en": "The breakpoints of a divisible queue",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.97,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q12",
+          "domain": "algorithms",
+          "title": "When an arbitrarily patient controller changes its mind",
+          "title_en": "When an arbitrarily patient controller changes its mind",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.97,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q13",
+          "domain": "systems",
+          "title": "A storage array surviving every repair history",
+          "title_en": "A storage array surviving every repair history",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.96,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q14",
+          "domain": "systems",
+          "title": "Hot replicas at the intersection limit",
+          "title_en": "Hot replicas at the intersection limit",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.96,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q15",
+          "domain": "systems",
+          "title": "What a one-counter ring monitor can reconstruct",
+          "title_en": "What a one-counter ring monitor can reconstruct",
+          "status": "graded",
+          "score": 8,
+          "confidence": 0.87,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 0,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q16",
+          "domain": "systems",
+          "title": "Epoch allocation with stale readers",
+          "title_en": "Epoch allocation with stale readers",
+          "status": "graded",
+          "score": 9,
+          "confidence": 0.88,
+          "criteria": {
+            "C1": 1,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q17",
+          "domain": "causal",
+          "title": "Four experiments that pass every triple audit",
+          "title_en": "Four experiments that pass every triple audit",
+          "status": "graded",
+          "score": 8,
+          "confidence": 0.8,
+          "criteria": {
+            "C1": 1,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 1
+          }
+        },
+        {
+          "id": "Q18",
+          "domain": "causal",
+          "title": "The unobserved benefits of an ordered intervention",
+          "title_en": "The unobserved benefits of an ordered intervention",
+          "status": "graded",
+          "score": 8,
+          "confidence": 0.82,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 1,
+            "C4": 2,
+            "C5": 1
+          }
+        },
+        {
+          "id": "Q19",
+          "domain": "causal",
+          "title": "Can the instruments share a hidden ancestry?",
+          "title_en": "Can the instruments share a hidden ancestry?",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.95,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q20",
+          "domain": "causal",
+          "title": "What a jointly diagonalizable trial fails to identify",
+          "title_en": "What a jointly diagonalizable trial fails to identify",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.95,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q21",
+          "domain": "decision",
+          "title": "A predictor that is never told when the experiment ends",
+          "title_en": "A predictor that is never told when the experiment ends",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.95,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q22",
+          "domain": "decision",
+          "title": "How costly is an unknown hiring deadline?",
+          "title_en": "How costly is an unknown hiring deadline?",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.97,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q23",
+          "domain": "decision",
+          "title": "Capacity insurance when only two moments survive",
+          "title_en": "Capacity insurance when only two moments survive",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.95,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        },
+        {
+          "id": "Q24",
+          "domain": "decision",
+          "title": "The price of integer evidence",
+          "title_en": "The price of integer evidence",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.95,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          }
+        }
+      ],
+      "usage": {
+        "tokens": {
+          "value": 656212409,
+          "estimated": true
+        },
+        "tokens_per_second": {
+          "value": 118.5429906751915,
+          "estimated": true
+        },
+        "api_cost_usd": {
+          "value": 15.50377101,
+          "estimated": true
+        }
+      }
+    }
+  ],
+  "incomplete": [
+    {
+      "id": "unlimited-81f4c8a8957a4351",
+      "model": "Kimi-K3.2-Flash",
+      "platform": "Kimi Work",
+      "protocol": "Unlimited",
+      "scored_points": 88,
+      "scored_maximum": 100,
+      "scored_items": 50,
+      "pending_items": 70
+    }
+  ]
+}

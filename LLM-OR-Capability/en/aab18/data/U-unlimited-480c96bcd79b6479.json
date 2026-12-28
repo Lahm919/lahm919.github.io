@@ -553,5 +553,19 @@
   "run_id": "AAB18U-Hy41Flash-WB-20261224-1828",
   "administration_note": "User-attributed model/platform; submission model_reported is unknown. The grading bundle files were created/updated on 2026-12-24, and the answer self-reports a 2026-12-24 run_id. The date is recorded as 2026-12-24; platform-side timestamps are unavailable.",
   "date_basis": "Grading bundle files are dated 2026-12-24 and the submission self-reports a run_id on 2026-12-24; platform-side execution logs are unavailable.",
+  "usage": {
+    "tokens": {
+      "value": 45795452,
+      "estimated": true
+    },
+    "tokens_per_second": {
+      "value": 119.83517893,
+      "estimated": true
+    },
+    "api_cost_usd": {
+      "value": 0.271580811,
+      "estimated": true
+    }
+  },
   "grading_evidence_zh": "../../../aab18/data/U-unlimited-480c96bcd79b6479.json#/grading_evidence"
 }
