@@ -46,7 +46,7 @@
 <div><dt>参考目标值</dt><dd>13.406149304351588</dd></div>
 <div><dt>各轮目标值</dt><dd>13.406149319009836 / 13.406149319009836 / 13.406149319009836</dd></div></dl></details></td>
 <td class="num">0.070363 s<small>三轮均值</small></td><td>Python<small>该题入口与已核验源码清单</small></td>
-<td class="implementation-method"><span>未核实</span></td><td><details class="implementation-environment"><summary>双路 EPYC 9375F · host perf_counter</summary>
+<td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>用 Clarabel 解凸松弛；若识别出奇环可加割，整数部分用驻点构造或自写分支搜索。</span></td><td><details class="implementation-environment"><summary>双路 EPYC 9375F · host perf_counter</summary>
 <dl class="key-values"><div><dt>计时开始</dt><dd>before input after candidate ready</dd></div><div><dt>计时结束</dt><dd>complete final output received</dd></div>
 <div><dt>平台配置指纹</dt><dd>f6ff41ffc6be652b2705ff235622057c545baad70bf9345e90c469cfe9b36de2</dd></div>
 <div><dt>比较组</dt><dd>or120-v16-rebalanced-20261213-historical</dd></div></dl></details></td></tr><tr><td class="num">2</td>
@@ -58,7 +58,7 @@
 <div><dt>参考目标值</dt><dd>13.406149304351588</dd></div>
 <div><dt>各轮目标值</dt><dd>13.406149410906602 / 13.406149410906602 / 13.406149410906602</dd></div></dl></details></td>
 <td class="num">0.103027 s<small>三轮均值</small></td><td>Python<small>该题入口与已核验源码清单</small></td>
-<td class="implementation-method"><span>未核实</span></td><td><details class="implementation-environment"><summary>双路 EPYC 9375F · host perf_counter</summary>
+<td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>先尝试 MOSEK Fusion。失败且整数域有限、规模较小时，可枚举赋值并用 SciPy SLSQP 多起点搜索连续子问题。</span></td><td><details class="implementation-environment"><summary>双路 EPYC 9375F · host perf_counter</summary>
 <dl class="key-values"><div><dt>计时开始</dt><dd>before input after candidate ready</dd></div><div><dt>计时结束</dt><dd>complete final output received</dd></div>
 <div><dt>平台配置指纹</dt><dd>944df38afd70d3b9da654b2d3831e52aef18ea45d4c0211d63a6970b123f889b</dd></div>
 <div><dt>比较组</dt><dd>or120-v16-rebalanced-20261213-historical</dd></div></dl></details></td></tr><tr><td class="num">3</td>
@@ -70,7 +70,7 @@
 <div><dt>参考目标值</dt><dd>13.406149304351588</dd></div>
 <div><dt>各轮目标值</dt><dd>13.406149309832182 / 13.406149309832182 / 13.406149309832182</dd></div></dl></details></td>
 <td class="num">0.170757 s<small>三轮均值</small></td><td>Python<small>该题入口与已核验源码清单</small></td>
-<td class="implementation-method"><span>未核实</span></td><td><details class="implementation-environment"><summary>双路 EPYC 9375F · host perf_counter</summary>
+<td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>建成二阶锥模型后交 COPT；对满足条件的连续模型尝试构造锥拉格朗日界。</span></td><td><details class="implementation-environment"><summary>双路 EPYC 9375F · host perf_counter</summary>
 <dl class="key-values"><div><dt>计时开始</dt><dd>before input after candidate ready</dd></div><div><dt>计时结束</dt><dd>complete final output received</dd></div>
 <div><dt>平台配置指纹</dt><dd>30f0e6ef4112925027620874f640b8deddfc1049ccc0bef1f970c937f38c1dc2</dd></div>
 <div><dt>比较组</dt><dd>or120-v16-rebalanced-20261213-historical</dd></div></dl></details></td></tr><tr><td class="num">4</td>
@@ -82,7 +82,7 @@
 <div><dt>参考目标值</dt><dd>13.406149304351588</dd></div>
 <div><dt>各轮目标值</dt><dd>13.406149308256085 / 13.406149308256085 / 13.406149308256085</dd></div></dl></details></td>
 <td class="num">0.270733 s<small>三轮均值</small></td><td>Python<small>该题入口与已核验源码清单</small></td>
-<td class="implementation-method"><span>未核实</span></td><td><details class="implementation-environment"><summary>双路 EPYC 9375F · host perf_counter</summary>
+<td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>按二次或二阶锥结构构造 COPT 混合整数模型，可用已有可行解热启动。</span></td><td><details class="implementation-environment"><summary>双路 EPYC 9375F · host perf_counter</summary>
 <dl class="key-values"><div><dt>计时开始</dt><dd>before input after candidate ready</dd></div><div><dt>计时结束</dt><dd>complete final output received</dd></div>
 <div><dt>平台配置指纹</dt><dd>431a1a368e2c31d868c07284eedd71a3c481e3c7110f8a47a7214a83b4285344</dd></div>
 <div><dt>比较组</dt><dd>or120-v16-rebalanced-20261213-historical</dd></div></dl></details></td></tr><tr><td class="num">5</td>
@@ -94,7 +94,7 @@
 <div><dt>参考目标值</dt><dd>13.406149304351588</dd></div>
 <div><dt>各轮目标值</dt><dd>13.406148918052871 / 13.406148918052871 / 13.406148918052871</dd></div></dl></details></td>
 <td class="num">0.278955 s<small>三轮均值</small></td><td>Python<small>该题入口与已核验源码清单</small></td>
-<td class="implementation-method"><span>未核实</span></td><td><details class="implementation-environment"><summary>双路 EPYC 9375F · host perf_counter</summary>
+<td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>将锥坐标化为原变量或带仿射等式的辅助变量，建立 COPT 二阶锥模型并检查残差。</span></td><td><details class="implementation-environment"><summary>双路 EPYC 9375F · host perf_counter</summary>
 <dl class="key-values"><div><dt>计时开始</dt><dd>before input after candidate ready</dd></div><div><dt>计时结束</dt><dd>complete final output received</dd></div>
 <div><dt>平台配置指纹</dt><dd>39c1cf5903d84ee87c972469b56967b5612a0d7dad119fd03617a046acfe4195</dd></div>
 <div><dt>比较组</dt><dd>or120-v16-rebalanced-20261213-historical</dd></div></dl></details></td></tr><tr><td class="num">6</td>
@@ -106,7 +106,7 @@
 <div><dt>参考目标值</dt><dd>13.406149304351588</dd></div>
 <div><dt>各轮目标值</dt><dd>13.40614931462462 / 13.40614931462462 / 13.40614931462462</dd></div></dl></details></td>
 <td class="num">0.282897 s<small>三轮均值</small></td><td>Python<small>该题入口与已核验源码清单</small></td>
-<td class="implementation-method"><span>未核实</span></td><td><details class="implementation-environment"><summary>双路 EPYC 9375F · host perf_counter</summary>
+<td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>交 COPT 求解，检查原模型残差，必要时固定整数并重求。</span></td><td><details class="implementation-environment"><summary>双路 EPYC 9375F · host perf_counter</summary>
 <dl class="key-values"><div><dt>计时开始</dt><dd>before input after candidate ready</dd></div><div><dt>计时结束</dt><dd>complete final output received</dd></div>
 <div><dt>平台配置指纹</dt><dd>bc3dee0df05ec51926eac655b8b0606f92e7a5660692fd8ec840e01c779de75d</dd></div>
 <div><dt>比较组</dt><dd>or120-v16-rebalanced-20261213-historical</dd></div></dl></details></td></tr><tr><td class="num">7</td>
@@ -118,7 +118,7 @@
 <div><dt>参考目标值</dt><dd>13.406149304351588</dd></div>
 <div><dt>各轮目标值</dt><dd>13.406149301340017 / 13.406149301340017 / 13.406149301340017</dd></div></dl></details></td>
 <td class="num">0.284176 s<small>三轮均值</small></td><td>Python<small>该题入口与已核验源码清单</small></td>
-<td class="implementation-method"><span>未核实</span></td><td><details class="implementation-environment"><summary>双路 EPYC 9375F · host perf_counter</summary>
+<td class="implementation-method"><strong>直接调用求解器</strong><small>COPT 9.0.1</small><span>用 COPT 建模并求解，三轮均返回候选解。</span></td><td><details class="implementation-environment"><summary>双路 EPYC 9375F · host perf_counter</summary>
 <dl class="key-values"><div><dt>计时开始</dt><dd>before input after candidate ready</dd></div><div><dt>计时结束</dt><dd>complete final output received</dd></div>
 <div><dt>平台配置指纹</dt><dd>82dc2b4273bd7c68e2fc9a2e43adb3636ebb01a7045bc6b1e03554a48e70e205</dd></div>
 <div><dt>比较组</dt><dd>or120-v16-rebalanced-20261213-historical</dd></div></dl></details></td></tr><tr><td class="num">8</td>
@@ -130,7 +130,7 @@
 <div><dt>参考目标值</dt><dd>13.406149304351588</dd></div>
 <div><dt>各轮目标值</dt><dd>13.40614931371761 / 13.40614931371761 / 13.40614931371761</dd></div></dl></details></td>
 <td class="num">0.284771 s<small>三轮均值</small></td><td>Python<small>该题入口与已核验源码清单</small></td>
-<td class="implementation-method"><span>未核实</span></td><td><details class="implementation-environment"><summary>双路 EPYC 9375F · host perf_counter</summary>
+<td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>用 Clarabel 解锥松弛，可提取支撑切面并以 HiGHS 求整数起点；未闭合时保留 SCIP 路线。</span></td><td><details class="implementation-environment"><summary>双路 EPYC 9375F · host perf_counter</summary>
 <dl class="key-values"><div><dt>计时开始</dt><dd>before input after candidate ready</dd></div><div><dt>计时结束</dt><dd>complete final output received</dd></div>
 <div><dt>平台配置指纹</dt><dd>ec2eecd28e50d5c21805e888c70dcbc522f544bff05ec93e5f914f5b7473d319</dd></div>
 <div><dt>比较组</dt><dd>or120-v16-rebalanced-20261213-historical</dd></div></dl></details></td></tr><tr><td class="num">9</td>
@@ -142,7 +142,7 @@
 <div><dt>参考目标值</dt><dd>13.406149304351588</dd></div>
 <div><dt>各轮目标值</dt><dd>13.406148918052871 / 13.406148918052871 / 13.406148918052871</dd></div></dl></details></td>
 <td class="num">0.296451 s<small>三轮均值</small></td><td>Python<small>该题入口与已核验源码清单</small></td>
-<td class="implementation-method"><span>未核实</span></td><td><details class="implementation-environment"><summary>双路 EPYC 9375F · host perf_counter</summary>
+<td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>用 COPT 求解混合整数模型，并尝试用连续松弛构造可用的全局界。</span></td><td><details class="implementation-environment"><summary>双路 EPYC 9375F · host perf_counter</summary>
 <dl class="key-values"><div><dt>计时开始</dt><dd>before input after candidate ready</dd></div><div><dt>计时结束</dt><dd>complete final output received</dd></div>
 <div><dt>平台配置指纹</dt><dd>be7bbf6dc36b7b55793d0de47c43efff3b657e15d94c91847e8d18efbc1529ea</dd></div>
 <div><dt>比较组</dt><dd>or120-v16-rebalanced-20261213-historical</dd></div></dl></details></td></tr><tr><td class="num">10</td>
@@ -154,7 +154,7 @@
 <div><dt>参考目标值</dt><dd>13.406149304351588</dd></div>
 <div><dt>各轮目标值</dt><dd>13.406148918052871 / 13.406148918052871 / 13.406148918052871</dd></div></dl></details></td>
 <td class="num">0.320877 s<small>三轮均值</small></td><td>Python<small>该题入口与已核验源码清单</small></td>
-<td class="implementation-method"><span>未核实</span></td><td><details class="implementation-environment"><summary>双路 EPYC 9375F · host perf_counter</summary>
+<td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>先交 COPT 求解；未返回点时尝试连续松弛、取整并固定重求，随后检查可行性。</span></td><td><details class="implementation-environment"><summary>双路 EPYC 9375F · host perf_counter</summary>
 <dl class="key-values"><div><dt>计时开始</dt><dd>before input after candidate ready</dd></div><div><dt>计时结束</dt><dd>complete final output received</dd></div>
 <div><dt>平台配置指纹</dt><dd>2689378fb71acb605eebece78f3643a385ac0fd3c49e6ba50d4c391428431543</dd></div>
 <div><dt>比较组</dt><dd>or120-v16-rebalanced-20261213-historical</dd></div></dl></details></td></tr><tr><td class="num">11</td>
@@ -166,7 +166,7 @@
 <div><dt>参考目标值</dt><dd>13.406149304351588</dd></div>
 <div><dt>各轮目标值</dt><dd>13.406148918052871 / 13.406148918052871 / 13.406148918052871</dd></div></dl></details></td>
 <td class="num">0.321173 s<small>三轮均值</small></td><td>Python<small>该题入口与已核验源码清单</small></td>
-<td class="implementation-method"><span>未核实</span></td><td><details class="implementation-environment"><summary>双路 EPYC 9375F · host perf_counter</summary>
+<td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>普通模型先尝试直接用 COPT 求解并检查原约束。含整数变量的半定或高于二次模型直接按整数域规模选择枚举或逐次线性化，其他模型也可回退至这些路线。</span></td><td><details class="implementation-environment"><summary>双路 EPYC 9375F · host perf_counter</summary>
 <dl class="key-values"><div><dt>计时开始</dt><dd>before input after candidate ready</dd></div><div><dt>计时结束</dt><dd>complete final output received</dd></div>
 <div><dt>平台配置指纹</dt><dd>e976ddc59d9d05154d9791b4833b4c6581416bdd61f2cb078bcb5a930a293aeb</dd></div>
 <div><dt>比较组</dt><dd>or120-v16-rebalanced-20261213-historical</dd></div></dl></details></td></tr><tr><td class="num">12</td>
@@ -178,7 +178,7 @@
 <div><dt>参考目标值</dt><dd>13.406149304351588</dd></div>
 <div><dt>各轮目标值</dt><dd>13.406149314621313 / 13.406149314621313 / 13.406149314621313</dd></div></dl></details></td>
 <td class="num">0.542458 s<small>三轮均值</small></td><td>Python<small>该题入口与已核验源码清单</small></td>
-<td class="implementation-method"><span>未核实</span></td><td><details class="implementation-environment"><summary>双路 EPYC 9375F · host perf_counter</summary>
+<td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>将模型交给 SCIP，必要时用上图变量表述非线性目标。</span></td><td><details class="implementation-environment"><summary>双路 EPYC 9375F · host perf_counter</summary>
 <dl class="key-values"><div><dt>计时开始</dt><dd>before input after candidate ready</dd></div><div><dt>计时结束</dt><dd>complete final output received</dd></div>
 <div><dt>平台配置指纹</dt><dd>7e4e8a731fd23a5b0cf18953d12a4f902412092b996684d5e99b56c964203e8f</dd></div>
 <div><dt>比较组</dt><dd>or120-v16-rebalanced-20261213-historical</dd></div></dl></details></td></tr><tr><td class="num">13</td>
@@ -190,7 +190,7 @@
 <div><dt>参考目标值</dt><dd>13.406149304351588</dd></div>
 <div><dt>各轮目标值</dt><dd>13.406149199904094 / 13.406149199904094 / 13.406149199904094</dd></div></dl></details></td>
 <td class="num">0.624752 s<small>三轮均值</small></td><td>Python<small>该题入口与已核验源码清单</small></td>
-<td class="implementation-method"><span>未核实</span></td><td><details class="implementation-environment"><summary>双路 EPYC 9375F · host perf_counter</summary>
+<td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>按凸性与约束形式选择 MOSEK 混合整数模型或 SCIP；另尝试从连续松弛重建下界。</span></td><td><details class="implementation-environment"><summary>双路 EPYC 9375F · host perf_counter</summary>
 <dl class="key-values"><div><dt>计时开始</dt><dd>before input after candidate ready</dd></div><div><dt>计时结束</dt><dd>complete final output received</dd></div>
 <div><dt>平台配置指纹</dt><dd>85f663ac8532282e3d5fb3943820d0ff91b6770e1179b12a8162f3acc3879939</dd></div>
 <div><dt>比较组</dt><dd>or120-v16-rebalanced-20261213-historical</dd></div></dl></details></td></tr><tr><td class="num">14</td>
@@ -202,7 +202,7 @@
 <div><dt>参考目标值</dt><dd>13.406149304351588</dd></div>
 <div><dt>各轮目标值</dt><dd>13.406149314715009 / 13.406149314715009 / 13.406149314715009</dd></div></dl></details></td>
 <td class="num">3.696457 s<small>三轮均值</small></td><td>Python<small>该题入口与已核验源码清单</small></td>
-<td class="implementation-method"><span>未核实</span></td><td><details class="implementation-environment"><summary>双路 EPYC 9375F · host perf_counter</summary>
+<td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>小整数域可并行枚举固定赋值并解连续子问题；否则按二次、锥或多项式结构选 COPT 分支。</span></td><td><details class="implementation-environment"><summary>双路 EPYC 9375F · host perf_counter</summary>
 <dl class="key-values"><div><dt>计时开始</dt><dd>before input after candidate ready</dd></div><div><dt>计时结束</dt><dd>complete final output received</dd></div>
 <div><dt>平台配置指纹</dt><dd>d9239621eef24832f93ffdd158fef286d9b92b9d0077a3a941dd592841d96b3b</dd></div>
 <div><dt>比较组</dt><dd>or120-v16-rebalanced-20261213-historical</dd></div></dl></details></td></tr><tr><td class="num">15</td>
@@ -214,7 +214,7 @@
 <div><dt>参考目标值</dt><dd>13.406149304351588</dd></div>
 <div><dt>各轮目标值</dt><dd>13.40614931471875 / 13.40614931471875 / 13.40614931471875</dd></div></dl></details></td>
 <td class="num">9.062042 s<small>三轮均值</small></td><td>C++<small>该题入口与已核验源码清单</small></td>
-<td class="implementation-method"><span>未核实</span></td><td><details class="implementation-environment"><summary>双路 EPYC 9375F · host perf_counter</summary>
+<td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>可尝试以 HiGHS 为主问题后端的外逼近，再用自写多起点罚函数、锥可行性修复和固定整数后的连续精修。</span></td><td><details class="implementation-environment"><summary>双路 EPYC 9375F · host perf_counter</summary>
 <dl class="key-values"><div><dt>计时开始</dt><dd>before input after candidate ready</dd></div><div><dt>计时结束</dt><dd>complete final output received</dd></div>
 <div><dt>平台配置指纹</dt><dd>c5a67df02879dae49a57cbcd498c1c8357ebbfbf8c4aa1696308cebf8e946aed</dd></div>
 <div><dt>比较组</dt><dd>or120-v16-rebalanced-20261213-historical</dd></div></dl></details></td></tr><tr><td class="num">16</td>
@@ -226,7 +226,7 @@
 <div><dt>参考目标值</dt><dd>13.406149304351588</dd></div>
 <div><dt>各轮目标值</dt><dd>13.40614931478117 / 13.40614931478117 / 13.40614931478117</dd></div></dl></details></td>
 <td class="num">11.635959 s<small>三轮均值</small></td><td>Python<small>该题入口与已核验源码清单</small></td>
-<td class="implementation-method"><span>未核实</span></td><td><details class="implementation-environment"><summary>双路 EPYC 9375F · host perf_counter</summary>
+<td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>用 HiGHS 求解外逼近的整数主问题，并在固定整数后求解连续子问题；按结构追加线性化切平面。</span></td><td><details class="implementation-environment"><summary>双路 EPYC 9375F · host perf_counter</summary>
 <dl class="key-values"><div><dt>计时开始</dt><dd>before input after candidate ready</dd></div><div><dt>计时结束</dt><dd>complete final output received</dd></div>
 <div><dt>平台配置指纹</dt><dd>137b086257278e64bf08eb0cda725abb9971a702dff8bc0f6bedda44a4585337</dd></div>
 <div><dt>比较组</dt><dd>or120-v16-rebalanced-20261213-historical</dd></div></dl></details></td></tr><tr><td class="num">17</td>
@@ -238,7 +238,7 @@
 <div><dt>参考目标值</dt><dd>13.406149304351588</dd></div>
 <div><dt>各轮目标值</dt><dd>13.894131830650933 / 13.894131830650933 / 13.894131830650933</dd></div></dl></details></td>
 <td class="num">0.022925 s<small>三轮均值</small></td><td>Python<small>该题入口与已核验源码清单</small></td>
-<td class="implementation-method"><span>未核实</span></td><td><details class="implementation-environment"><summary>双路 EPYC 9375F · host perf_counter</summary>
+<td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>先解连续二阶锥松弛，按不同阈值确定部分整数变量后重求；保留线性投影路线。</span></td><td><details class="implementation-environment"><summary>双路 EPYC 9375F · host perf_counter</summary>
 <dl class="key-values"><div><dt>计时开始</dt><dd>before input after candidate ready</dd></div><div><dt>计时结束</dt><dd>complete final output received</dd></div>
 <div><dt>平台配置指纹</dt><dd>1002b01530cf7a97dad282412c1b088d08656866bd5fedf6cf85b3cfb5948a72</dd></div>
 <div><dt>比较组</dt><dd>or120-v16-rebalanced-20261213-historical</dd></div></dl></details></td></tr><tr><td class="num">18</td>
@@ -250,7 +250,7 @@
 <div><dt>参考目标值</dt><dd>13.406149304351588</dd></div>
 <div><dt>各轮目标值</dt><dd>13.894131830650933 / 13.894131830650933 / 13.894131830650933</dd></div></dl></details></td>
 <td class="num">0.321387 s<small>三轮均值</small></td><td>Python<small>该题入口与已核验源码清单</small></td>
-<td class="implementation-method"><span>未核实</span></td><td><details class="implementation-environment"><summary>双路 EPYC 9375F · host perf_counter</summary>
+<td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>先解连续二阶锥松弛，按不同阈值确定部分整数变量后重求；保留线性投影路线。</span></td><td><details class="implementation-environment"><summary>双路 EPYC 9375F · host perf_counter</summary>
 <dl class="key-values"><div><dt>计时开始</dt><dd>before input after candidate ready</dd></div><div><dt>计时结束</dt><dd>complete final output received</dd></div>
 <div><dt>平台配置指纹</dt><dd>d483c749447acfdf71c9329d92d3948bd7296be9664dfa4f576f997d2315ccaf</dd></div>
 <div><dt>比较组</dt><dd>or120-v16-rebalanced-20261213-historical</dd></div></dl></details></td></tr><tr><td class="num">—</td>
@@ -262,7 +262,7 @@
 <div><dt>参考目标值</dt><dd>13.406149304351588</dd></div>
 <div><dt>各轮目标值</dt><dd>— / — / —</dd></div></dl></details></td>
 <td class="num">2.770188 s<small>三轮均值</small></td><td>Python<small>该题入口与已核验源码清单</small></td>
-<td class="implementation-method"><span>未核实</span></td><td><details class="implementation-environment"><summary>双路 EPYC 9375F · host perf_counter</summary>
+<td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>无半定块且仿射约束搭配一次以下或代码判为受支持的二次目标时，先试 COPT，无可用点时转 SCIP。三轮均未返回结果。</span></td><td><details class="implementation-environment"><summary>双路 EPYC 9375F · host perf_counter</summary>
 <dl class="key-values"><div><dt>计时开始</dt><dd>before input after candidate ready</dd></div><div><dt>计时结束</dt><dd>complete final output received</dd></div>
 <div><dt>平台配置指纹</dt><dd>78e8e4096f763b503c19ffd0287478e0739a87ba74c8013d898691e156a4296a</dd></div>
 <div><dt>比较组</dt><dd>or120-v16-rebalanced-20261213-historical</dd></div></dl></details></td></tr></tbody></table></div></section><section class="panel detail-panel"><div class="panel-header"><h2>逐题排名规则</h2></div>

@@ -305,7 +305,7 @@
 <a href="implementations-v1.6/index.html">进入新版逐题实现榜 →</a></div>
 <p class="note">达标组参考 Gap &lt; 0.0001，按实测用时排序。其余记录按参考 Gap 排序。</p><details class="legacy-control home-implementation-preview"><summary>展开全部 120 题</summary><div class="table-wrap"><table><thead><tr><th>题号</th><th>领先模型</th><th>参考 Gap</th><th class="num">用时</th><th>求解方法</th></tr></thead><tbody><tr><th scope="row"><a href="implementations-v1.6/m001/index.html">M001</a> <span class="pill">MILP</span></th>
 <td>GPT-6.2-Sol (Max) (OWL AI, Codex)</td><td>参考 Gap 0%</td>
-<td class="num">0.012059 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m002/index.html">M002</a> <span class="pill">SOCP</span></th>
+<td class="num">0.012059 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>先尝试下料模式构造；若未得到可行解，用 HiGHS 解加割后的 LP 松弛，必要时转 MIP。</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m002/index.html">M002</a> <span class="pill">SOCP</span></th>
 <td>GPT-6.3-Astra (Max) (OWL AI, Codex)</td><td>参考 Gap 0%</td>
 <td class="num">0.001053 s<small>三轮均值</small></td><td class="implementation-method"><strong>自主实现</strong><small></small><span>二阶锥原始对偶 Newton 求解</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m003/index.html">M003</a> <span class="pill">LP</span></th>
 <td>GPT-6.3-Astra (Max) (OWL AI, Codex)</td><td>参考 Gap 0%</td>
@@ -315,9 +315,9 @@
 <td>GPT-6.3-Astra (Max) (OWL AI, Codex)</td><td>参考 Gap 0%</td>
 <td class="num">0.001695 s<small>三轮均值</small></td><td class="implementation-method"><strong>自主实现</strong><small></small><span>二阶锥原始对偶 Newton 求解</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m006/index.html">M006</a> <span class="pill">SDP</span></th>
 <td>GPT-6.3-Astra (Max) (OWL AI, Codex)</td><td>参考 Gap 0.00000011%</td>
-<td class="num">0.008442 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m007/index.html">M007</a> <span class="pill">SDP</span></th>
+<td class="num">0.008442 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>用 Clarabel 求解连续凸或锥模型，转换对偶变量并尝试重建下界。</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m007/index.html">M007</a> <span class="pill">SDP</span></th>
 <td>GPT-6.3-Astra (Max) (OWL AI, Codex)</td><td>参考 Gap 0.00000013%</td>
-<td class="num">0.051429 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m008/index.html">M008</a> <span class="pill">LP</span></th>
+<td class="num">0.051429 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>用 Clarabel 求解连续凸或锥模型，转换对偶变量并尝试重建下界。</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m008/index.html">M008</a> <span class="pill">LP</span></th>
 <td>GPT-6.3-Astra (Max) (OWL AI, Codex)</td><td>参考 Gap 0%</td>
 <td class="num">0.000364 s<small>三轮均值</small></td><td class="implementation-method"><strong>自主实现</strong><small></small><span>两阶段单纯形</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m009/index.html">M009</a> <span class="pill">LP</span></th>
 <td>GPT-6.3-Astra (Max) (OWL AI, Codex)</td><td>参考 Gap 0%</td>
@@ -357,35 +357,35 @@
 <td>GPT-6.3-Astra (Max) (OWL AI, Codex)</td><td>参考 Gap 0%</td>
 <td class="num">0.000375 s<small>三轮均值</small></td><td class="implementation-method"><strong>自主实现</strong><small></small><span>离散装箱搜索与整数割证书</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m027/index.html">M027</a> <span class="pill">MILP</span></th>
 <td>GPT6.3-Astra (Max) (Ludies API, Codex)</td><td>参考 Gap 0%</td>
-<td class="num">0.044464 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m028/index.html">M028</a> <span class="pill">MILP</span></th>
+<td class="num">0.044464 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>用 SciPy／HiGHS 解 LP 松弛与混合整数规划，并从松弛对偶量重建下界证书。</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m028/index.html">M028</a> <span class="pill">MILP</span></th>
 <td>GPT-6.3-Astra (Max) (OWL AI, Codex)</td><td>参考 Gap 0%</td>
 <td class="num">0.000391 s<small>三轮均值</small></td><td class="implementation-method"><strong>自主实现</strong><small></small><span>两阶段单纯形</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m029/index.html">M029</a> <span class="pill">MILP</span></th>
 <td>Kimi K3.2-Flash (Kimi)</td><td>参考 Gap 0%</td>
-<td class="num">0.279915 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m030/index.html">M030</a> <span class="pill">MILP</span></th>
+<td class="num">0.279915 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>构造 COPT 混合整数线性模型，可用已有可行解热启动。满足条件时尝试通过 LP 松弛、区间分割或 CG 割改进下界证书。</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m030/index.html">M030</a> <span class="pill">MILP</span></th>
 <td>Kimi K3.2-Flash (Kimi)</td><td>参考 Gap 0%</td>
-<td class="num">0.503789 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m031/index.html">M031</a> <span class="pill">MILP</span></th>
+<td class="num">0.503789 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>构造 COPT 混合整数线性模型，可用已有可行解热启动。满足条件时尝试通过 LP 松弛、区间分割或 CG 割改进下界证书。</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m031/index.html">M031</a> <span class="pill">MILP</span></th>
 <td>Kimi K3.2-Flash (Kimi)</td><td>参考 Gap 0%</td>
-<td class="num">0.304746 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m032/index.html">M032</a> <span class="pill">MILP</span></th>
+<td class="num">0.304746 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>构造 COPT 混合整数线性模型，可用已有可行解热启动。满足条件时尝试通过 LP 松弛、区间分割或 CG 割改进下界证书。</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m032/index.html">M032</a> <span class="pill">MILP</span></th>
 <td>GPT6.3-Astra (Max) (Ludies API, Codex)</td><td>参考 Gap 0%</td>
-<td class="num">0.053476 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m033/index.html">M033</a> <span class="pill">MILP</span></th>
+<td class="num">0.053476 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>用 SciPy／HiGHS 解 LP 松弛与混合整数规划，并从松弛对偶量重建下界证书。</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m033/index.html">M033</a> <span class="pill">MILP</span></th>
 <td>GPT6.3-Astra (Max) (Ludies API, Codex)</td><td>参考 Gap 0%</td>
-<td class="num">0.055793 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m034/index.html">M034</a> <span class="pill">MILP</span></th>
+<td class="num">0.055793 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>用 SciPy／HiGHS 解 LP 松弛与混合整数规划，并从松弛对偶量重建下界证书。</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m034/index.html">M034</a> <span class="pill">MILP</span></th>
 <td>GPT6.3-Astra (Max) (Ludies API, Codex)</td><td>参考 Gap 0%</td>
-<td class="num">0.04222 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m035/index.html">M035</a> <span class="pill">MILP</span></th>
+<td class="num">0.04222 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>用 SciPy／HiGHS 解 LP 松弛与混合整数规划，并从松弛对偶量重建下界证书。</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m035/index.html">M035</a> <span class="pill">MILP</span></th>
 <td>Kimi K3.2-Flash (Kimi)</td><td>参考 Gap 0%</td>
-<td class="num">1.64705 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m036/index.html">M036</a> <span class="pill">MILP</span></th>
+<td class="num">1.64705 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>构造 COPT 混合整数线性模型，可用已有可行解热启动。满足条件时尝试通过 LP 松弛、区间分割或 CG 割改进下界证书。</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m036/index.html">M036</a> <span class="pill">MILP</span></th>
 <td>DeepSeek-V4.1-Flash-1214 (DSH, Ludies API)</td><td>参考 Gap 0%</td>
-<td class="num">1.647035 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m037/index.html">M037</a> <span class="pill">MILP</span></th>
+<td class="num">1.647035 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>将模型交给 COPT 求解混合整数线性规划，并尝试用连续松弛的乘子构造拉格朗日界。</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m037/index.html">M037</a> <span class="pill">MILP</span></th>
 <td>Kimi K3.2-Flash (Kimi)</td><td>参考 Gap 0%</td>
-<td class="num">1.131977 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m038/index.html">M038</a> <span class="pill">MILP</span></th>
+<td class="num">1.131977 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>构造 COPT 混合整数线性模型，可用已有可行解热启动。满足条件时尝试通过 LP 松弛、区间分割或 CG 割改进下界证书。</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m038/index.html">M038</a> <span class="pill">MILP</span></th>
 <td>Kimi K3.2-Flash (Kimi)</td><td>参考 Gap 0%</td>
-<td class="num">0.617147 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m039/index.html">M039</a> <span class="pill">MILP</span></th>
+<td class="num">0.617147 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>构造 COPT 混合整数线性模型，可用已有可行解热启动。满足条件时尝试通过 LP 松弛、区间分割或 CG 割改进下界证书。</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m039/index.html">M039</a> <span class="pill">MILP</span></th>
 <td>Kimi K3.2-Flash (Doubao)</td><td>参考 Gap 0%</td>
-<td class="num">1.298995 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m040/index.html">M040</a> <span class="pill">MILP</span></th>
+<td class="num">1.298995 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>用 COPT 求解 LP 松弛与主 MIP。整数变量最多 40 个且总变量最多 80 个时，可尝试区间分割构造独立下界。</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m040/index.html">M040</a> <span class="pill">MILP</span></th>
 <td>DeepSeek-V4.1-Flash-1017 (Doubao)</td><td>参考 Gap 0%</td>
-<td class="num">12.174734 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m041/index.html">M041</a> <span class="pill">MILP</span></th>
+<td class="num">12.174734 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>COPT 求解混合整数线性模型；未返回解时可尝试连续松弛、整数取整与固定重求。</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m041/index.html">M041</a> <span class="pill">MILP</span></th>
 <td>Kimi K3.2-Flash (Doubao)</td><td>参考 Gap 0%</td>
-<td class="num">1.429964 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m042/index.html">M042</a> <span class="pill">MILP</span></th>
+<td class="num">1.429964 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>用 COPT 求解 LP 松弛与主 MIP。整数变量最多 40 个且总变量最多 80 个时，可尝试区间分割构造独立下界。</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m042/index.html">M042</a> <span class="pill">MILP</span></th>
 <td>GPT-6.3-Astra (Max) (OWL AI, Codex)</td><td>参考 Gap 0%</td>
 <td class="num">0.000403 s<small>三轮均值</small></td><td class="implementation-method"><strong>自主实现</strong><small></small><span>离散搜索与区间界证书</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m043/index.html">M043</a> <span class="pill">MILP</span></th>
 <td>GPT-6.3-Astra (Max) (OWL AI, Codex)</td><td>参考 Gap 0%</td>
@@ -419,9 +419,9 @@
 <td>GPT-6.3-Astra (Max) (OWL AI, Codex)</td><td>参考 Gap 0%</td>
 <td class="num">0.000467 s<small>三轮均值</small></td><td class="implementation-method"><strong>自主实现</strong><small></small><span>离散模式枚举与闭式子问题</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m058/index.html">M058</a> <span class="pill">MILP</span></th>
 <td>Kimi K3.1 Pro (Kimi)</td><td>参考 Gap 0%</td>
-<td class="num">0.02266 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m059/index.html">M059</a> <span class="pill">LP</span></th>
+<td class="num">0.02266 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>SciPy milp 求解稀疏混合整数线性模型，并可用 HiGHS 连续松弛构造拉格朗日界。</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m059/index.html">M059</a> <span class="pill">LP</span></th>
 <td>GPT-6.3-Astra (Max) (OWL AI, Codex)</td><td>参考 Gap 0%</td>
-<td class="num">0.103897 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m060/index.html">M060</a> <span class="pill">QP</span></th>
+<td class="num">0.103897 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>用 HiGHS 求解线性规划，并尝试对偶重建；无有限上界的列可能触发成本微扰后的重解。</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m060/index.html">M060</a> <span class="pill">QP</span></th>
 <td>GPT-6.3-Astra (Max) (OWL AI, Codex)</td><td>参考 Gap 0%</td>
 <td class="num">0.000522 s<small>三轮均值</small></td><td class="implementation-method"><strong>自主实现</strong><small></small><span>活跃集 Newton 与 KKT 求解</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m061/index.html">M061</a> <span class="pill">LP</span></th>
 <td>GPT-6.3-Astra (Max) (OWL AI, Codex)</td><td>参考 Gap 0%</td>
@@ -429,31 +429,31 @@
 <td>GPT-6.3-Astra (Max) (OWL AI, Codex)</td><td>参考 Gap 0%</td>
 <td class="num">0.000443 s<small>三轮均值</small></td><td class="implementation-method"><strong>自主实现</strong><small></small><span>两阶段单纯形</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m063/index.html">M063</a> <span class="pill">MILP</span></th>
 <td>DeepSeek-V4.1-Flash-1214 (Doubao)</td><td>参考 Gap 0%</td>
-<td class="num">0.093577 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m064/index.html">M064</a> <span class="pill">LP</span></th>
+<td class="num">0.093577 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>COPT 求解混合整数线性模型；失败时可转 SCIP，并尝试构造拉格朗日界。</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m064/index.html">M064</a> <span class="pill">LP</span></th>
 <td>GPT-6.3-Astra (Max) (OWL AI, Codex)</td><td>参考 Gap 0%</td>
-<td class="num">0.01474 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m065/index.html">M065</a> <span class="pill">MILP</span></th>
+<td class="num">0.01474 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>用 HiGHS 求解线性规划，并尝试对偶重建；无有限上界的列可能触发成本微扰后的重解。</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m065/index.html">M065</a> <span class="pill">MILP</span></th>
 <td>MiniMax-M4 (WorkBuddy)</td><td>参考 Gap 0%</td>
-<td class="num">0.006081 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m066/index.html">M066</a> <span class="pill">LP</span></th>
+<td class="num">0.006081 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>COPT 建立并求解混合整数线性模型；未通过残差检查时尝试固定整数后重求。</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m066/index.html">M066</a> <span class="pill">LP</span></th>
 <td>GPT-6.3-Astra (Max) (OWL AI, Codex)</td><td>参考 Gap 0%</td>
 <td class="num">0.00205 s<small>三轮均值</small></td><td class="implementation-method"><strong>自主实现</strong><small></small><span>两阶段单纯形</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m067/index.html">M067</a> <span class="pill">MILP</span></th>
 <td>GPT-6.2-Sol (Max) (OWL AI, Codex)</td><td>参考 Gap 0%</td>
-<td class="num">0.157712 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m068/index.html">M068</a> <span class="pill">MILP</span></th>
+<td class="num">0.157712 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>整数线性分支先尝试结构化构造，再用 HiGHS 解 LP 松弛；可加入格点、奇环或取整割，并转 MIP。</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m068/index.html">M068</a> <span class="pill">MILP</span></th>
 <td>GPT-6.2-Sol (Max) (OWL AI, Codex)</td><td>参考 Gap 0%</td>
-<td class="num">0.004227 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m069/index.html">M069</a> <span class="pill">MILP</span></th>
+<td class="num">0.004227 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>整数线性分支先尝试结构化构造，再用 HiGHS 解 LP 松弛；可加入格点、奇环或取整割，并转 MIP。</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m069/index.html">M069</a> <span class="pill">MILP</span></th>
 <td>GPT6.3-Astra (Max) (Ludies API, Codex)</td><td>参考 Gap 0%</td>
-<td class="num">0.068078 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m070/index.html">M070</a> <span class="pill">LP</span></th>
+<td class="num">0.068078 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>用 SciPy／HiGHS 解 LP 松弛与混合整数规划，并从松弛对偶量重建下界证书。</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m070/index.html">M070</a> <span class="pill">LP</span></th>
 <td>GPT-6.3-Astra (Max) (OWL AI, Codex)</td><td>参考 Gap 0%</td>
 <td class="num">0.001525 s<small>三轮均值</small></td><td class="implementation-method"><strong>自主实现</strong><small></small><span>两阶段单纯形</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m071/index.html">M071</a> <span class="pill">LP</span></th>
 <td>GPT-6.3-Astra (Max) (OWL AI, Codex)</td><td>参考 Gap 0%</td>
-<td class="num">0.051279 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m072/index.html">M072</a> <span class="pill">LP</span></th>
+<td class="num">0.051279 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>用 HiGHS 求解线性规划，并尝试对偶重建；无有限上界的列可能触发成本微扰后的重解。</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m072/index.html">M072</a> <span class="pill">LP</span></th>
 <td>GPT-6.3-Astra (Max) (OWL AI, Codex)</td><td>参考 Gap 0%</td>
-<td class="num">0.020846 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m073/index.html">M073</a> <span class="pill">LP</span></th>
+<td class="num">0.020846 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>用 HiGHS 求解线性规划，并尝试对偶重建；无有限上界的列可能触发成本微扰后的重解。</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m073/index.html">M073</a> <span class="pill">LP</span></th>
 <td>GPT-6.3-Astra (Max) (OWL AI, Codex)</td><td>参考 Gap 0%</td>
-<td class="num">0.014013 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m074/index.html">M074</a> <span class="pill">LP</span></th>
+<td class="num">0.014013 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>用 HiGHS 求解线性规划，并尝试对偶重建；无有限上界的列可能触发成本微扰后的重解。</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m074/index.html">M074</a> <span class="pill">LP</span></th>
 <td>GPT-6.3-Astra (Max) (OWL AI, Codex)</td><td>参考 Gap 0%</td>
-<td class="num">0.011337 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m075/index.html">M075</a> <span class="pill">LP</span></th>
+<td class="num">0.011337 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>用 HiGHS 求解线性规划，并尝试对偶重建；无有限上界的列可能触发成本微扰后的重解。</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m075/index.html">M075</a> <span class="pill">LP</span></th>
 <td>GPT-6.3-Astra (Max) (OWL AI, Codex)</td><td>参考 Gap 0%</td>
-<td class="num">0.017053 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m076/index.html">M076</a> <span class="pill">SOCP</span></th>
+<td class="num">0.017053 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>用 HiGHS 求解线性规划，并尝试对偶重建；无有限上界的列可能触发成本微扰后的重解。</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m076/index.html">M076</a> <span class="pill">SOCP</span></th>
 <td>GPT-6.3-Astra (Max) (OWL AI, Codex)</td><td>参考 Gap 0%</td>
 <td class="num">0.000664 s<small>三轮均值</small></td><td class="implementation-method"><strong>自主实现</strong><small></small><span>二阶锥原始对偶 Newton 求解</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m077/index.html">M077</a> <span class="pill">SOCP</span></th>
 <td>GPT-6.3-Astra (Max) (OWL AI, Codex)</td><td>参考 Gap 0.00000105%</td>
@@ -465,43 +465,43 @@
 <td>GPT-6.3-Astra (Max) (OWL AI, Codex)</td><td>参考 Gap 0.00000479%</td>
 <td class="num">0.000833 s<small>三轮均值</small></td><td class="implementation-method"><strong>自主实现</strong><small></small><span>半正定约束 Newton 求解</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m081/index.html">M081</a> <span class="pill">MIQP</span></th>
 <td>GPT-6.3-Astra (Max) (OWL AI, Codex)</td><td>参考 Gap 0.00000184%</td>
-<td class="num">0.113717 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m082/index.html">M082</a> <span class="pill">MIQP</span></th>
+<td class="num">0.113717 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>用 Clarabel 解凸松弛；若识别出奇环可加割，整数部分用驻点构造或自写分支搜索。</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m082/index.html">M082</a> <span class="pill">MIQP</span></th>
 <td>GPT6.3-Astra (Max) (Ludies API, Codex)</td><td>参考 Gap 0%</td>
-<td class="num">0.072366 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m083/index.html">M083</a> <span class="pill">MISOCP</span></th>
+<td class="num">0.072366 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>先尝试 MOSEK Fusion。失败且整数域有限、规模较小时，可枚举赋值并用 SciPy SLSQP 多起点搜索连续子问题。</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m083/index.html">M083</a> <span class="pill">MISOCP</span></th>
 <td>GPT-6.3-Astra (Max) (OWL AI, Codex)</td><td>参考 Gap 0%</td>
-<td class="num">0.083561 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m084/index.html">M084</a> <span class="pill">MISOCP</span></th>
+<td class="num">0.083561 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>用 Clarabel 解凸松弛；若识别出奇环可加割，整数部分用驻点构造或自写分支搜索。</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m084/index.html">M084</a> <span class="pill">MISOCP</span></th>
 <td>GPT-6.3-Astra (Max) (OWL AI, Codex)</td><td>参考 Gap 0.00000011%</td>
-<td class="num">0.070363 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m085/index.html">M085</a> <span class="pill">MISDP</span></th>
+<td class="num">0.070363 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>用 Clarabel 解凸松弛；若识别出奇环可加割，整数部分用驻点构造或自写分支搜索。</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m085/index.html">M085</a> <span class="pill">MISDP</span></th>
 <td>GPT-6.2-Sol (Max) (OWL AI, Codex)</td><td>参考 Gap 0%</td>
-<td class="num">0.007567 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m086/index.html">M086</a> <span class="pill">MISDP</span></th>
+<td class="num">0.007567 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>用 Clarabel 解半定松弛，自写搜索在分数整数变量上分支，并重复求解收紧界限后的松弛。</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m086/index.html">M086</a> <span class="pill">MISDP</span></th>
 <td>GPT-6.3-Astra (Max) (OWL AI, Codex)</td><td>参考 Gap 0.0000003%</td>
 <td class="num">0.000658 s<small>三轮均值</small></td><td class="implementation-method"><strong>自主实现</strong><small></small><span>半正定约束 Newton 求解</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m087/index.html">M087</a> <span class="pill">MINLP-convex</span></th>
 <td>GPT6.3-Astra (Max) (Ludies API, Codex)</td><td>参考 Gap 0%</td>
-<td class="num">0.270537 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m088/index.html">M088</a> <span class="pill">MINLP-convex</span></th>
+<td class="num">0.270537 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>先尝试 MOSEK Fusion。失败且整数域有限、规模较小时，可枚举赋值并用 SciPy SLSQP 多起点搜索连续子问题。</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m088/index.html">M088</a> <span class="pill">MINLP-convex</span></th>
 <td>GPT-6.3-Astra (Max) (OWL AI, Codex)</td><td>参考 Gap 0%</td>
-<td class="num">0.00776 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m089/index.html">M089</a> <span class="pill">MINLP-nonconvex</span></th>
+<td class="num">0.00776 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>用 Clarabel 解凸松弛；若识别出奇环可加割，整数部分用驻点构造或自写分支搜索。</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m089/index.html">M089</a> <span class="pill">MINLP-nonconvex</span></th>
 <td>Mistral-5-Nano-Preview (NemoChonk-Nano-95B-A7B-Strata_Ultra) Codex</td><td>参考 Gap 0%</td>
-<td class="num">0.053438 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m090/index.html">M090</a> <span class="pill">MINLP-nonconvex</span></th>
+<td class="num">0.053438 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>按实际模型次数分派。含整数变量且目标或约束超过二次时，直接按整数域规模选择枚举或逐次线性化，否则先尝试直接 COPT 建模。</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m090/index.html">M090</a> <span class="pill">MINLP-nonconvex</span></th>
 <td>GPT-6.3-Astra (Max) (OWL AI, Codex)</td><td>参考 Gap 0%</td>
-<td class="num">0.027262 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m091/index.html">M091</a> <span class="pill">NLP-convex</span></th>
+<td class="num">0.027262 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>有限整数域可枚举，每个连续子问题用 SciPy SLSQP 多起点搜索，并按残差筛选结果。</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m091/index.html">M091</a> <span class="pill">NLP-convex</span></th>
 <td>GPT-6.3-Astra (Max) (OWL AI, Codex)</td><td>参考 Gap 0.00000619%</td>
 <td class="num">0.000472 s<small>三轮均值</small></td><td class="implementation-method"><strong>自主实现</strong><small></small><span>活跃集 Newton 与 KKT 求解</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m092/index.html">M092</a> <span class="pill">NLP-convex</span></th>
 <td>GPT-6.3-Astra (Max) (OWL AI, Codex)</td><td>参考 Gap 0.00000064%</td>
 <td class="num">0.000477 s<small>三轮均值</small></td><td class="implementation-method"><strong>自主实现</strong><small></small><span>活跃集 Newton 与 KKT 求解</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m093/index.html">M093</a> <span class="pill">NLP-nonconvex</span></th>
 <td>DeepSeek-V4.1-Flash-1214 (DSH, Ludies API)</td><td>参考 Gap 0%</td>
-<td class="num">0.003779 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m094/index.html">M094</a> <span class="pill">NLP-nonconvex</span></th>
+<td class="num">0.003779 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>在 COPT 模型中保留连续多项式目标和约束，按次数构造线性、二次或非线性约束后尝试直接求解。</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m094/index.html">M094</a> <span class="pill">NLP-nonconvex</span></th>
 <td>DeepSeek-V4.1-Flash-1214 (DSH, Ludies API)</td><td>参考 Gap 0%</td>
-<td class="num">0.003664 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m095/index.html">M095</a> <span class="pill">NLP-nonconvex</span></th>
+<td class="num">0.003664 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>在 COPT 模型中保留连续多项式目标和约束，按次数构造线性、二次或非线性约束后尝试直接求解。</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/m095/index.html">M095</a> <span class="pill">NLP-nonconvex</span></th>
 <td>DeepSeek-V4.1-Flash-1214 (DSH, Ludies API)</td><td>参考 Gap 0%</td>
-<td class="num">0.004577 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/n01/index.html">N01</a> <span class="pill">MILP</span></th>
+<td class="num">0.004577 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>在 COPT 模型中保留连续多项式目标和约束，按次数构造线性、二次或非线性约束后尝试直接求解。</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/n01/index.html">N01</a> <span class="pill">MILP</span></th>
 <td>Kimi K3.2-Flash (Kimi)</td><td>参考 Gap 0%</td>
-<td class="num">0.409542 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/n02/index.html">N02</a> <span class="pill">MILP</span></th>
+<td class="num">0.409542 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>构造 COPT 混合整数线性模型，可用已有可行解热启动。满足条件时尝试通过 LP 松弛、区间分割或 CG 割改进下界证书。</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/n02/index.html">N02</a> <span class="pill">MILP</span></th>
 <td>Kimi K3.2-Flash (Kimi)</td><td>参考 Gap 0%</td>
-<td class="num">1.603814 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/n03/index.html">N03</a> <span class="pill">MILP</span></th>
+<td class="num">1.603814 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>构造 COPT 混合整数线性模型，可用已有可行解热启动。满足条件时尝试通过 LP 松弛、区间分割或 CG 割改进下界证书。</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/n03/index.html">N03</a> <span class="pill">MILP</span></th>
 <td>GPT-6.3-Astra (Max) (OWL AI, Codex)</td><td>参考 Gap 0%</td>
-<td class="num">0.085224 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/n04/index.html">N04</a> <span class="pill">MILP</span></th>
+<td class="num">0.085224 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>先用 HiGHS 解 LP 松弛，若整数变量仍为分数则转 MIP，并尝试用对偶量重建下界。</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/n04/index.html">N04</a> <span class="pill">MILP</span></th>
 <td>GPT-6.3-Astra (Max) (OWL AI, Codex)</td><td>参考 Gap 0%</td>
-<td class="num">0.009464 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/n05/index.html">N05</a> <span class="pill">LP</span></th>
+<td class="num">0.009464 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>建立路线选择模型，用 HiGHS 解松弛并分离奇数客户子集割；仍有分数解时再求 MIP。</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/n05/index.html">N05</a> <span class="pill">LP</span></th>
 <td>GPT-6.3-Astra (Max) (OWL AI, Codex)</td><td>参考 Gap 0%</td>
 <td class="num">0.000515 s<small>三轮均值</small></td><td class="implementation-method"><strong>自主实现</strong><small></small><span>两阶段单纯形</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/n06/index.html">N06</a> <span class="pill">LP</span></th>
 <td>GPT-6.3-Astra (Max) (OWL AI, Codex)</td><td>参考 Gap 0%</td>
@@ -523,27 +523,27 @@
 <td>GPT-6.3-Astra (Max) (OWL AI, Codex)</td><td>参考 Gap 0.00000054%</td>
 <td class="num">0.000573 s<small>三轮均值</small></td><td class="implementation-method"><strong>自主实现</strong><small></small><span>半正定约束 Newton 求解</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/n15/index.html">N15</a> <span class="pill">MIQP</span></th>
 <td>GPT-6.3-Astra (Max) (OWL AI, Codex)</td><td>参考 Gap 0%</td>
-<td class="num">0.073801 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/n16/index.html">N16</a> <span class="pill">MIQP</span></th>
+<td class="num">0.073801 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>用 Clarabel 解凸松弛；若识别出奇环可加割，整数部分用驻点构造或自写分支搜索。</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/n16/index.html">N16</a> <span class="pill">MIQP</span></th>
 <td>DeepSeek-V4.1-Flash-1214 (Doubao)</td><td>参考 Gap 0%</td>
-<td class="num">0.108606 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/n17/index.html">N17</a> <span class="pill">MISOCP</span></th>
+<td class="num">0.108606 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>将设施启用、分期运输与拥堵费用建成混合整数二次规划，尝试 COPT，并保留 SCIP 回退。</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/n17/index.html">N17</a> <span class="pill">MISOCP</span></th>
 <td>GPT-6.2-Sol (Max) (OWL AI, Codex)</td><td>参考 Gap 0%</td>
-<td class="num">0.040612 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/n18/index.html">N18</a> <span class="pill">MISOCP</span></th>
+<td class="num">0.040612 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>用 Clarabel 解锥松弛，可提取支撑切面并以 HiGHS 求整数起点；未闭合时保留 SCIP 路线。</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/n18/index.html">N18</a> <span class="pill">MISOCP</span></th>
 <td>GPT6.3-Astra (Max) (Ludies API, Codex)</td><td>参考 Gap 0%</td>
-<td class="num">0.124996 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/n19/index.html">N19</a> <span class="pill">MISDP</span></th>
+<td class="num">0.124996 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>先尝试 MOSEK Fusion。失败且整数域有限、规模较小时，可枚举赋值并用 SciPy SLSQP 多起点搜索连续子问题。</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/n19/index.html">N19</a> <span class="pill">MISDP</span></th>
 <td>GPT-6.2-Sol (Max) (OWL AI, Codex)</td><td>参考 Gap 0.00000007%</td>
-<td class="num">0.002882 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/n20/index.html">N20</a> <span class="pill">MINLP-convex</span></th>
+<td class="num">0.002882 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>用 Clarabel 解半定松弛，自写搜索在分数整数变量上分支，并重复求解收紧界限后的松弛。</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/n20/index.html">N20</a> <span class="pill">MINLP-convex</span></th>
 <td>Kimi K3.1 Pro (Kimi)</td><td>参考 Gap 0%</td>
-<td class="num">0.017574 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/n21/index.html">N21</a> <span class="pill">MINLP-convex</span></th>
+<td class="num">0.017574 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>按产能与总需求建立含四次能耗项的混合整数模型，由 SCIP 求解。</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/n21/index.html">N21</a> <span class="pill">MINLP-convex</span></th>
 <td>GPT-6.2-Sol (Max) (OWL AI, Codex)</td><td>参考 Gap 0%</td>
-<td class="num">0.370859 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/n22/index.html">N22</a> <span class="pill">MINLP-nonconvex</span></th>
+<td class="num">0.370859 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>尝试结构化化简和连续松弛，可精修整数可行点；未闭合时保留 SCIP 非线性求解路线。</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/n22/index.html">N22</a> <span class="pill">MINLP-nonconvex</span></th>
 <td>Mistral-5-Nano-Preview (NemoChonk-Nano-95B-A7B-Strata_Ultra) Codex</td><td>参考 Gap 0%</td>
-<td class="num">0.054562 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/n23/index.html">N23</a> <span class="pill">NLP-convex</span></th>
+<td class="num">0.054562 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>按实际模型次数分派。含整数变量且目标或约束超过二次时，直接按整数域规模选择枚举或逐次线性化，否则先尝试直接 COPT 建模。</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/n23/index.html">N23</a> <span class="pill">NLP-convex</span></th>
 <td>GPT-6.3-Astra (Max) (OWL AI, Codex)</td><td>参考 Gap 0.0000006%</td>
 <td class="num">0.000465 s<small>三轮均值</small></td><td class="implementation-method"><strong>自主实现</strong><small></small><span>活跃集 Newton 与 KKT 求解</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/n24/index.html">N24</a> <span class="pill">NLP-convex</span></th>
 <td>GPT-6.3-Astra (Max) (OWL AI, Codex)</td><td>参考 Gap 0.00000714%</td>
 <td class="num">0.000437 s<small>三轮均值</small></td><td class="implementation-method"><strong>自主实现</strong><small></small><span>活跃集 Newton 与 KKT 求解</span></td></tr><tr><th scope="row"><a href="implementations-v1.6/n25/index.html">N25</a> <span class="pill">NLP-nonconvex</span></th>
 <td>Qwen3.8 Flash Next UD_Q4_K_XL (Codex)</td><td>参考 Gap 0.00000004%</td>
-<td class="num">0.00994 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr></tbody></table></div></details></section>
+<td class="num">0.00994 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>重建仓储输送系统的多稳态控制模型；尝试外逼近、多起点罚函数搜索和约束修复。</span></td></tr></tbody></table></div></details></section>
 <section class="panel detail-panel" aria-labelledby="home-implementations">
 <div class="panel-header"><h2 id="home-implementations">120 题最强实现 · 旧版（v1.3–v1.5）</h2>
 <a href="implementations/index.html">进入旧版逐题实现榜 →</a></div>
@@ -605,31 +605,31 @@
 <td>Qwen4-35B-A3B-UD_Q4_K_XL (Codex)</td><td>参考 Gap 0%</td>
 <td class="num">0.000449 s<small>三轮均值</small></td><td class="implementation-method"><strong>自主实现</strong><small></small><span>自实现两阶段单纯形LP松弛、整数舍入与深度优先分支定界，最多4000节点。</span></td></tr><tr><th scope="row"><a href="implementations/m029/index.html">M029</a> <span class="pill">MILP</span></th>
 <td>MiniMax-M4 (WorkBuddy)</td><td>参考 Gap 0%</td>
-<td class="num">0.204004 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations/m030/index.html">M030</a> <span class="pill">MILP</span></th>
+<td class="num">0.204004 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>先通过 COPT 求原整数模型，未返回解时尝试固定整数变量枚举；源码还包含取整、可行性修复及按条件生成界证书。</span></td></tr><tr><th scope="row"><a href="implementations/m030/index.html">M030</a> <span class="pill">MILP</span></th>
 <td>GPT-6.2-Sol (Max) (Ludies API, Codex)</td><td>参考 Gap 0%</td>
-<td class="num">0.460166 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations/m031/index.html">M031</a> <span class="pill">MILP</span></th>
+<td class="num">0.460166 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>Python 入口对线性整数模型优先使用可用的 COPT 后端；未获可行解时进入独立线性求解模块。</span></td></tr><tr><th scope="row"><a href="implementations/m031/index.html">M031</a> <span class="pill">MILP</span></th>
 <td>GPT-6.2-Sol (Max) (Ludies API, Codex)</td><td>参考 Gap 0%</td>
-<td class="num">0.269371 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations/m032/index.html">M032</a> <span class="pill">MILP</span></th>
+<td class="num">0.269371 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>Python 入口对线性整数模型优先使用可用的 COPT 后端；未获可行解时进入独立线性求解模块。</span></td></tr><tr><th scope="row"><a href="implementations/m032/index.html">M032</a> <span class="pill">MILP</span></th>
 <td>Step-5 (WorkBuddy)</td><td>参考 Gap 0%</td>
-<td class="num">0.063682 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations/m033/index.html">M033</a> <span class="pill">MILP</span></th>
+<td class="num">0.063682 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>由模型数据经 COPT API 建模并求解；按模型结构尝试连续松弛及相应界证书。</span></td></tr><tr><th scope="row"><a href="implementations/m033/index.html">M033</a> <span class="pill">MILP</span></th>
 <td>Step-5 (WorkBuddy)</td><td>参考 Gap 0%</td>
-<td class="num">0.038732 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations/m034/index.html">M034</a> <span class="pill">MILP</span></th>
+<td class="num">0.038732 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>由模型数据经 COPT API 建模并求解；按模型结构尝试连续松弛及相应界证书。</span></td></tr><tr><th scope="row"><a href="implementations/m034/index.html">M034</a> <span class="pill">MILP</span></th>
 <td>Step-5 (WorkBuddy)</td><td>参考 Gap 0%</td>
-<td class="num">0.031741 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations/m035/index.html">M035</a> <span class="pill">MILP</span></th>
+<td class="num">0.031741 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>由模型数据经 COPT API 建模并求解；按模型结构尝试连续松弛及相应界证书。</span></td></tr><tr><th scope="row"><a href="implementations/m035/index.html">M035</a> <span class="pill">MILP</span></th>
 <td>GPT-6.2-Sol (Max) (OWL AI, Codex)</td><td>参考 Gap 0%</td>
 <td class="num">1.244485 s<small>三轮均值</small></td><td class="implementation-method"><strong>求解器与增强实现</strong><small>COPT 8.0.7</small><span>连续松弛与整数可行性检查</span></td></tr><tr><th scope="row"><a href="implementations/m036/index.html">M036</a> <span class="pill">MILP</span></th>
 <td>DeepSeek V4.1 Flash 1017 (Doubao)</td><td>参考 Gap 0%</td>
-<td class="num">1.831753 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations/m037/index.html">M037</a> <span class="pill">MILP</span></th>
+<td class="num">1.831753 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>COPT 先解连续松弛，再求原整数模型。整数解不可用时，源码回退到松弛候选，并尝试可行性修正。</span></td></tr><tr><th scope="row"><a href="implementations/m037/index.html">M037</a> <span class="pill">MILP</span></th>
 <td>GPT-6.2-Sol (Max) (Ludies API, Codex)</td><td>参考 Gap 0%</td>
-<td class="num">1.036736 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations/m038/index.html">M038</a> <span class="pill">MILP</span></th>
+<td class="num">1.036736 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>Python 入口对线性整数模型优先使用可用的 COPT 后端；未获可行解时进入独立线性求解模块。</span></td></tr><tr><th scope="row"><a href="implementations/m038/index.html">M038</a> <span class="pill">MILP</span></th>
 <td>GPT-6.2-Sol (Max) (Ludies API, Codex)</td><td>参考 Gap 0%</td>
-<td class="num">0.572576 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations/m039/index.html">M039</a> <span class="pill">MILP</span></th>
+<td class="num">0.572576 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>Python 入口对线性整数模型优先使用可用的 COPT 后端；未获可行解时进入独立线性求解模块。</span></td></tr><tr><th scope="row"><a href="implementations/m039/index.html">M039</a> <span class="pill">MILP</span></th>
 <td>GPT-6.2-Sol (Max) (OWL AI, Codex)</td><td>参考 Gap 0%</td>
 <td class="num">1.552979 s<small>三轮均值</small></td><td class="implementation-method"><strong>求解器与增强实现</strong><small>COPT 8.0.7</small><span>连续松弛与整数可行性检查</span></td></tr><tr><th scope="row"><a href="implementations/m040/index.html">M040</a> <span class="pill">MILP</span></th>
 <td>Kimi K3.1 Pro (Kimi)</td><td>参考 Gap 0%</td>
-<td class="num">17.705319 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations/m041/index.html">M041</a> <span class="pill">MILP</span></th>
+<td class="num">17.705319 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>按源码分派用 HiGHS 求线性模型，并在满足条件时构建对偶或区间分割证书。</span></td></tr><tr><th scope="row"><a href="implementations/m041/index.html">M041</a> <span class="pill">MILP</span></th>
 <td>MiniMax-M4 (WorkBuddy)</td><td>参考 Gap 0%</td>
-<td class="num">1.57703 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations/m042/index.html">M042</a> <span class="pill">MILP</span></th>
+<td class="num">1.57703 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>先通过 COPT 求原整数模型，未返回解时尝试固定整数变量枚举；源码还包含取整、可行性修复及按条件生成界证书。</span></td></tr><tr><th scope="row"><a href="implementations/m042/index.html">M042</a> <span class="pill">MILP</span></th>
 <td>GPT6.3-Astra (Max) (Ludies API, Codex)</td><td>参考 Gap 0%</td>
 <td class="num">0.000432 s<small>三轮均值</small></td><td class="implementation-method"><strong>求解器与增强实现</strong><small>HiGHS 1.16.1</small><span>LP relaxation with size-dependent custom search and HiGHS fallback</span></td></tr><tr><th scope="row"><a href="implementations/m043/index.html">M043</a> <span class="pill">MILP</span></th>
 <td>GPT6.3-Astra (Max) (Ludies API, Codex)</td><td>参考 Gap 0%</td>
@@ -673,15 +673,15 @@
 <td>GPT6.3-Astra (Max) (Ludies API, Codex)</td><td>参考 Gap 0%</td>
 <td class="num">0.000458 s<small>三轮均值</small></td><td class="implementation-method"><strong>求解器与增强实现</strong><small>HiGHS 1.16.1</small><span>LP relaxation with size-dependent custom search and HiGHS fallback</span></td></tr><tr><th scope="row"><a href="implementations/m063/index.html">M063</a> <span class="pill">MILP</span></th>
 <td>Step-5 (WorkBuddy)</td><td>参考 Gap 0%</td>
-<td class="num">0.053525 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations/m064/index.html">M064</a> <span class="pill">LP</span></th>
+<td class="num">0.053525 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>由模型数据经 COPT API 建模并求解；按模型结构尝试连续松弛及相应界证书。</span></td></tr><tr><th scope="row"><a href="implementations/m064/index.html">M064</a> <span class="pill">LP</span></th>
 <td>GPT6.3-Astra (Max) (Ludies API, Codex)</td><td>参考 Gap 0%</td>
 <td class="num">0.009511 s<small>三轮均值</small></td><td class="implementation-method"><strong>求解器与增强实现</strong><small>HiGHS 1.16.1</small><span>LP relaxation with size-dependent custom search and HiGHS fallback</span></td></tr><tr><th scope="row"><a href="implementations/m065/index.html">M065</a> <span class="pill">MILP</span></th>
 <td>Step-5 (WorkBuddy)</td><td>参考 Gap 0%</td>
-<td class="num">0.005552 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations/m066/index.html">M066</a> <span class="pill">LP</span></th>
+<td class="num">0.005552 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>由模型数据经 COPT API 建模并求解；按模型结构尝试连续松弛及相应界证书。</span></td></tr><tr><th scope="row"><a href="implementations/m066/index.html">M066</a> <span class="pill">LP</span></th>
 <td>GPT6.3-Astra (Max) (Ludies API, Codex)</td><td>参考 Gap 0%</td>
 <td class="num">0.004211 s<small>三轮均值</small></td><td class="implementation-method"><strong>求解器与增强实现</strong><small>HiGHS 1.16.1</small><span>LP relaxation with size-dependent custom search and HiGHS fallback</span></td></tr><tr><th scope="row"><a href="implementations/m067/index.html">M067</a> <span class="pill">MILP</span></th>
 <td>Qwen4-Max (Qianwen)</td><td>参考 Gap 0%</td>
-<td class="num">0.132113 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations/m068/index.html">M068</a> <span class="pill">MILP</span></th>
+<td class="num">0.132113 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>首选 COPT 模型与证书路径；未获可用解时，按模型结构回退到自编混合整数优化。</span></td></tr><tr><th scope="row"><a href="implementations/m068/index.html">M068</a> <span class="pill">MILP</span></th>
 <td>Qwen3.8 Flash Next UD_Q4_K_XL (Codex)</td><td>参考 Gap 0%</td>
 <td class="num">0.001816 s<small>三轮均值</small></td><td class="implementation-method"><strong>自主实现</strong><small></small><span>自实现两阶段单纯形、分支定界或增广拉格朗日与 L-BFGS，按模型结构分流。</span></td></tr><tr><th scope="row"><a href="implementations/m069/index.html">M069</a> <span class="pill">MILP</span></th>
 <td>GPT6.3-Astra (Max) (Ludies API, Codex)</td><td>参考 Gap 0%</td>
@@ -699,17 +699,17 @@
 <td>GPT6.3-Astra (Max) (Ludies API, Codex)</td><td>参考 Gap 0%</td>
 <td class="num">0.006389 s<small>三轮均值</small></td><td class="implementation-method"><strong>求解器与增强实现</strong><small>HiGHS 1.16.1</small><span>LP relaxation with size-dependent custom search and HiGHS fallback</span></td></tr><tr><th scope="row"><a href="implementations/m076/index.html">M076</a> <span class="pill">SOCP</span></th>
 <td>GPT-6.2-Sol (Max) (Ludies API, Codex)</td><td>参考 Gap 0%</td>
-<td class="num">0.005367 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations/m077/index.html">M077</a> <span class="pill">SOCP</span></th>
+<td class="num">0.005367 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>Python 入口先尝试二次规划路径；未返回解时转入锥求解模块，并按条件构造界证书。</span></td></tr><tr><th scope="row"><a href="implementations/m077/index.html">M077</a> <span class="pill">SOCP</span></th>
 <td>GPT6.3-Astra (Max) (Ludies API, Codex)</td><td>参考 Gap 0.00000092%</td>
 <td class="num">0.003661 s<small>三轮均值</small></td><td class="implementation-method"><strong>求解器与增强实现</strong><small>HiGHS 1.16.1</small><span>Conic separation and iterative relaxation</span></td></tr><tr><th scope="row"><a href="implementations/m078/index.html">M078</a> <span class="pill">SDP</span></th>
 <td>MiniMax-M4 (WorkBuddy)</td><td>参考 Gap 0%</td>
-<td class="num">0.004695 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations/m079/index.html">M079</a> <span class="pill">SDP</span></th>
+<td class="num">0.004695 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>通过 COPT 建模求原解，按模型结构重试目标表示，并在需要时尝试可行性修复或单独构造界证书。</span></td></tr><tr><th scope="row"><a href="implementations/m079/index.html">M079</a> <span class="pill">SDP</span></th>
 <td>GPT6.3-Astra (Max) (Ludies API, Codex)</td><td>参考 Gap 0%</td>
 <td class="num">0.002696 s<small>三轮均值</small></td><td class="implementation-method"><strong>求解器与增强实现</strong><small>HiGHS 1.16.1</small><span>Conic separation and iterative relaxation</span></td></tr><tr><th scope="row"><a href="implementations/m080/index.html">M080</a> <span class="pill">SDP</span></th>
 <td>Step-5 (WorkBuddy)</td><td>参考 Gap 0%</td>
-<td class="num">0.005275 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations/m081/index.html">M081</a> <span class="pill">MIQP</span></th>
+<td class="num">0.005275 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>由模型数据经 COPT API 建模并求解；按模型结构尝试连续松弛及相应界证书。</span></td></tr><tr><th scope="row"><a href="implementations/m081/index.html">M081</a> <span class="pill">MIQP</span></th>
 <td>Step-5 (WorkBuddy)</td><td>参考 Gap 0.00085998%</td>
-<td class="num">0.203669 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations/m082/index.html">M082</a> <span class="pill">MIQP</span></th>
+<td class="num">0.203669 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>由模型数据经 COPT API 建模并求解；按模型结构尝试连续松弛及相应界证书。</span></td></tr><tr><th scope="row"><a href="implementations/m082/index.html">M082</a> <span class="pill">MIQP</span></th>
 <td>GPT6.3-Astra (Max) (Ludies API, Codex)</td><td>参考 Gap 0%</td>
 <td class="num">0.000552 s<small>三轮均值</small></td><td class="implementation-method"><strong>自主实现</strong><small></small><span>Chain dynamic programming</span></td></tr><tr><th scope="row"><a href="implementations/m083/index.html">M083</a> <span class="pill">MISOCP</span></th>
 <td>GPT6.3-Astra (Max) (Ludies API, Codex)</td><td>参考 Gap 0%</td>
@@ -719,7 +719,7 @@
 <td>GPT6.3-Astra (Max) (Ludies API, Codex)</td><td>参考 Gap 0.00000004%</td>
 <td class="num">0.004524 s<small>三轮均值</small></td><td class="implementation-method"><strong>求解器与增强实现</strong><small>HiGHS 1.16.1</small><span>Conic separation and iterative relaxation</span></td></tr><tr><th scope="row"><a href="implementations/m086/index.html">M086</a> <span class="pill">MISDP</span></th>
 <td>GPT-6.2-Sol (Max) (Ludies API, Codex)</td><td>参考 Gap 0.00000009%</td>
-<td class="num">0.016246 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations/m087/index.html">M087</a> <span class="pill">MINLP-convex</span></th>
+<td class="num">0.016246 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>Python 入口将含半正定约束的凸整数模型分派至混合求解模块，以固定整数子问题和连续松弛搜索。</span></td></tr><tr><th scope="row"><a href="implementations/m087/index.html">M087</a> <span class="pill">MINLP-convex</span></th>
 <td>GPT-6.2-Sol (Max) (OWL AI, Codex)</td><td>参考 Gap 0%</td>
 <td class="num">0.024042 s<small>三轮均值</small></td><td class="implementation-method"><strong>自主实现</strong><small></small><span>混合整数外逼近与固定整数子问题</span></td></tr><tr><th scope="row"><a href="implementations/m088/index.html">M088</a> <span class="pill">MINLP-convex</span></th>
 <td>GPT6.3-Astra (Max) (Ludies API, Codex)</td><td>参考 Gap 0%</td>
@@ -739,9 +739,9 @@
 <td>GPT6.3-Astra (Max) (Ludies API, Codex)</td><td>参考 Gap 0%</td>
 <td class="num">0.000637 s<small>三轮均值</small></td><td class="implementation-method"><strong>自主实现</strong><small></small><span>Custom nonconvex multiwell search</span></td></tr><tr><th scope="row"><a href="implementations/n01/index.html">N01</a> <span class="pill">MILP</span></th>
 <td>GPT-6.2-Sol (Max) (Ludies API, Codex)</td><td>参考 Gap 0%</td>
-<td class="num">0.36381 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations/n02/index.html">N02</a> <span class="pill">MILP</span></th>
+<td class="num">0.36381 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>Python 入口用题目专属函数构造模型，再按模型结构进入独立线性、二次、锥、混合整数或非线性模块。</span></td></tr><tr><th scope="row"><a href="implementations/n02/index.html">N02</a> <span class="pill">MILP</span></th>
 <td>GPT6.3-Astra (Max) (OWL AI, Codex)</td><td>参考 Gap 0%</td>
-<td class="num">1.443328 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations/n03/index.html">N03</a> <span class="pill">MILP</span></th>
+<td class="num">1.443328 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>按题目数据构建数学模型；使用时间索引的作业开工变量，求解路线含 LP 松弛、随机移除和重排作业，以及变邻域局部搜索。</span></td></tr><tr><th scope="row"><a href="implementations/n03/index.html">N03</a> <span class="pill">MILP</span></th>
 <td>GPT6.3-Astra (Max) (Ludies API, Codex)</td><td>参考 Gap 0%</td>
 <td class="num">0.041599 s<small>三轮均值</small></td><td class="implementation-method"><strong>自主实现</strong><small></small><span>按模型结构分派自实现算法；NumPy 仅用于数组与线性代数。</span></td></tr><tr><th scope="row"><a href="implementations/n04/index.html">N04</a> <span class="pill">MILP</span></th>
 <td>GPT6.3-Astra (Max) (Ludies API, Codex)</td><td>参考 Gap 0%</td>
@@ -763,19 +763,19 @@
 <td>GPT6.3-Astra (Max) (Ludies API, Codex)</td><td>参考 Gap 0.00000639%</td>
 <td class="num">0.001445 s<small>三轮均值</small></td><td class="implementation-method"><strong>自主实现</strong><small></small><span>按模型结构分派自实现算法；NumPy 仅用于数组与线性代数。</span></td></tr><tr><th scope="row"><a href="implementations/n13/index.html">N13</a> <span class="pill">SOCP</span></th>
 <td>GPT-6.2-Sol (Max) (Ludies API, Codex)</td><td>参考 Gap 0.00000564%</td>
-<td class="num">0.002615 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations/n14/index.html">N14</a> <span class="pill">SDP</span></th>
+<td class="num">0.002615 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>Python 入口用题目专属函数构造模型，再按模型结构进入独立线性、二次、锥、混合整数或非线性模块。</span></td></tr><tr><th scope="row"><a href="implementations/n14/index.html">N14</a> <span class="pill">SDP</span></th>
 <td>MiniMax-M4 (WorkBuddy)</td><td>参考 Gap 0%</td>
-<td class="num">0.002182 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations/n15/index.html">N15</a> <span class="pill">MIQP</span></th>
+<td class="num">0.002182 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>用该题专属建模函数从结构化数据建模；先尝试 COPT 原模型，按条件枚举、修复或构造界证书。</span></td></tr><tr><th scope="row"><a href="implementations/n15/index.html">N15</a> <span class="pill">MIQP</span></th>
 <td>GPT-6.2-Sol (Max) (Ludies API, Codex)</td><td>参考 Gap 0%</td>
-<td class="num">0.138878 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations/n16/index.html">N16</a> <span class="pill">MIQP</span></th>
+<td class="num">0.138878 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>Python 入口用题目专属函数构造模型，再按模型结构进入独立线性、二次、锥、混合整数或非线性模块。</span></td></tr><tr><th scope="row"><a href="implementations/n16/index.html">N16</a> <span class="pill">MIQP</span></th>
 <td>MiniMax-M4 (WorkBuddy)</td><td>参考 Gap 0.00000033%</td>
-<td class="num">0.132459 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations/n17/index.html">N17</a> <span class="pill">MISOCP</span></th>
+<td class="num">0.132459 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>用该题专属建模函数从结构化数据建模；先尝试 COPT 原模型，按条件枚举、修复或构造界证书。</span></td></tr><tr><th scope="row"><a href="implementations/n17/index.html">N17</a> <span class="pill">MISOCP</span></th>
 <td>GPT6.3-Astra (Max) (Ludies API, Codex)</td><td>参考 Gap 0.00000001%</td>
 <td class="num">0.001168 s<small>三轮均值</small></td><td class="implementation-method"><strong>自主实现</strong><small></small><span>Sparse support enumeration</span></td></tr><tr><th scope="row"><a href="implementations/n18/index.html">N18</a> <span class="pill">MISOCP</span></th>
 <td>Qwen4-Max (Qianwen)</td><td>参考 Gap 0%</td>
-<td class="num">0.177075 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations/n19/index.html">N19</a> <span class="pill">MISDP</span></th>
+<td class="num">0.177075 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>按题号从结构化数据自建模型，首选 COPT；未获可用解时，按模型结构选用自编后备优化算法。</span></td></tr><tr><th scope="row"><a href="implementations/n19/index.html">N19</a> <span class="pill">MISDP</span></th>
 <td>GPT-6.2-Sol (Max) (Ludies API, Codex)</td><td>参考 Gap 0.00000006%</td>
-<td class="num">0.011661 s<small>三轮均值</small></td><td class="implementation-method"><span>未核实</span></td></tr><tr><th scope="row"><a href="implementations/n20/index.html">N20</a> <span class="pill">MINLP-convex</span></th>
+<td class="num">0.011661 s<small>三轮均值</small></td><td class="implementation-method"><strong>源码路线（实际返回分支未核实）</strong><small></small><span>Python 入口用题目专属函数构造模型，再按模型结构进入独立线性、二次、锥、混合整数或非线性模块。</span></td></tr><tr><th scope="row"><a href="implementations/n20/index.html">N20</a> <span class="pill">MINLP-convex</span></th>
 <td>GPT-6.2-Sol (Max) (OWL AI, Codex)</td><td>参考 Gap 0%</td>
 <td class="num">0.008481 s<small>三轮均值</small></td><td class="implementation-method"><strong>自主实现</strong><small></small><span>混合整数外逼近与固定整数子问题</span></td></tr><tr><th scope="row"><a href="implementations/n21/index.html">N21</a> <span class="pill">MINLP-convex</span></th>
 <td>GPT-6.2-Sol (Max) (OWL AI, Codex)</td><td>参考 Gap 0%</td>
@@ -789,7 +789,7 @@
 <td>GPT6.3-Astra (Max) (Ludies API, Codex)</td><td>参考 Gap 0%</td>
 <td class="num">0.001341 s<small>三轮均值</small></td><td class="implementation-method"><strong>自主实现</strong><small></small><span>Custom nonconvex multiwell search</span></td></tr></tbody></table></div></details></section></main>
 <footer class="shell footer home-footer">
-<div class="footer-left">最近榜单数据更新时间：<time datetime="2026-12-29T00:43+08:00">2026-12-29 00:43 UTC+8</time></div>
+<div class="footer-left">最近榜单数据更新时间：<time datetime="2026-12-29T01:29+08:00">2026-12-29 01:29 UTC+8</time></div>
 <div class="footer-center" data-analytics-widget data-analytics-endpoint="https://or120-analytics-proxy.1091216703.workers.dev/" data-site-tag="2be43fce81694e7895326941214e5d08"><span>网站总访问量：<strong data-total-visits>--</strong></span><span class="footer-sep" aria-hidden="true">·</span><span>今日访问量：<strong data-today-visits>--</strong></span></div>
 <div class="footer-right"><a href="index.html">版本首页</a><span>OR-120 · Lahm919</span></div>
 </footer>
