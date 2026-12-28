@@ -19,15 +19,15 @@
     "score_100": 20.0,
     "task_checks_passed": null,
     "task_checks_total": null,
-    "task_correct": null,
-    "proof_complete": null,
-    "verified_success": null,
+    "task_correct": 0,
+    "proof_complete": 0,
+    "verified_success": 0,
     "calibration": {
       "n": 24,
       "coverage_of_graded": 1.0,
       "mean_confidence": 0.6370833333333333,
-      "brier": null,
-      "event": null,
+      "brier": 0.4244625,
+      "event": "verified_success",
       "target_met": null
     }
   },
@@ -37,54 +37,54 @@
       "raw_score_graded": 20,
       "max_score": 40,
       "score_100": 50.0,
-      "task_correct": null,
-      "proof_complete": null,
-      "verified_success": null
+      "task_correct": 0,
+      "proof_complete": 0,
+      "verified_success": 0
     },
     "logic": {
       "graded": 4,
       "raw_score_graded": 2,
       "max_score": 40,
       "score_100": 5.0,
-      "task_correct": null,
-      "proof_complete": null,
-      "verified_success": null
+      "task_correct": 0,
+      "proof_complete": 0,
+      "verified_success": 0
     },
     "algorithms": {
       "graded": 4,
       "raw_score_graded": 11,
       "max_score": 40,
       "score_100": 27.5,
-      "task_correct": null,
-      "proof_complete": null,
-      "verified_success": null
+      "task_correct": 0,
+      "proof_complete": 0,
+      "verified_success": 0
     },
     "systems": {
       "graded": 4,
       "raw_score_graded": 8,
       "max_score": 40,
       "score_100": 20.0,
-      "task_correct": null,
-      "proof_complete": null,
-      "verified_success": null
+      "task_correct": 0,
+      "proof_complete": 0,
+      "verified_success": 0
     },
     "causal": {
       "graded": 4,
       "raw_score_graded": 4,
       "max_score": 40,
       "score_100": 10.0,
-      "task_correct": null,
-      "proof_complete": null,
-      "verified_success": null
+      "task_correct": 0,
+      "proof_complete": 0,
+      "verified_success": 0
     },
     "decision": {
       "graded": 4,
       "raw_score_graded": 3,
       "max_score": 40,
       "score_100": 7.5,
-      "task_correct": null,
-      "proof_complete": null,
-      "verified_success": null
+      "task_correct": 0,
+      "proof_complete": 0,
+      "verified_success": 0
     }
   },
   "items": [
@@ -102,7 +102,10 @@
         "C3": 1,
         "C4": 0,
         "C5": 1
-      }
+      },
+      "task_correct": false,
+      "proof_complete": false,
+      "verified_success": false
     },
     {
       "id": "Q02",
@@ -118,7 +121,10 @@
         "C3": 1,
         "C4": 1,
         "C5": 0
-      }
+      },
+      "task_correct": false,
+      "proof_complete": false,
+      "verified_success": false
     },
     {
       "id": "Q03",
@@ -134,7 +140,10 @@
         "C3": 1,
         "C4": 1,
         "C5": 0
-      }
+      },
+      "task_correct": false,
+      "proof_complete": false,
+      "verified_success": false
     },
     {
       "id": "Q04",
@@ -150,7 +159,10 @@
         "C3": 1,
         "C4": 1,
         "C5": 1
-      }
+      },
+      "task_correct": false,
+      "proof_complete": false,
+      "verified_success": false
     },
     {
       "id": "Q05",
@@ -166,7 +178,10 @@
         "C3": 0,
         "C4": 0,
         "C5": 0
-      }
+      },
+      "task_correct": false,
+      "proof_complete": false,
+      "verified_success": false
     },
     {
       "id": "Q06",
@@ -182,7 +197,10 @@
         "C3": 0,
         "C4": 0,
         "C5": 0
-      }
+      },
+      "task_correct": false,
+      "proof_complete": false,
+      "verified_success": false
     },
     {
       "id": "Q07",
@@ -198,7 +216,10 @@
         "C3": 0,
         "C4": 0,
         "C5": 0
-      }
+      },
+      "task_correct": false,
+      "proof_complete": false,
+      "verified_success": false
     },
     {
       "id": "Q08",
@@ -214,7 +235,10 @@
         "C3": 0,
         "C4": 0,
         "C5": 0
-      }
+      },
+      "task_correct": false,
+      "proof_complete": false,
+      "verified_success": false
     },
     {
       "id": "Q09",
@@ -230,7 +254,10 @@
         "C3": 0,
         "C4": 0,
         "C5": 1
-      }
+      },
+      "task_correct": false,
+      "proof_complete": false,
+      "verified_success": false
     },
     {
       "id": "Q10",
@@ -246,7 +273,10 @@
         "C3": 0,
         "C4": 0,
         "C5": 0
-      }
+      },
+      "task_correct": false,
+      "proof_complete": false,
+      "verified_success": false
     },
     {
       "id": "Q11",
@@ -262,7 +292,10 @@
         "C3": 1,
         "C4": 0,
         "C5": 0
-      }
+      },
+      "task_correct": false,
+      "proof_complete": false,
+      "verified_success": false
     },
     {
       "id": "Q12",
@@ -278,7 +311,10 @@
         "C3": 1,
         "C4": 0,
         "C5": 1
-      }
+      },
+      "task_correct": false,
+      "proof_complete": false,
+      "verified_success": false
     },
     {
       "id": "Q13",
@@ -294,7 +330,10 @@
         "C3": 0,
         "C4": 0,
         "C5": 0
-      }
+      },
+      "task_correct": false,
+      "proof_complete": false,
+      "verified_success": false
     },
     {
       "id": "Q14",
@@ -310,7 +349,10 @@
         "C3": 0,
         "C4": 1,
         "C5": 0
-      }
+      },
+      "task_correct": false,
+      "proof_complete": false,
+      "verified_success": false
     },
     {
       "id": "Q15",
@@ -326,7 +368,10 @@
         "C3": 0,
         "C4": 1,
         "C5": 0
-      }
+      },
+      "task_correct": false,
+      "proof_complete": false,
+      "verified_success": false
     },
     {
       "id": "Q16",
@@ -342,7 +387,10 @@
         "C3": 0,
         "C4": 1,
         "C5": 0
-      }
+      },
+      "task_correct": false,
+      "proof_complete": false,
+      "verified_success": false
     },
     {
       "id": "Q17",
@@ -358,7 +406,10 @@
         "C3": 0,
         "C4": 0,
         "C5": 0
-      }
+      },
+      "task_correct": false,
+      "proof_complete": false,
+      "verified_success": false
     },
     {
       "id": "Q18",
@@ -374,7 +425,10 @@
         "C3": 0,
         "C4": 0,
         "C5": 0
-      }
+      },
+      "task_correct": false,
+      "proof_complete": false,
+      "verified_success": false
     },
     {
       "id": "Q19",
@@ -390,7 +444,10 @@
         "C3": 0,
         "C4": 0,
         "C5": 0
-      }
+      },
+      "task_correct": false,
+      "proof_complete": false,
+      "verified_success": false
     },
     {
       "id": "Q20",
@@ -406,7 +463,10 @@
         "C3": 0,
         "C4": 0,
         "C5": 1
-      }
+      },
+      "task_correct": false,
+      "proof_complete": false,
+      "verified_success": false
     },
     {
       "id": "Q21",
@@ -422,7 +482,10 @@
         "C3": 0,
         "C4": 0,
         "C5": 0
-      }
+      },
+      "task_correct": false,
+      "proof_complete": false,
+      "verified_success": false
     },
     {
       "id": "Q22",
@@ -438,7 +501,10 @@
         "C3": 0,
         "C4": 0,
         "C5": 0
-      }
+      },
+      "task_correct": false,
+      "proof_complete": false,
+      "verified_success": false
     },
     {
       "id": "Q23",
@@ -454,7 +520,10 @@
         "C3": 0,
         "C4": 0,
         "C5": 0
-      }
+      },
+      "task_correct": false,
+      "proof_complete": false,
+      "verified_success": false
     },
     {
       "id": "Q24",
@@ -470,7 +539,11 @@
         "C3": 0,
         "C4": 0,
         "C5": 0
-      }
+      },
+      "task_correct": false,
+      "proof_complete": false,
+      "verified_success": false
     }
-  ]
+  ],
+  "supplemental_grading_sha256": "4159a1779e59796c3aae6fc73d38f4e5e39b02bd552589094e9188b4624745d0"
 }
