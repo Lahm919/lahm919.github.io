@@ -1997,7 +1997,7 @@
     },
     {
       "id": "limited-1c7c18506b00f28b",
-      "model": "DeepSeek-V4.1-Flash",
+      "model": "DeepSeek-V4.1-Flash-1214",
       "platform": "Doubao Work",
       "protocol": "Limited",
       "date": "2026-12-27",
@@ -2473,7 +2473,7 @@
     },
     {
       "id": "unlimited-96e6fe2a7fe4fbec",
-      "model": "DeepSeek-V4.1-Flash",
+      "model": "DeepSeek-V4.1-Flash-1214",
       "platform": "Doubao Work",
       "protocol": "Unlimited",
       "date": "2026-12-27",
