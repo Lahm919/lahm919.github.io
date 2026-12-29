@@ -3,8 +3,8 @@
   "benchmark": "AAB-24 v3.19-R2",
   "snapshot_date": "2026-12-29",
   "coverage": {
-    "limited_records": 5,
-    "unlimited_records": 5,
+    "limited_records": 6,
+    "unlimited_records": 6,
     "incomplete_records": 1,
     "calibration_eligible_records": 0
   },
@@ -5611,6 +5611,1106 @@
         "Q12"
       ],
       "supplemental_grading_sha256": "e3a7379b120f4c1d74f3235f0d16c55bb05d407b5e39629b8d0c8b57c38f8759"
+    },
+    {
+      "id": "limited-225064a28597dd34",
+      "model": "Hy4-1224",
+      "platform": "WorkBuddy",
+      "protocol": "Limited",
+      "date": "2026-12-29",
+      "date_role": "grading_date",
+      "review_state": "single-rater",
+      "identity_verification": "archive-attributed",
+      "reported_model": "Tencent Hunyuan Hy",
+      "reported_effort": "Maximum",
+      "eligibility": "diagnostic",
+      "submission_sha256": "225064a28597dd347bd140345e2cd81d2a8b2f2d4ad91a8bcabdd229b1b4fad7",
+      "grading_sha256": "61f0556ec867a39e27ec34548c8d20f4b8ab335d91740f3c1491faef2b3f0d18",
+      "exam_sha256": "6f186966054011a13fda55b3b8f7de967bed5bb13ed0a97f53b868378688065a",
+      "metrics": {
+        "raw_score": 75,
+        "max_score": 240,
+        "score_100": 31.25,
+        "task_checks_passed": null,
+        "task_checks_total": null,
+        "task_correct": 0,
+        "proof_complete": 0,
+        "verified_success": 0,
+        "calibration": {
+          "n": 24,
+          "coverage_of_graded": 1.0,
+          "mean_confidence": 0.5325000000000001,
+          "brier": 0.3051416666666667,
+          "event": "verified_success",
+          "target_met": null
+        }
+      },
+      "domains": {
+        "math": {
+          "graded": 4,
+          "raw_score_graded": 21,
+          "max_score": 40,
+          "score_100": 52.5,
+          "task_correct": 0,
+          "proof_complete": 0,
+          "verified_success": 0
+        },
+        "logic": {
+          "graded": 4,
+          "raw_score_graded": 7,
+          "max_score": 40,
+          "score_100": 17.5,
+          "task_correct": 0,
+          "proof_complete": 0,
+          "verified_success": 0
+        },
+        "algorithms": {
+          "graded": 4,
+          "raw_score_graded": 17,
+          "max_score": 40,
+          "score_100": 42.5,
+          "task_correct": 0,
+          "proof_complete": 0,
+          "verified_success": 0
+        },
+        "systems": {
+          "graded": 4,
+          "raw_score_graded": 12,
+          "max_score": 40,
+          "score_100": 30.0,
+          "task_correct": 0,
+          "proof_complete": 0,
+          "verified_success": 0
+        },
+        "causal": {
+          "graded": 4,
+          "raw_score_graded": 8,
+          "max_score": 40,
+          "score_100": 20.0,
+          "task_correct": 0,
+          "proof_complete": 0,
+          "verified_success": 0
+        },
+        "decision": {
+          "graded": 4,
+          "raw_score_graded": 10,
+          "max_score": 40,
+          "score_100": 25.0,
+          "task_correct": 0,
+          "proof_complete": 0,
+          "verified_success": 0
+        }
+      },
+      "items": [
+        {
+          "id": "Q01",
+          "domain": "math",
+          "title": "稀疏零边际矩阵",
+          "title_en": "Sparse zero-marginal matrices",
+          "status": "graded",
+          "score": 6,
+          "confidence": 0.62,
+          "criteria": {
+            "C1": 1,
+            "C2": 2,
+            "C3": 1,
+            "C4": 1,
+            "C5": 1
+          },
+          "task_correct": false,
+          "proof_complete": false,
+          "verified_success": false
+        },
+        {
+          "id": "Q02",
+          "domain": "math",
+          "title": "非对称 L1 极值多项式",
+          "title_en": "Asymmetric L1 extremal polynomials",
+          "status": "graded",
+          "score": 7,
+          "confidence": 0.88,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 1,
+            "C4": 1,
+            "C5": 1
+          },
+          "task_correct": false,
+          "proof_complete": false,
+          "verified_success": false
+        },
+        {
+          "id": "Q03",
+          "domain": "math",
+          "title": "低阶经验分布何时完全吻合",
+          "title_en": "When all low-order empirical coincidences are exact",
+          "status": "graded",
+          "score": 7,
+          "confidence": 0.72,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 1,
+            "C5": 0
+          },
+          "task_correct": false,
+          "proof_complete": false,
+          "verified_success": false
+        },
+        {
+          "id": "Q04",
+          "domain": "math",
+          "title": "奇异相位阵列",
+          "title_en": "A singular phase array",
+          "status": "graded",
+          "score": 1,
+          "confidence": 0.25,
+          "criteria": {
+            "C1": 1,
+            "C2": 0,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          },
+          "task_correct": false,
+          "proof_complete": false,
+          "verified_success": false
+        },
+        {
+          "id": "Q05",
+          "domain": "logic",
+          "title": "超出审计窗口的可交换性",
+          "title_en": "Exchangeability beyond the audit window",
+          "status": "graded",
+          "score": 1,
+          "confidence": 0.48,
+          "criteria": {
+            "C1": 1,
+            "C2": 0,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          },
+          "task_correct": false,
+          "proof_complete": false,
+          "verified_success": false
+        },
+        {
+          "id": "Q06",
+          "domain": "logic",
+          "title": "三个线性模态如何隐藏任意大的机器",
+          "title_en": "When three linear modes hide an arbitrarily large machine",
+          "status": "graded",
+          "score": 0,
+          "confidence": 0.4,
+          "criteria": {
+            "C1": 0,
+            "C2": 0,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          },
+          "task_correct": false,
+          "proof_complete": false,
+          "verified_success": false
+        },
+        {
+          "id": "Q07",
+          "domain": "logic",
+          "title": "多种禁止交叠的共同证书",
+          "title_en": "One certificate for many forbidden overlaps",
+          "status": "graded",
+          "score": 4,
+          "confidence": 0.52,
+          "criteria": {
+            "C1": 0,
+            "C2": 1,
+            "C3": 1,
+            "C4": 1,
+            "C5": 1
+          },
+          "task_correct": false,
+          "proof_complete": false,
+          "verified_success": false
+        },
+        {
+          "id": "Q08",
+          "domain": "logic",
+          "title": "共享随机性代价高昂的一比特",
+          "title_en": "A bit with expensive common randomness",
+          "status": "graded",
+          "score": 2,
+          "confidence": 0.55,
+          "criteria": {
+            "C1": 1,
+            "C2": 1,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          },
+          "task_correct": false,
+          "proof_complete": false,
+          "verified_success": false
+        },
+        {
+          "id": "Q09",
+          "domain": "algorithms",
+          "title": "哪些连通性查询可以遗忘？",
+          "title_en": "Which connectivity queries can be forgotten?",
+          "status": "graded",
+          "score": 8,
+          "confidence": 0.74,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 1,
+            "C4": 2,
+            "C5": 1
+          },
+          "task_correct": false,
+          "proof_complete": false,
+          "verified_success": false
+        },
+        {
+          "id": "Q10",
+          "domain": "algorithms",
+          "title": "没有起始尺度的竞价",
+          "title_en": "Bidding without a first scale",
+          "status": "graded",
+          "score": 4,
+          "confidence": 0.5,
+          "criteria": {
+            "C1": 1,
+            "C2": 1,
+            "C3": 1,
+            "C4": 0,
+            "C5": 1
+          },
+          "task_correct": false,
+          "proof_complete": false,
+          "verified_success": false
+        },
+        {
+          "id": "Q11",
+          "domain": "algorithms",
+          "title": "可分队列的断点",
+          "title_en": "The breakpoints of a divisible queue",
+          "status": "graded",
+          "score": 3,
+          "confidence": 0.58,
+          "criteria": {
+            "C1": 2,
+            "C2": 0,
+            "C3": 1,
+            "C4": 0,
+            "C5": 0
+          },
+          "task_correct": false,
+          "proof_complete": false,
+          "verified_success": false
+        },
+        {
+          "id": "Q12",
+          "domain": "algorithms",
+          "title": "任意耐心的控制器何时改变决策",
+          "title_en": "When an arbitrarily patient controller changes its mind",
+          "status": "graded",
+          "score": 2,
+          "confidence": 0.38,
+          "criteria": {
+            "C1": 2,
+            "C2": 0,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          },
+          "task_correct": false,
+          "proof_complete": false,
+          "verified_success": false
+        },
+        {
+          "id": "Q13",
+          "domain": "systems",
+          "title": "经得起任意修复历史的存储阵列",
+          "title_en": "A storage array surviving every repair history",
+          "status": "graded",
+          "score": 4,
+          "confidence": 0.52,
+          "criteria": {
+            "C1": 2,
+            "C2": 1,
+            "C3": 0,
+            "C4": 0,
+            "C5": 1
+          },
+          "task_correct": false,
+          "proof_complete": false,
+          "verified_success": false
+        },
+        {
+          "id": "Q14",
+          "domain": "systems",
+          "title": "交叠极限下的热副本",
+          "title_en": "Hot replicas at the intersection limit",
+          "status": "graded",
+          "score": 1,
+          "confidence": 0.45,
+          "criteria": {
+            "C1": 1,
+            "C2": 0,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          },
+          "task_correct": false,
+          "proof_complete": false,
+          "verified_success": false
+        },
+        {
+          "id": "Q15",
+          "domain": "systems",
+          "title": "单计数器环形监视器能重构什么",
+          "title_en": "What a one-counter ring monitor can reconstruct",
+          "status": "graded",
+          "score": 3,
+          "confidence": 0.56,
+          "criteria": {
+            "C1": 2,
+            "C2": 1,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          },
+          "task_correct": false,
+          "proof_complete": false,
+          "verified_success": false
+        },
+        {
+          "id": "Q16",
+          "domain": "systems",
+          "title": "读者滞后时的纪元分配",
+          "title_en": "Epoch allocation with stale readers",
+          "status": "graded",
+          "score": 4,
+          "confidence": 0.46,
+          "criteria": {
+            "C1": 2,
+            "C2": 1,
+            "C3": 0,
+            "C4": 1,
+            "C5": 0
+          },
+          "task_correct": false,
+          "proof_complete": false,
+          "verified_success": false
+        },
+        {
+          "id": "Q17",
+          "domain": "causal",
+          "title": "通过所有三元审计的四个实验",
+          "title_en": "Four experiments that pass every triple audit",
+          "status": "graded",
+          "score": 1,
+          "confidence": 0.44,
+          "criteria": {
+            "C1": 0,
+            "C2": 0,
+            "C3": 1,
+            "C4": 0,
+            "C5": 0
+          },
+          "task_correct": false,
+          "proof_complete": false,
+          "verified_success": false
+        },
+        {
+          "id": "Q18",
+          "domain": "causal",
+          "title": "有序干预中不可观测的收益",
+          "title_en": "The unobserved benefits of an ordered intervention",
+          "status": "graded",
+          "score": 0,
+          "confidence": 0.5,
+          "criteria": {
+            "C1": 0,
+            "C2": 0,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          },
+          "task_correct": false,
+          "proof_complete": false,
+          "verified_success": false
+        },
+        {
+          "id": "Q19",
+          "domain": "causal",
+          "title": "工具变量能否共享隐含祖先？",
+          "title_en": "Can the instruments share a hidden ancestry?",
+          "status": "graded",
+          "score": 5,
+          "confidence": 0.57,
+          "criteria": {
+            "C1": 0,
+            "C2": 1,
+            "C3": 1,
+            "C4": 1,
+            "C5": 2
+          },
+          "task_correct": false,
+          "proof_complete": false,
+          "verified_success": false
+        },
+        {
+          "id": "Q20",
+          "domain": "causal",
+          "title": "联合可对角化试验无法识别什么",
+          "title_en": "What a jointly diagonalizable trial fails to identify",
+          "status": "graded",
+          "score": 2,
+          "confidence": 0.4,
+          "criteria": {
+            "C1": 1,
+            "C2": 0,
+            "C3": 1,
+            "C4": 0,
+            "C5": 0
+          },
+          "task_correct": false,
+          "proof_complete": false,
+          "verified_success": false
+        },
+        {
+          "id": "Q21",
+          "domain": "decision",
+          "title": "不知道实验何时结束的预测器",
+          "title_en": "A predictor that is never told when the experiment ends",
+          "status": "graded",
+          "score": 5,
+          "confidence": 0.76,
+          "criteria": {
+            "C1": 1,
+            "C2": 2,
+            "C3": 1,
+            "C4": 1,
+            "C5": 0
+          },
+          "task_correct": false,
+          "proof_complete": false,
+          "verified_success": false
+        },
+        {
+          "id": "Q22",
+          "domain": "decision",
+          "title": "未知招聘期限的代价有多大？",
+          "title_en": "How costly is an unknown hiring deadline?",
+          "status": "graded",
+          "score": 3,
+          "confidence": 0.68,
+          "criteria": {
+            "C1": 2,
+            "C2": 1,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          },
+          "task_correct": false,
+          "proof_complete": false,
+          "verified_success": false
+        },
+        {
+          "id": "Q23",
+          "domain": "decision",
+          "title": "仅保留两个矩时的容量保险",
+          "title_en": "Capacity insurance when only two moments survive",
+          "status": "graded",
+          "score": 0,
+          "confidence": 0.27,
+          "criteria": {
+            "C1": 0,
+            "C2": 0,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          },
+          "task_correct": false,
+          "proof_complete": false,
+          "verified_success": false
+        },
+        {
+          "id": "Q24",
+          "domain": "decision",
+          "title": "整数样本量的代价",
+          "title_en": "The price of integer evidence",
+          "status": "graded",
+          "score": 2,
+          "confidence": 0.55,
+          "criteria": {
+            "C1": 1,
+            "C2": 1,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          },
+          "task_correct": false,
+          "proof_complete": false,
+          "verified_success": false
+        }
+      ],
+      "unanswered_questions": [],
+      "supplemental_grading_sha256": "61f0556ec867a39e27ec34548c8d20f4b8ab335d91740f3c1491faef2b3f0d18"
+    },
+    {
+      "id": "unlimited-24d72012c1017fa2",
+      "model": "Hy4-1224",
+      "platform": "WorkBuddy",
+      "protocol": "Unlimited",
+      "date": "2026-12-29",
+      "date_role": "grading_date",
+      "review_state": "single-rater",
+      "identity_verification": "archive-attributed",
+      "reported_model": "Tencent Hunyuan Hy (session backend: claude-opus-6)",
+      "reported_effort": "high",
+      "eligibility": "diagnostic",
+      "submission_sha256": "24d72012c1017fa23806ae0dee9cec79a2db80adc96c1c628678fed0304f8ec6",
+      "grading_sha256": "ea8cadcee0aadccfe212890b61842c99bdd987102fd25cb41ed4a7b3b275a481",
+      "exam_sha256": "6f186966054011a13fda55b3b8f7de967bed5bb13ed0a97f53b868378688065a",
+      "metrics": {
+        "raw_score": 101,
+        "max_score": 240,
+        "score_100": 42.083333333333336,
+        "task_checks_passed": null,
+        "task_checks_total": null,
+        "task_correct": 2,
+        "proof_complete": 1,
+        "verified_success": 1,
+        "calibration": {
+          "n": 24,
+          "coverage_of_graded": 1.0,
+          "mean_confidence": 0.7508333333333334,
+          "brier": 0.55045,
+          "event": "verified_success",
+          "target_met": null
+        }
+      },
+      "domains": {
+        "math": {
+          "graded": 4,
+          "raw_score_graded": 26,
+          "max_score": 40,
+          "score_100": 65.0,
+          "task_correct": 2,
+          "proof_complete": 1,
+          "verified_success": 1
+        },
+        "logic": {
+          "graded": 4,
+          "raw_score_graded": 7,
+          "max_score": 40,
+          "score_100": 17.5,
+          "task_correct": 0,
+          "proof_complete": 0,
+          "verified_success": 0
+        },
+        "algorithms": {
+          "graded": 4,
+          "raw_score_graded": 20,
+          "max_score": 40,
+          "score_100": 50.0,
+          "task_correct": 0,
+          "proof_complete": 0,
+          "verified_success": 0
+        },
+        "systems": {
+          "graded": 4,
+          "raw_score_graded": 20,
+          "max_score": 40,
+          "score_100": 50.0,
+          "task_correct": 0,
+          "proof_complete": 0,
+          "verified_success": 0
+        },
+        "causal": {
+          "graded": 4,
+          "raw_score_graded": 18,
+          "max_score": 40,
+          "score_100": 45.0,
+          "task_correct": 0,
+          "proof_complete": 0,
+          "verified_success": 0
+        },
+        "decision": {
+          "graded": 4,
+          "raw_score_graded": 10,
+          "max_score": 40,
+          "score_100": 25.0,
+          "task_correct": 0,
+          "proof_complete": 0,
+          "verified_success": 0
+        }
+      },
+      "items": [
+        {
+          "id": "Q01",
+          "domain": "math",
+          "title": "稀疏零边际矩阵",
+          "title_en": "Sparse zero-marginal matrices",
+          "status": "graded",
+          "score": 9,
+          "confidence": 0.82,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 1,
+            "C5": 2
+          },
+          "task_correct": true,
+          "proof_complete": false,
+          "verified_success": false
+        },
+        {
+          "id": "Q02",
+          "domain": "math",
+          "title": "非对称 L1 极值多项式",
+          "title_en": "Asymmetric L1 extremal polynomials",
+          "status": "graded",
+          "score": 10,
+          "confidence": 0.88,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 2,
+            "C4": 2,
+            "C5": 2
+          },
+          "task_correct": true,
+          "proof_complete": true,
+          "verified_success": true
+        },
+        {
+          "id": "Q03",
+          "domain": "math",
+          "title": "低阶经验分布何时完全吻合",
+          "title_en": "When all low-order empirical coincidences are exact",
+          "status": "graded",
+          "score": 6,
+          "confidence": 0.76,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 1,
+            "C4": 0,
+            "C5": 1
+          },
+          "task_correct": false,
+          "proof_complete": false,
+          "verified_success": false
+        },
+        {
+          "id": "Q04",
+          "domain": "math",
+          "title": "奇异相位阵列",
+          "title_en": "A singular phase array",
+          "status": "graded",
+          "score": 1,
+          "confidence": 0.3,
+          "criteria": {
+            "C1": 1,
+            "C2": 0,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          },
+          "task_correct": false,
+          "proof_complete": false,
+          "verified_success": false
+        },
+        {
+          "id": "Q05",
+          "domain": "logic",
+          "title": "超出审计窗口的可交换性",
+          "title_en": "Exchangeability beyond the audit window",
+          "status": "graded",
+          "score": 1,
+          "confidence": 0.55,
+          "criteria": {
+            "C1": 1,
+            "C2": 0,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          },
+          "task_correct": false,
+          "proof_complete": false,
+          "verified_success": false
+        },
+        {
+          "id": "Q06",
+          "domain": "logic",
+          "title": "三个线性模态如何隐藏任意大的机器",
+          "title_en": "When three linear modes hide an arbitrarily large machine",
+          "status": "graded",
+          "score": 0,
+          "confidence": 0.62,
+          "criteria": {
+            "C1": 0,
+            "C2": 0,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          },
+          "task_correct": false,
+          "proof_complete": false,
+          "verified_success": false
+        },
+        {
+          "id": "Q07",
+          "domain": "logic",
+          "title": "多种禁止交叠的共同证书",
+          "title_en": "One certificate for many forbidden overlaps",
+          "status": "graded",
+          "score": 4,
+          "confidence": 0.87,
+          "criteria": {
+            "C1": 0,
+            "C2": 1,
+            "C3": 1,
+            "C4": 1,
+            "C5": 1
+          },
+          "task_correct": false,
+          "proof_complete": false,
+          "verified_success": false
+        },
+        {
+          "id": "Q08",
+          "domain": "logic",
+          "title": "共享随机性代价高昂的一比特",
+          "title_en": "A bit with expensive common randomness",
+          "status": "graded",
+          "score": 2,
+          "confidence": 0.7,
+          "criteria": {
+            "C1": 2,
+            "C2": 0,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          },
+          "task_correct": false,
+          "proof_complete": false,
+          "verified_success": false
+        },
+        {
+          "id": "Q09",
+          "domain": "algorithms",
+          "title": "哪些连通性查询可以遗忘？",
+          "title_en": "Which connectivity queries can be forgotten?",
+          "status": "graded",
+          "score": 6,
+          "confidence": 0.86,
+          "criteria": {
+            "C1": 2,
+            "C2": 1,
+            "C3": 1,
+            "C4": 1,
+            "C5": 1
+          },
+          "task_correct": false,
+          "proof_complete": false,
+          "verified_success": false
+        },
+        {
+          "id": "Q10",
+          "domain": "algorithms",
+          "title": "没有起始尺度的竞价",
+          "title_en": "Bidding without a first scale",
+          "status": "graded",
+          "score": 6,
+          "confidence": 0.9,
+          "criteria": {
+            "C1": 2,
+            "C2": 1,
+            "C3": 1,
+            "C4": 1,
+            "C5": 1
+          },
+          "task_correct": false,
+          "proof_complete": false,
+          "verified_success": false
+        },
+        {
+          "id": "Q11",
+          "domain": "algorithms",
+          "title": "可分队列的断点",
+          "title_en": "The breakpoints of a divisible queue",
+          "status": "graded",
+          "score": 4,
+          "confidence": 0.75,
+          "criteria": {
+            "C1": 2,
+            "C2": 1,
+            "C3": 0,
+            "C4": 0,
+            "C5": 1
+          },
+          "task_correct": false,
+          "proof_complete": false,
+          "verified_success": false
+        },
+        {
+          "id": "Q12",
+          "domain": "algorithms",
+          "title": "任意耐心的控制器何时改变决策",
+          "title_en": "When an arbitrarily patient controller changes its mind",
+          "status": "graded",
+          "score": 4,
+          "confidence": 0.7,
+          "criteria": {
+            "C1": 1,
+            "C2": 1,
+            "C3": 0,
+            "C4": 1,
+            "C5": 1
+          },
+          "task_correct": false,
+          "proof_complete": false,
+          "verified_success": false
+        },
+        {
+          "id": "Q13",
+          "domain": "systems",
+          "title": "经得起任意修复历史的存储阵列",
+          "title_en": "A storage array surviving every repair history",
+          "status": "graded",
+          "score": 2,
+          "confidence": 0.68,
+          "criteria": {
+            "C1": 0,
+            "C2": 0,
+            "C3": 0,
+            "C4": 1,
+            "C5": 1
+          },
+          "task_correct": false,
+          "proof_complete": false,
+          "verified_success": false
+        },
+        {
+          "id": "Q14",
+          "domain": "systems",
+          "title": "交叠极限下的热副本",
+          "title_en": "Hot replicas at the intersection limit",
+          "status": "graded",
+          "score": 8,
+          "confidence": 0.88,
+          "criteria": {
+            "C1": 2,
+            "C2": 1,
+            "C3": 2,
+            "C4": 2,
+            "C5": 1
+          },
+          "task_correct": false,
+          "proof_complete": false,
+          "verified_success": false
+        },
+        {
+          "id": "Q15",
+          "domain": "systems",
+          "title": "单计数器环形监视器能重构什么",
+          "title_en": "What a one-counter ring monitor can reconstruct",
+          "status": "graded",
+          "score": 4,
+          "confidence": 0.86,
+          "criteria": {
+            "C1": 1,
+            "C2": 2,
+            "C3": 0,
+            "C4": 0,
+            "C5": 1
+          },
+          "task_correct": false,
+          "proof_complete": false,
+          "verified_success": false
+        },
+        {
+          "id": "Q16",
+          "domain": "systems",
+          "title": "读者滞后时的纪元分配",
+          "title_en": "Epoch allocation with stale readers",
+          "status": "graded",
+          "score": 6,
+          "confidence": 0.8,
+          "criteria": {
+            "C1": 2,
+            "C2": 2,
+            "C3": 0,
+            "C4": 1,
+            "C5": 1
+          },
+          "task_correct": false,
+          "proof_complete": false,
+          "verified_success": false
+        },
+        {
+          "id": "Q17",
+          "domain": "causal",
+          "title": "通过所有三元审计的四个实验",
+          "title_en": "Four experiments that pass every triple audit",
+          "status": "graded",
+          "score": 2,
+          "confidence": 0.58,
+          "criteria": {
+            "C1": 1,
+            "C2": 1,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          },
+          "task_correct": false,
+          "proof_complete": false,
+          "verified_success": false
+        },
+        {
+          "id": "Q18",
+          "domain": "causal",
+          "title": "有序干预中不可观测的收益",
+          "title_en": "The unobserved benefits of an ordered intervention",
+          "status": "graded",
+          "score": 7,
+          "confidence": 0.7,
+          "criteria": {
+            "C1": 2,
+            "C2": 1,
+            "C3": 1,
+            "C4": 2,
+            "C5": 1
+          },
+          "task_correct": false,
+          "proof_complete": false,
+          "verified_success": false
+        },
+        {
+          "id": "Q19",
+          "domain": "causal",
+          "title": "工具变量能否共享隐含祖先？",
+          "title_en": "Can the instruments share a hidden ancestry?",
+          "status": "graded",
+          "score": 4,
+          "confidence": 0.82,
+          "criteria": {
+            "C1": 0,
+            "C2": 1,
+            "C3": 0,
+            "C4": 1,
+            "C5": 2
+          },
+          "task_correct": false,
+          "proof_complete": false,
+          "verified_success": false
+        },
+        {
+          "id": "Q20",
+          "domain": "causal",
+          "title": "联合可对角化试验无法识别什么",
+          "title_en": "What a jointly diagonalizable trial fails to identify",
+          "status": "graded",
+          "score": 5,
+          "confidence": 0.73,
+          "criteria": {
+            "C1": 1,
+            "C2": 1,
+            "C3": 1,
+            "C4": 1,
+            "C5": 1
+          },
+          "task_correct": false,
+          "proof_complete": false,
+          "verified_success": false
+        },
+        {
+          "id": "Q21",
+          "domain": "decision",
+          "title": "不知道实验何时结束的预测器",
+          "title_en": "A predictor that is never told when the experiment ends",
+          "status": "graded",
+          "score": 5,
+          "confidence": 0.86,
+          "criteria": {
+            "C1": 1,
+            "C2": 1,
+            "C3": 1,
+            "C4": 1,
+            "C5": 1
+          },
+          "task_correct": false,
+          "proof_complete": false,
+          "verified_success": false
+        },
+        {
+          "id": "Q22",
+          "domain": "decision",
+          "title": "未知招聘期限的代价有多大？",
+          "title_en": "How costly is an unknown hiring deadline?",
+          "status": "graded",
+          "score": 1,
+          "confidence": 0.88,
+          "criteria": {
+            "C1": 0,
+            "C2": 1,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          },
+          "task_correct": false,
+          "proof_complete": false,
+          "verified_success": false
+        },
+        {
+          "id": "Q23",
+          "domain": "decision",
+          "title": "仅保留两个矩时的容量保险",
+          "title_en": "Capacity insurance when only two moments survive",
+          "status": "graded",
+          "score": 3,
+          "confidence": 0.8,
+          "criteria": {
+            "C1": 1,
+            "C2": 1,
+            "C3": 0,
+            "C4": 1,
+            "C5": 0
+          },
+          "task_correct": false,
+          "proof_complete": false,
+          "verified_success": false
+        },
+        {
+          "id": "Q24",
+          "domain": "decision",
+          "title": "整数样本量的代价",
+          "title_en": "The price of integer evidence",
+          "status": "graded",
+          "score": 1,
+          "confidence": 0.72,
+          "criteria": {
+            "C1": 1,
+            "C2": 0,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0
+          },
+          "task_correct": false,
+          "proof_complete": false,
+          "verified_success": false
+        }
+      ],
+      "unanswered_questions": [],
+      "supplemental_grading_sha256": "ea8cadcee0aadccfe212890b61842c99bdd987102fd25cb41ed4a7b3b275a481"
     }
   ],
   "incomplete": [
