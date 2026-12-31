@@ -6171,7 +6171,7 @@
       "date_role": "grading_date",
       "review_state": "single-rater",
       "identity_verification": "archive-attributed",
-      "reported_model": "Tencent Hunyuan Hy (session backend: claude-opus-6)",
+      "reported_model": "Tencent Hunyuan Hy",
       "reported_effort": "high",
       "eligibility": "diagnostic",
       "submission_sha256": "24d72012c1017fa23806ae0dee9cec79a2db80adc96c1c628678fed0304f8ec6",
@@ -6710,7 +6710,21 @@
         }
       ],
       "unanswered_questions": [],
-      "supplemental_grading_sha256": "ea8cadcee0aadccfe212890b61842c99bdd987102fd25cb41ed4a7b3b275a481"
+      "supplemental_grading_sha256": "ea8cadcee0aadccfe212890b61842c99bdd987102fd25cb41ed4a7b3b275a481",
+      "usage": {
+        "tokens": {
+          "value": 18913331,
+          "estimated": false
+        },
+        "tokens_per_second": {
+          "value": 113.30338027,
+          "estimated": true
+        },
+        "api_cost_usd": {
+          "value": 2.460068763,
+          "estimated": true
+        }
+      }
     }
   ],
   "incomplete": [
