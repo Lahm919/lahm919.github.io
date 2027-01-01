@@ -17,6 +17,10 @@
     "tokens_per_second": {
       "value": 76.35936114,
       "estimated": true
+    },
+    "api_cost_usd": {
+      "value": 0.80939435,
+      "estimated": true
     }
   },
   "usage_details": {
@@ -30,7 +34,19 @@
     "elapsed_seconds": 1608.421,
     "started_at": "2027-01-01T18:14:54.299Z",
     "finished_at": "2027-01-01T18:41:42.720Z",
-    "basis": "Provider usage events from one completed QianwenGo turn, matched to the graded answer by reconstructed text. Throughput uses full turn duration. Billing tariff unavailable."
+    "basis": "Provider usage events from one completed QianwenGo turn, matched to the graded answer by reconstructed text. Throughput uses full turn duration.",
+    "api_cost_pricing": {
+      "model": "qwen4-max",
+      "region": "Beijing (China) / Global",
+      "currency": "USD",
+      "rates_per_million_tokens": {
+        "input_tokens": 1.413,
+        "cache_read_input_tokens": 0.071,
+        "output_tokens": 4.24
+      },
+      "source": "docs.qwencloud.com/developer-guides/getting-started/pricing#qwen4-max-prices",
+      "basis": "Published real-time API list price without free quota or credits."
+    }
   },
   "eligibility": "diagnostic",
   "submission_sha256": "2c9861f54e0c9c9c8c8fc91a8a584cc1bd796c61c35d39dbdb89f7be6a5f0068",
