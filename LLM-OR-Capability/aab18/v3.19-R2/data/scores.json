@@ -6160,7 +6160,21 @@
         }
       ],
       "unanswered_questions": [],
-      "supplemental_grading_sha256": "61f0556ec867a39e27ec34548c8d20f4b8ab335d91740f3c1491faef2b3f0d18"
+      "supplemental_grading_sha256": "61f0556ec867a39e27ec34548c8d20f4b8ab335d91740f3c1491faef2b3f0d18",
+      "usage": {
+        "tokens": {
+          "value": 13763651,
+          "estimated": false
+        },
+        "tokens_per_second": {
+          "value": 35.65132316,
+          "estimated": true
+        },
+        "api_cost_usd": {
+          "value": 1.36801576,
+          "estimated": true
+        }
+      }
     },
     {
       "id": "unlimited-24d72012c1017fa2",
